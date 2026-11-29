@@ -1,16 +1,20 @@
 """
-Pull play-by-play shot data for each Utah home game.
-Reads:  data/processed/utah_home_games.csv
+Pull play-by-play shot data for each newly-completed game across the league.
+Reads:  data/processed/games.csv
 Writes: data/raw/<gameId>.json  (one file per game, cached)
-        data/processed/shots_raw.csv
+        data/processed/shots_raw.csv  (appended to incrementally, not rebuilt from scratch —
+        games already present are never re-fetched, so a daily run only ever has to pull the
+        small number of games that finished since the last run)
 """
 
 import json
+import sys
 import time
 import requests
 import pandas as pd
 from pathlib import Path
 from tqdm import tqdm
+from nhl_api import fetch_with_retry
 
 BASE_URL = "https://api-web.nhle.com/v1"
 RAW_DIR = Path(__file__).parent.parent / "data" / "raw"
@@ -35,8 +39,7 @@ def fetch_pbp(game_id: int) -> dict:
             return json.load(f)
 
     url = f"{BASE_URL}/gamecenter/{game_id}/play-by-play"
-    response = requests.get(url, timeout=15)
-    response.raise_for_status()
+    response = fetch_with_retry(url, timeout=15)
     data = response.json()
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
@@ -143,6 +146,24 @@ def extract_shots(pbp: dict, game_meta: dict) -> list[dict]:
     return shots
 
 
+def load_existing_game_ids() -> set[int]:
+    if not OUTPUT_CSV.exists():
+        return set()
+    existing = pd.read_csv(OUTPUT_CSV, usecols=["gameId"])
+    return set(existing["gameId"].unique())
+
+
+def select_new_games(completed: pd.DataFrame, existing_ids: set[int]) -> pd.DataFrame:
+    return completed[~completed["gameId"].isin(existing_ids)]
+
+
+def merge_team_meta(existing: dict, new: dict) -> dict:
+    merged = {k: dict(v) for k, v in existing.items()}
+    for abbrev, meta in new.items():
+        merged.setdefault(abbrev, {}).update(meta)
+    return merged
+
+
 def main():
     if not GAMES_CSV.exists():
         print(f"Games list not found at {GAMES_CSV}. Run fetch_games.py first.")
@@ -150,12 +171,21 @@ def main():
 
     games_df = pd.read_csv(GAMES_CSV)
     completed = games_df[games_df["gameState"].isin(["OFF", "FINAL"])]
-    print(f"Processing {len(completed)} completed games across all teams...")
+
+    existing_ids = load_existing_game_ids()
+    new_games = select_new_games(completed, existing_ids)
+    print(f"Processing {len(new_games)} newly completed games "
+          f"({len(completed)} completed total, {len(existing_ids)} already fetched)...")
+
+    if new_games.empty:
+        print("No new completed games since last run — nothing to fetch.")
+        return
 
     all_shots = []
     team_meta = {}
+    failed_games = []
 
-    for _, game in tqdm(completed.iterrows(), total=len(completed)):
+    for _, game in tqdm(new_games.iterrows(), total=len(new_games)):
         try:
             pbp = fetch_pbp(int(game["gameId"]))
             shots = extract_shots(pbp, game)
@@ -167,21 +197,36 @@ def main():
                 team_meta[abbrev] = existing
         except Exception as e:
             print(f"\nError on game {game['gameId']}: {e}")
+            failed_games.append(int(game["gameId"]))
+
+    if failed_games:
+        print(f"\n{len(failed_games)} games failed to fetch after retries — "
+              f"aborting without writing output so good existing data isn't overwritten. "
+              f"They'll be retried on the next run:")
+        for gid in failed_games:
+            print(f"  {gid}")
+        sys.exit(1)
 
     if not all_shots:
-        print("No shots collected.")
+        print("No shots collected from new games.")
         return
 
-    df = pd.DataFrame(all_shots)
+    new_df = pd.DataFrame(all_shots)
+    df = pd.concat([pd.read_csv(OUTPUT_CSV), new_df], ignore_index=True) if OUTPUT_CSV.exists() else new_df
+
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUTPUT_CSV, index=False)
+
+    if TEAM_META_JSON.exists():
+        with TEAM_META_JSON.open() as f:
+            team_meta = merge_team_meta(json.load(f), team_meta)
 
     with TEAM_META_JSON.open("w") as f:
         json.dump(team_meta, f, indent=2)
 
-    print(f"\nSaved {len(df)} shot events to {OUTPUT_CSV}")
+    print(f"\nSaved {len(new_df)} new shot events ({len(df)} total) to {OUTPUT_CSV}")
     print(f"Saved metadata for {len(team_meta)} teams to {TEAM_META_JSON}")
-    print(f"Goals: {df['isGoal'].sum()} | Shots on goal: {df['isOnGoal'].sum()}")
+    print(f"New goals: {new_df['isGoal'].sum()} | New shots on goal: {new_df['isOnGoal'].sum()}")
 
 
 if __name__ == "__main__":
