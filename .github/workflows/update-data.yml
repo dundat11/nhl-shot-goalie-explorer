@@ -8,23 +8,23 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  actions: write
+  contents: read
 
 concurrency:
   group: update-data
   cancel-in-progress: false
 
 jobs:
-  update:
+  # Fetches/processes data. Runs third-party deps and project scripts, so it never has
+  # access to MACHINE_USER — a compromised dependency here has nothing to steal.
+  build:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
         with:
-          # master requires a PR + review; the default GITHUB_TOKEN can't push past that.
-          # MACHINE_USER is a PAT for a dedicated bot account with admin on this repo, which
-          # bypasses the PR requirement the same way any repo admin's push would.
-          token: ${{ secrets.MACHINE_USER }}
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
@@ -53,23 +53,52 @@ jobs:
       - name: Process data
         run: python scripts/process_data.py
 
-      - name: Commit updated data
-        id: commit
+      - name: Check for data changes
+        id: diff
+        run: |
+          if git status --porcelain data/processed | grep -q .; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload processed data
+        if: steps.diff.outputs.changed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: processed-data
+          path: data/processed
+          retention-days: 1
+
+  # Commits and pushes the data build produced. Runs only official actions and fixed git/gh
+  # commands — no third-party deps, no fetched or project code — so it's safe for this job
+  # alone to hold MACHINE_USER, the PAT that bypasses master's required-PR-review protection.
+  push:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write   # needed only to dispatch the deploy workflow below
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.MACHINE_USER }}
+
+      - name: Download processed data
+        uses: actions/download-artifact@v4
+        with:
+          name: processed-data
+          path: data/processed
+
+      - name: Commit and push
         run: |
           git config user.name "nhl-data-bot"
           git config user.email "nhl-data-bot@users.noreply.github.com"
           git add data/processed
-          if git diff --cached --quiet; then
-            echo "No data changes — skipping commit"
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          else
-            git commit -m "chore: scheduled data refresh"
-            git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
+          git commit -m "chore: scheduled data refresh"
+          git push
 
       - name: Trigger deploy
-        if: steps.commit.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy.yml --ref ${{ github.ref_name }}
