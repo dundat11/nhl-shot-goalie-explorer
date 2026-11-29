@@ -165,8 +165,13 @@ export function renderHeatmap(shots, metric, tooltip) {
         const label = isSelectMode
           ? (selectedKeys.has(binKey(d)) ? 'Click to deselect' : 'Click to select')
           : `${(d.rate * 100).toFixed(1)}% conversion`
-        tooltip.style('opacity', 1)
-          .html(`<strong>${label}</strong>${d.goals} goals / ${d.shots} shots`)
+        const node = tooltip.style('opacity', 1).node()
+        node.replaceChildren()
+        const strong = document.createElement('strong')
+        strong.textContent = label
+        // Appended as text nodes, not parsed as HTML — safe even if goals/shots ever
+        // came from untrusted or corrupted data.
+        node.append(strong, `${d.goals} goals / ${d.shots} shots`)
       })
       .on('mousemove', e => tooltip.style('left', (e.clientX+14)+'px').style('top', (e.clientY-28)+'px'))
       .on('mouseout',  () => tooltip.style('opacity', 0)),
@@ -203,10 +208,17 @@ export function renderScatter(shots, tooltip) {
       .attr('stroke',       d => d.isGoal ? '#ff6b35' : 'none')
       .attr('stroke-width', 0.4)
       .on('mouseover', (event, d) => {
-        tooltip.style('opacity', 1).html(
-          `<strong>${d.isGoal ? 'GOAL' : 'Shot on goal'}</strong>
-           ${d.shootingTeam} &bull; ${d.date}<br>
-           Period ${d.period} &bull; (${(+d.x).toFixed(0)}, ${(+d.y).toFixed(0)})`
+        const node = tooltip.style('opacity', 1).node()
+        node.replaceChildren()
+        const strong = document.createElement('strong')
+        strong.textContent = d.isGoal ? 'GOAL' : 'Shot on goal'
+        // Appended as text/elements, not parsed as HTML — shootingTeam and date come
+        // from the data pipeline, so this must not execute as markup if ever corrupted.
+        node.append(
+          strong,
+          `${d.shootingTeam} • ${d.date}`,
+          document.createElement('br'),
+          `Period ${d.period} • (${(+d.x).toFixed(0)}, ${(+d.y).toFixed(0)})`
         )
       })
       .on('mousemove', e => tooltip.style('left', (e.clientX+14)+'px').style('top', (e.clientY-28)+'px'))
