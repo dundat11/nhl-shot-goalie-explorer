@@ -1,7 +1,9 @@
 from datetime import date
 
 import pandas as pd
+import pytest
 
+import fetch_games
 from fetch_games import extract_home_games, current_season_code, merge_games
 
 
@@ -58,3 +60,19 @@ def test_merge_games_with_empty_existing_returns_fresh():
     fresh = pd.DataFrame({"gameId": [1], "season": ["20262027"]})
     merged = merge_games(pd.DataFrame(), fresh, active_seasons=["20262027"])
     assert merged["gameId"].tolist() == [1]
+
+
+def test_main_aborts_without_writing_when_a_team_schedule_is_empty(monkeypatch, tmp_path):
+    # A team returning 0 home games (e.g. an empty-but-200 response) must be treated as a
+    # failed fetch, not a real result — otherwise merge_games would wipe that team's existing
+    # active-season rows with nothing to replace them.
+    monkeypatch.setattr(fetch_games, "TEAMS_TO_FETCH", ["BOS"])
+    monkeypatch.setattr(fetch_games, "SEASONS", ["20252026"])
+    monkeypatch.setattr(fetch_games, "OUTPUT_PATH", tmp_path / "games.csv")
+    monkeypatch.setattr(fetch_games, "fetch_schedule", lambda team, season: [])
+    monkeypatch.setattr(fetch_games.time, "sleep", lambda seconds: None)
+
+    with pytest.raises(SystemExit):
+        fetch_games.main()
+
+    assert not (tmp_path / "games.csv").exists()

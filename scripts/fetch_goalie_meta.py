@@ -9,6 +9,7 @@ import time
 import requests
 import pandas as pd
 from pathlib import Path
+from nhl_api import fetch_with_retry
 
 BASE_URL = "https://api-web.nhle.com/v1"
 PROCESSED_DIR = Path(__file__).parent.parent / "data" / "processed"
@@ -18,8 +19,7 @@ OUTPUT_JSON = PROCESSED_DIR / "goalie_catches.json"
 
 def fetch_catches(player_id: int) -> str | None:
     url = f"{BASE_URL}/player/{player_id}/landing"
-    response = requests.get(url, timeout=10)
-    response.raise_for_status()
+    response = fetch_with_retry(url, timeout=10)
     data = response.json()
     time.sleep(0.2)  # be polite to the API
     return data.get("shootsCatches")

@@ -46,3 +46,27 @@ def test_fetch_with_retry_raises_after_exhausting_retries(monkeypatch):
         assert False, "expected an exception"
     except requests.exceptions.HTTPError:
         pass
+
+
+def test_fetch_with_retry_retries_on_502_then_succeeds(monkeypatch):
+    responses = [FakeResponse(502), FakeResponse(200, json_data={"ok": True})]
+    monkeypatch.setattr("nhl_api.requests.get", lambda url, timeout: responses.pop(0))
+    monkeypatch.setattr("nhl_api.time.sleep", lambda seconds: None)
+
+    response = fetch_with_retry("http://example.com", max_retries=3)
+    assert response.json() == {"ok": True}
+
+
+def test_fetch_with_retry_raises_immediately_on_404_without_retrying(monkeypatch):
+    calls = []
+    monkeypatch.setattr(
+        "nhl_api.requests.get",
+        lambda url, timeout: calls.append(url) or FakeResponse(404),
+    )
+
+    try:
+        fetch_with_retry("http://example.com", max_retries=3)
+        assert False, "expected an exception"
+    except requests.exceptions.HTTPError:
+        pass
+    assert len(calls) == 1

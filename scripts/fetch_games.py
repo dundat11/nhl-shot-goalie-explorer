@@ -78,8 +78,16 @@ def main():
             try:
                 games = fetch_schedule(team_abbrev, season)
                 home_games = extract_home_games(games, team_abbrev)
-                print(f"  Found {len(home_games)} home regular season games")
-                all_home_games.extend(home_games)
+                if not home_games:
+                    # The full-season schedule always includes every home game, played or not —
+                    # zero back means something's wrong with the response, not a bye week. Treat
+                    # it as a failure instead of silently wiping this team's active-season rows.
+                    print(f"  Warning: 0 home games returned for {team_abbrev} season {season} — "
+                          f"treating as a failed fetch")
+                    failed.append((team_abbrev, season))
+                else:
+                    print(f"  Found {len(home_games)} home regular season games")
+                    all_home_games.extend(home_games)
             except requests.exceptions.RequestException as e:
                 print(f"  Warning: could not fetch {team_abbrev} season {season}: {e}")
                 failed.append((team_abbrev, season))
