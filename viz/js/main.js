@@ -140,6 +140,26 @@ function updateSelectStatus(stats) {
 }
 
 // ── Team loader functions ────────────────────────────────────────────────────
+// "20252026" -> "25-26", for any season code, so labels stay correct once the
+// current season rolls over past whatever two seasons were around when this was written.
+function shortSeasonLabel(season) {
+  const s = String(season)
+  return `${s.slice(2, 4)}-${s.slice(6, 8)}`
+}
+
+function populateSeasonOptions() {
+  const sel = document.getElementById('filter-season')
+  sel.innerHTML = '<option value="all">All seasons</option>'
+  const seasons = [...new Set(_allGames.map(g => g.season))].sort().reverse()
+  seasons.forEach(season => {
+    const opt = document.createElement('option')
+    opt.value = season
+    opt.textContent = `20${shortSeasonLabel(season).replace('-', '–')}`
+    sel.appendChild(opt)
+  })
+  sel.value = 'all'
+}
+
 function populateGameOptions(abbrev) {
   const sel = document.getElementById('filter-game')
   sel.innerHTML = '<option value="all">All home games</option>'
@@ -149,8 +169,7 @@ function populateGameOptions(abbrev) {
     .forEach(g => {
       const opt = document.createElement('option')
       opt.value = g.gameId
-      const season = g.season === '20242025' ? '24-25' : '25-26'
-      opt.textContent = `${g.date} · ${abbrev} vs ${g.awayTeam} (${season})`
+      opt.textContent = `${g.date} · ${abbrev} vs ${g.awayTeam} (${shortSeasonLabel(g.season)})`
       sel.appendChild(opt)
     })
   state.game = 'all'
@@ -246,7 +265,6 @@ function render(selStats) {
 function wireControls() {
   const keyMap = {
     'filter-shooter': 'shooter',
-    'filter-season':  'season',
     'filter-view':    'view',
     'filter-metric':  'metric',
     'filter-grid':    'grid',
@@ -355,6 +373,11 @@ document.getElementById('filter-goalie').addEventListener('change', e => {
   loadGoalie(e.target.value)
 })
 
+document.getElementById('filter-season').addEventListener('change', e => {
+  state.season = e.target.value
+  render()
+})
+
 Promise.all([
   d3.json(TEAMS_PATH),
   d3.json(GOALIES_PATH),
@@ -363,6 +386,8 @@ Promise.all([
   _teams    = teams
   _goalies  = goalies
   _allGames = games
+
+  populateSeasonOptions()
 
   const teamSel = document.getElementById('filter-team')
   teams.forEach(t => {

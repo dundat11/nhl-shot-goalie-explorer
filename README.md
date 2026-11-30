@@ -74,3 +74,23 @@ and your fork's own scheduled GitHub Actions workflow will only ever fetch data 
 team(s) you've listed.
 
 Selecting a single team will help prevent unnecessarily loading data from the NHL API. If you want to load all team data, just use this repo's webpage. 
+
+### Scheduled Workflow Permissions
+
+The `update-data.yml` workflow commits the refreshed data straight to your default branch. If
+your fork (or any repo you run this in) has branch protection on that branch — e.g. requiring a
+PR and review before merging — the default `GITHUB_TOKEN` GitHub Actions provides can't push
+past that protection, and the scheduled run will fail to commit.
+
+To work around this, the workflow pushes using a `MACHINE_USER` repository secret instead of
+the default token:
+
+1. Create (or designate) a bot/machine GitHub account with push access that bypasses your
+   branch protection rules (e.g. repo admin, or an explicit bypass allowance).
+2. Generate a personal access token (PAT) for that account with `repo` scope.
+3. In your fork, add it as a repository secret named `MACHINE_USER` (Settings → Secrets and
+   variables → Actions → New repository secret).
+
+If your branch's protection rules don't block the default token (no required reviews, or the
+branch isn't protected at all), you can skip this and point the workflow at
+`secrets.GITHUB_TOKEN` instead.
