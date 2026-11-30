@@ -6,7 +6,7 @@
     "teams": [
       "NSH"
     ],
-    "shotsFaced": 3293
+    "shotsFaced": 3851
   },
   {
     "id": 8478009,
@@ -15,16 +15,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 3226
-  },
-  {
-    "id": 8476945,
-    "name": "Connor Hellebuyck",
-    "catches": "L",
-    "teams": [
-      "WPG"
-    ],
-    "shotsFaced": 3211
+    "shotsFaced": 3742
   },
   {
     "id": 8480280,
@@ -33,7 +24,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 3204
+    "shotsFaced": 3700
   },
   {
     "id": 8476883,
@@ -42,25 +33,7 @@
     "teams": [
       "TBL"
     ],
-    "shotsFaced": 3202
-  },
-  {
-    "id": 8478048,
-    "name": "Igor Shesterkin",
-    "catches": "L",
-    "teams": [
-      "NYR"
-    ],
-    "shotsFaced": 3176
-  },
-  {
-    "id": 8480843,
-    "name": "Lukas Dostal",
-    "catches": "L",
-    "teams": [
-      "ANA"
-    ],
-    "shotsFaced": 3138
+    "shotsFaced": 3666
   },
   {
     "id": 8478872,
@@ -69,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3136
+    "shotsFaced": 3551
   },
   {
     "id": 8481692,
@@ -78,16 +51,26 @@
     "teams": [
       "CGY"
     ],
-    "shotsFaced": 3108
+    "shotsFaced": 3546
   },
   {
-    "id": 8479406,
-    "name": "Filip Gustavsson",
+    "id": 8476945,
+    "name": "Connor Hellebuyck",
     "catches": "L",
     "teams": [
-      "MIN"
+      "NJD",
+      "WPG"
     ],
-    "shotsFaced": 3071
+    "shotsFaced": 3510
+  },
+  {
+    "id": 8480843,
+    "name": "Lukas Dostal",
+    "catches": "L",
+    "teams": [
+      "ANA"
+    ],
+    "shotsFaced": 3499
   },
   {
     "id": 8479979,
@@ -96,43 +79,16 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 2983
+    "shotsFaced": 3463
   },
   {
-    "id": 8478916,
-    "name": "Joey Daccord",
+    "id": 8478048,
+    "name": "Igor Shesterkin",
     "catches": "L",
     "teams": [
-      "SEA"
+      "NYR"
     ],
-    "shotsFaced": 2909
-  },
-  {
-    "id": 8480313,
-    "name": "Logan Thompson",
-    "catches": "R",
-    "teams": [
-      "WSH"
-    ],
-    "shotsFaced": 2759
-  },
-  {
-    "id": 8480947,
-    "name": "Kevin Lankinen",
-    "catches": "L",
-    "teams": [
-      "VAN"
-    ],
-    "shotsFaced": 2630
-  },
-  {
-    "id": 8475683,
-    "name": "Sergei Bobrovsky",
-    "catches": "L",
-    "teams": [
-      "FLA"
-    ],
-    "shotsFaced": 2627
+    "shotsFaced": 3285
   },
   {
     "id": 8481519,
@@ -142,7 +98,34 @@
       "CHI",
       "FLA"
     ],
-    "shotsFaced": 2595
+    "shotsFaced": 3248
+  },
+  {
+    "id": 8478916,
+    "name": "Joey Daccord",
+    "catches": "L",
+    "teams": [
+      "SEA"
+    ],
+    "shotsFaced": 3240
+  },
+  {
+    "id": 8480313,
+    "name": "Logan Thompson",
+    "catches": "R",
+    "teams": [
+      "WSH"
+    ],
+    "shotsFaced": 3189
+  },
+  {
+    "id": 8479406,
+    "name": "Filip Gustavsson",
+    "catches": "L",
+    "teams": [
+      "MIN"
+    ],
+    "shotsFaced": 3117
   },
   {
     "id": 8479973,
@@ -150,18 +133,20 @@
     "catches": "L",
     "teams": [
       "EDM",
-      "PIT"
+      "PIT",
+      "WPG"
     ],
-    "shotsFaced": 2592
+    "shotsFaced": 3098
   },
   {
-    "id": 8475311,
-    "name": "Darcy Kuemper",
+    "id": 8475683,
+    "name": "Sergei Bobrovsky",
     "catches": "L",
     "teams": [
-      "LAK"
+      "FLA",
+      "TOR"
     ],
-    "shotsFaced": 2502
+    "shotsFaced": 3072
   },
   {
     "id": 8478406,
@@ -171,34 +156,35 @@
       "COL",
       "SJS"
     ],
-    "shotsFaced": 2483
+    "shotsFaced": 2971
   },
   {
-    "id": 8476412,
-    "name": "Jordan Binnington",
+    "id": 8475311,
+    "name": "Darcy Kuemper",
     "catches": "L",
     "teams": [
-      "STL"
+      "LAK"
     ],
-    "shotsFaced": 2467
+    "shotsFaced": 2907
   },
   {
     "id": 8479361,
     "name": "Joseph Woll",
     "catches": "L",
     "teams": [
+      "PHI",
       "TOR"
     ],
-    "shotsFaced": 2437
+    "shotsFaced": 2869
   },
   {
-    "id": 8476999,
-    "name": "Linus Ullmark",
+    "id": 8480947,
+    "name": "Kevin Lankinen",
     "catches": "L",
     "teams": [
-      "OTT"
+      "VAN"
     ],
-    "shotsFaced": 2428
+    "shotsFaced": 2869
   },
   {
     "id": 8480045,
@@ -207,7 +193,84 @@
     "teams": [
       "BUF"
     ],
-    "shotsFaced": 2421
+    "shotsFaced": 2830
+  },
+  {
+    "id": 8476999,
+    "name": "Linus Ullmark",
+    "catches": "L",
+    "teams": [
+      "OTT"
+    ],
+    "shotsFaced": 2784
+  },
+  {
+    "id": 8476412,
+    "name": "Jordan Binnington",
+    "catches": "L",
+    "teams": [
+      "STL"
+    ],
+    "shotsFaced": 2715
+  },
+  {
+    "id": 8474593,
+    "name": "Jacob Markstrom",
+    "catches": "L",
+    "teams": [
+      "FLA",
+      "NJD"
+    ],
+    "shotsFaced": 2683
+  },
+  {
+    "id": 8476434,
+    "name": "John Gibson",
+    "catches": "L",
+    "teams": [
+      "ANA",
+      "DET"
+    ],
+    "shotsFaced": 2631
+  },
+  {
+    "id": 8480981,
+    "name": "Joel Hofer",
+    "catches": "L",
+    "teams": [
+      "STL"
+    ],
+    "shotsFaced": 2571
+  },
+  {
+    "id": 8475660,
+    "name": "Cam Talbot",
+    "catches": "L",
+    "teams": [
+      "CBJ",
+      "DET"
+    ],
+    "shotsFaced": 2471
+  },
+  {
+    "id": 8478435,
+    "name": "Dan Vladar",
+    "catches": "L",
+    "teams": [
+      "CGY",
+      "PHI"
+    ],
+    "shotsFaced": 2454
+  },
+  {
+    "id": 8477968,
+    "name": "Alex Nedeljkovic",
+    "catches": "L",
+    "teams": [
+      "PIT",
+      "SJS"
+    ],
+    "shotsFaced": 2445
   },
   {
     "id": 8478007,
@@ -219,15 +282,6 @@
     "shotsFaced": 2369
   },
   {
-    "id": 8474593,
-    "name": "Jacob Markstrom",
-    "catches": "L",
-    "teams": [
-      "NJD"
-    ],
-    "shotsFaced": 2327
-  },
-  {
     "id": 8478470,
     "name": "Samuel Montembeault",
     "catches": "L",
@@ -237,61 +291,13 @@
     "shotsFaced": 2314
   },
   {
-    "id": 8476434,
-    "name": "John Gibson",
-    "catches": "L",
+    "id": 8482137,
+    "name": "Yaroslav Askarov",
+    "catches": "R",
     "teams": [
-      "ANA",
-      "DET"
-    ],
-    "shotsFaced": 2273
-  },
-  {
-    "id": 8477968,
-    "name": "Alex Nedeljkovic",
-    "catches": "L",
-    "teams": [
-      "PIT",
       "SJS"
     ],
-    "shotsFaced": 2103
-  },
-  {
-    "id": 8475660,
-    "name": "Cam Talbot",
-    "catches": "L",
-    "teams": [
-      "DET"
-    ],
-    "shotsFaced": 2093
-  },
-  {
-    "id": 8478435,
-    "name": "Dan Vladar",
-    "catches": "L",
-    "teams": [
-      "CGY",
-      "PHI"
-    ],
-    "shotsFaced": 2093
-  },
-  {
-    "id": 8480981,
-    "name": "Joel Hofer",
-    "catches": "L",
-    "teams": [
-      "STL"
-    ],
-    "shotsFaced": 2018
-  },
-  {
-    "id": 8481035,
-    "name": "Samuel Ersson",
-    "catches": "L",
-    "teams": [
-      "PHI"
-    ],
-    "shotsFaced": 1906
+    "shotsFaced": 2231
   },
   {
     "id": 8478499,
@@ -300,25 +306,17 @@
     "teams": [
       "VGK"
     ],
-    "shotsFaced": 1880
+    "shotsFaced": 2219
   },
   {
-    "id": 8482982,
-    "name": "Jet Greaves",
+    "id": 8481035,
+    "name": "Samuel Ersson",
     "catches": "L",
     "teams": [
-      "CBJ"
+      "OTT",
+      "PHI"
     ],
-    "shotsFaced": 1878
-  },
-  {
-    "id": 8482821,
-    "name": "Arvid Soderblom",
-    "catches": "L",
-    "teams": [
-      "CHI"
-    ],
-    "shotsFaced": 1861
+    "shotsFaced": 2179
   },
   {
     "id": 8474596,
@@ -327,7 +325,16 @@
     "teams": [
       "NJD"
     ],
-    "shotsFaced": 1853
+    "shotsFaced": 2166
+  },
+  {
+    "id": 8482982,
+    "name": "Jet Greaves",
+    "catches": "L",
+    "teams": [
+      "CBJ"
+    ],
+    "shotsFaced": 2164
   },
   {
     "id": 8477465,
@@ -337,7 +344,25 @@
       "EDM",
       "PIT"
     ],
-    "shotsFaced": 1804
+    "shotsFaced": 2137
+  },
+  {
+    "id": 8476932,
+    "name": "Anthony Stolarz",
+    "catches": "L",
+    "teams": [
+      "TOR"
+    ],
+    "shotsFaced": 2030
+  },
+  {
+    "id": 8482821,
+    "name": "Arvid Soderblom",
+    "catches": "L",
+    "teams": [
+      "CHI"
+    ],
+    "shotsFaced": 1994
   },
   {
     "id": 8476341,
@@ -347,26 +372,25 @@
       "LAK",
       "OTT"
     ],
-    "shotsFaced": 1721
+    "shotsFaced": 1978
   },
   {
-    "id": 8482137,
-    "name": "Yaroslav Askarov",
-    "catches": "R",
-    "teams": [
-      "SJS"
-    ],
-    "shotsFaced": 1699
-  },
-  {
-    "id": 8479312,
-    "name": "Alex Lyon",
+    "id": 8475831,
+    "name": "Philipp Grubauer",
     "catches": "L",
     "teams": [
-      "BUF",
-      "DET"
+      "SEA"
     ],
-    "shotsFaced": 1685
+    "shotsFaced": 1914
+  },
+  {
+    "id": 8482487,
+    "name": "Jakub Dobes",
+    "catches": "L",
+    "teams": [
+      "MTL"
+    ],
+    "shotsFaced": 1904
   },
   {
     "id": 8475809,
@@ -376,25 +400,17 @@
       "COL",
       "NSH"
     ],
-    "shotsFaced": 1671
+    "shotsFaced": 1889
   },
   {
-    "id": 8476932,
-    "name": "Anthony Stolarz",
+    "id": 8479312,
+    "name": "Alex Lyon",
     "catches": "L",
     "teams": [
-      "TOR"
+      "BUF",
+      "DET"
     ],
-    "shotsFaced": 1663
-  },
-  {
-    "id": 8482487,
-    "name": "Jakub Dobes",
-    "catches": "L",
-    "teams": [
-      "MTL"
-    ],
-    "shotsFaced": 1627
+    "shotsFaced": 1821
   },
   {
     "id": 8479292,
@@ -403,25 +419,18 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 1589
+    "shotsFaced": 1774
   },
   {
-    "id": 8475831,
-    "name": "Philipp Grubauer",
+    "id": 8480193,
+    "name": "Daniil Tarasov",
     "catches": "L",
     "teams": [
-      "SEA"
+      "CBJ",
+      "DET",
+      "FLA"
     ],
-    "shotsFaced": 1547
-  },
-  {
-    "id": 8476914,
-    "name": "Joonas Korpisalo",
-    "catches": "L",
-    "teams": [
-      "BOS"
-    ],
-    "shotsFaced": 1544
+    "shotsFaced": 1742
   },
   {
     "id": 8481020,
@@ -431,7 +440,35 @@
       "COL",
       "NSH"
     ],
-    "shotsFaced": 1526
+    "shotsFaced": 1722
+  },
+  {
+    "id": 8482661,
+    "name": "Jesper Wallstedt",
+    "catches": "L",
+    "teams": [
+      "MIN"
+    ],
+    "shotsFaced": 1702
+  },
+  {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov",
+    "catches": "L",
+    "teams": [
+      "CAR"
+    ],
+    "shotsFaced": 1689
+  },
+  {
+    "id": 8476914,
+    "name": "Joonas Korpisalo",
+    "catches": "L",
+    "teams": [
+      "BOS",
+      "NYR"
+    ],
+    "shotsFaced": 1687
   },
   {
     "id": 8479193,
@@ -440,7 +477,17 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 1521
+    "shotsFaced": 1679
+  },
+  {
+    "id": 8481668,
+    "name": "Arturs Silovs",
+    "catches": "L",
+    "teams": [
+      "PIT",
+      "VAN"
+    ],
+    "shotsFaced": 1672
   },
   {
     "id": 8479496,
@@ -453,16 +500,6 @@
     "shotsFaced": 1492
   },
   {
-    "id": 8480193,
-    "name": "Daniil Tarasov",
-    "catches": "L",
-    "teams": [
-      "CBJ",
-      "FLA"
-    ],
-    "shotsFaced": 1469
-  },
-  {
     "id": 8475883,
     "name": "Frederik Andersen",
     "catches": "L",
@@ -472,13 +509,34 @@
     "shotsFaced": 1395
   },
   {
-    "id": 8481611,
-    "name": "Pyotr Kochetkov",
+    "id": 8482447,
+    "name": "Leevi Meril\u00e4inen",
     "catches": "L",
     "teams": [
-      "CAR"
+      "OTT",
+      "VAN"
     ],
-    "shotsFaced": 1362
+    "shotsFaced": 1365
+  },
+  {
+    "id": 8475717,
+    "name": "Calvin Pickard",
+    "catches": "L",
+    "teams": [
+      "EDM",
+      "MIN"
+    ],
+    "shotsFaced": 1335
+  },
+  {
+    "id": 8477992,
+    "name": "Jonas Johansson",
+    "catches": "L",
+    "teams": [
+      "OTT",
+      "TBL"
+    ],
+    "shotsFaced": 1329
   },
   {
     "id": 8471734,
@@ -521,25 +579,6 @@
     "shotsFaced": 1313
   },
   {
-    "id": 8475717,
-    "name": "Calvin Pickard",
-    "catches": "L",
-    "teams": [
-      "EDM"
-    ],
-    "shotsFaced": 1259
-  },
-  {
-    "id": 8481668,
-    "name": "Arturs Silovs",
-    "catches": "L",
-    "teams": [
-      "PIT",
-      "VAN"
-    ],
-    "shotsFaced": 1259
-  },
-  {
     "id": 8477970,
     "name": "Vitek Vanecek",
     "catches": "L",
@@ -551,15 +590,6 @@
     "shotsFaced": 1230
   },
   {
-    "id": 8477992,
-    "name": "Jonas Johansson",
-    "catches": "L",
-    "teams": [
-      "TBL"
-    ],
-    "shotsFaced": 1224
-  },
-  {
     "id": 8477480,
     "name": "Eric Comrie",
     "catches": "L",
@@ -567,6 +597,34 @@
       "WPG"
     ],
     "shotsFaced": 1201
+  },
+  {
+    "id": 8482445,
+    "name": "Devin Cooley",
+    "catches": "L",
+    "teams": [
+      "CGY"
+    ],
+    "shotsFaced": 1199
+  },
+  {
+    "id": 8481033,
+    "name": "Akira Schmid",
+    "catches": "L",
+    "teams": [
+      "FLA",
+      "VGK"
+    ],
+    "shotsFaced": 1181
+  },
+  {
+    "id": 8483548,
+    "name": "Brandon Bussi",
+    "catches": "R",
+    "teams": [
+      "CAR"
+    ],
+    "shotsFaced": 1161
   },
   {
     "id": 8477967,
@@ -578,13 +636,14 @@
     "shotsFaced": 1084
   },
   {
-    "id": 8482661,
-    "name": "Jesper Wallstedt",
+    "id": 8478024,
+    "name": "Ville Husso",
     "catches": "L",
     "teams": [
-      "MIN"
+      "ANA",
+      "DET"
     ],
-    "shotsFaced": 1072
+    "shotsFaced": 1055
   },
   {
     "id": 8473503,
@@ -593,46 +652,38 @@
     "teams": [
       "ANA",
       "BUF",
+      "NYR",
       "OTT"
     ],
-    "shotsFaced": 952
+    "shotsFaced": 960
   },
   {
-    "id": 8483548,
-    "name": "Brandon Bussi",
-    "catches": "R",
+    "id": 8484170,
+    "name": "Jacob Fowler",
+    "catches": "L",
     "teams": [
-      "CAR"
+      "MTL"
     ],
-    "shotsFaced": 913
+    "shotsFaced": 911
   },
   {
-    "id": 8481033,
-    "name": "Akira Schmid",
+    "id": 8483710,
+    "name": "Dennis Hildeby",
+    "catches": "L",
+    "teams": [
+      "TBL",
+      "TOR"
+    ],
+    "shotsFaced": 883
+  },
+  {
+    "id": 8479394,
+    "name": "Carter Hart",
     "catches": "L",
     "teams": [
       "VGK"
     ],
-    "shotsFaced": 881
-  },
-  {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "catches": "L",
-    "teams": [
-      "ANA",
-      "DET"
-    ],
-    "shotsFaced": 870
-  },
-  {
-    "id": 8482445,
-    "name": "Devin Cooley",
-    "catches": "L",
-    "teams": [
-      "CGY"
-    ],
-    "shotsFaced": 847
+    "shotsFaced": 802
   },
   {
     "id": 8478492,
@@ -644,24 +695,6 @@
     "shotsFaced": 752
   },
   {
-    "id": 8482447,
-    "name": "Leevi Meril\u00e4inen",
-    "catches": "L",
-    "teams": [
-      "OTT"
-    ],
-    "shotsFaced": 752
-  },
-  {
-    "id": 8483710,
-    "name": "Dennis Hildeby",
-    "catches": "L",
-    "teams": [
-      "TOR"
-    ],
-    "shotsFaced": 706
-  },
-  {
     "id": 8470594,
     "name": "Marc-Andre Fleury",
     "catches": "L",
@@ -669,6 +702,34 @@
       "MIN"
     ],
     "shotsFaced": 670
+  },
+  {
+    "id": 8484268,
+    "name": "Nikita Tolopilo",
+    "catches": "L",
+    "teams": [
+      "VAN"
+    ],
+    "shotsFaced": 656
+  },
+  {
+    "id": 8482221,
+    "name": "Devon Levi",
+    "catches": "L",
+    "teams": [
+      "BUF",
+      "EDM"
+    ],
+    "shotsFaced": 652
+  },
+  {
+    "id": 8481551,
+    "name": "Colten Ellis",
+    "catches": "L",
+    "teams": [
+      "BUF"
+    ],
+    "shotsFaced": 636
   },
   {
     "id": 8478905,
@@ -680,22 +741,22 @@
     "shotsFaced": 624
   },
   {
-    "id": 8484268,
-    "name": "Nikita Tolopilo",
+    "id": 8482193,
+    "name": "Dylan Garand",
     "catches": "L",
     "teams": [
-      "VAN"
+      "NYR"
     ],
-    "shotsFaced": 608
+    "shotsFaced": 502
   },
   {
-    "id": 8481551,
-    "name": "Colten Ellis",
+    "id": 8473575,
+    "name": "Semyon Varlamov",
     "catches": "L",
     "teams": [
-      "BUF"
+      "NYI"
     ],
-    "shotsFaced": 455
+    "shotsFaced": 479
   },
   {
     "id": 8482783,
@@ -707,13 +768,14 @@
     "shotsFaced": 453
   },
   {
-    "id": 8484170,
-    "name": "Jacob Fowler",
+    "id": 8482076,
+    "name": "Nico Daws",
     "catches": "L",
     "teams": [
-      "MTL"
+      "NJD",
+      "WPG"
     ],
-    "shotsFaced": 448
+    "shotsFaced": 446
   },
   {
     "id": 8482446,
@@ -725,13 +787,13 @@
     "shotsFaced": 425
   },
   {
-    "id": 8479394,
-    "name": "Carter Hart",
-    "catches": "L",
+    "id": 8483703,
+    "name": "Sergei Murashov",
+    "catches": "R",
     "teams": [
-      "VGK"
+      "PIT"
     ],
-    "shotsFaced": 422
+    "shotsFaced": 413
   },
   {
     "id": 8477405,
@@ -741,6 +803,16 @@
       "NYI"
     ],
     "shotsFaced": 342
+  },
+  {
+    "id": 8477484,
+    "name": "Spencer Martin",
+    "catches": "L",
+    "teams": [
+      "CAR",
+      "NYR"
+    ],
+    "shotsFaced": 340
   },
   {
     "id": 8480051,
@@ -753,32 +825,24 @@
     "shotsFaced": 330
   },
   {
-    "id": 8477484,
-    "name": "Spencer Martin",
+    "id": 8482657,
+    "name": "Sebastian Cossa",
     "catches": "L",
     "teams": [
-      "CAR",
-      "NYR"
+      "DET",
+      "UTA"
     ],
-    "shotsFaced": 322
+    "shotsFaced": 292
   },
   {
-    "id": 8473575,
-    "name": "Semyon Varlamov",
+    "id": 8483532,
+    "name": "Clay Stevenson",
     "catches": "L",
     "teams": [
-      "NYI"
+      "WPG",
+      "WSH"
     ],
-    "shotsFaced": 262
-  },
-  {
-    "id": 8482221,
-    "name": "Devon Levi",
-    "catches": "L",
-    "teams": [
-      "BUF"
-    ],
-    "shotsFaced": 258
+    "shotsFaced": 277
   },
   {
     "id": 8484312,
@@ -790,13 +854,23 @@
     "shotsFaced": 219
   },
   {
-    "id": 8482076,
-    "name": "Nico Daws",
+    "id": 8480022,
+    "name": "Michael DiPietro",
     "catches": "L",
     "teams": [
-      "NJD"
+      "BOS"
     ],
-    "shotsFaced": 201
+    "shotsFaced": 206
+  },
+  {
+    "id": 8476316,
+    "name": "Laurent Brossoit",
+    "catches": "L",
+    "teams": [
+      "ANA",
+      "SJS"
+    ],
+    "shotsFaced": 195
   },
   {
     "id": 8482761,
@@ -827,15 +901,6 @@
     "shotsFaced": 158
   },
   {
-    "id": 8483532,
-    "name": "Clay Stevenson",
-    "catches": "L",
-    "teams": [
-      "WSH"
-    ],
-    "shotsFaced": 139
-  },
-  {
     "id": 8481529,
     "name": "Trent Miner",
     "catches": "L",
@@ -845,6 +910,15 @@
     "shotsFaced": 138
   },
   {
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "catches": "L",
+    "teams": [
+      "CHI"
+    ],
+    "shotsFaced": 136
+  },
+  {
     "id": 8474682,
     "name": "Dustin Tokarski",
     "catches": "L",
@@ -852,33 +926,6 @@
       "CAR"
     ],
     "shotsFaced": 132
-  },
-  {
-    "id": 8483703,
-    "name": "Sergei Murashov",
-    "catches": "R",
-    "teams": [
-      "PIT"
-    ],
-    "shotsFaced": 116
-  },
-  {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "catches": "L",
-    "teams": [
-      "CHI"
-    ],
-    "shotsFaced": 111
-  },
-  {
-    "id": 8482193,
-    "name": "Dylan Garand",
-    "catches": "L",
-    "teams": [
-      "NYR"
-    ],
-    "shotsFaced": 96
   },
   {
     "id": 8483668,
@@ -908,6 +955,15 @@
     "shotsFaced": 76
   },
   {
+    "id": 8482949,
+    "name": "Arsenii Sergeev",
+    "catches": "L",
+    "teams": [
+      "CGY"
+    ],
+    "shotsFaced": 62
+  },
+  {
     "id": 8483114,
     "name": "Thomas Milic",
     "catches": "L",
@@ -915,6 +971,15 @@
       "WPG"
     ],
     "shotsFaced": 62
+  },
+  {
+    "id": 8477035,
+    "name": "Matt Tomkins",
+    "catches": "L",
+    "teams": [
+      "EDM"
+    ],
+    "shotsFaced": 50
   },
   {
     "id": 8484910,
@@ -972,6 +1037,15 @@
     "shotsFaced": 38
   },
   {
+    "id": 8485545,
+    "name": "Michal Postava",
+    "catches": "L",
+    "teams": [
+      "DET"
+    ],
+    "shotsFaced": 35
+  },
+  {
     "id": 8480191,
     "name": "Matt Villalta",
     "catches": "L",
@@ -999,15 +1073,6 @@
     "shotsFaced": 29
   },
   {
-    "id": 8482949,
-    "name": "Arsenii Sergeev",
-    "catches": "L",
-    "teams": [
-      "CGY"
-    ],
-    "shotsFaced": 28
-  },
-  {
     "id": 8475839,
     "name": "Louis Domingue",
     "catches": "R",
@@ -1015,15 +1080,6 @@
       "NYR"
     ],
     "shotsFaced": 27
-  },
-  {
-    "id": 8476316,
-    "name": "Laurent Brossoit",
-    "catches": "L",
-    "teams": [
-      "SJS"
-    ],
-    "shotsFaced": 24
   },
   {
     "id": 8478848,
@@ -1035,6 +1091,15 @@
     "shotsFaced": 23
   },
   {
+    "id": 8484900,
+    "name": "Cooper Black",
+    "catches": "L",
+    "teams": [
+      "FLA"
+    ],
+    "shotsFaced": 21
+  },
+  {
     "id": 8478039,
     "name": "Kaapo Kahkonen",
     "catches": "L",
@@ -1044,13 +1109,13 @@
     "shotsFaced": 20
   },
   {
-    "id": 8482657,
-    "name": "Sebastian Cossa",
+    "id": 8483575,
+    "name": "Matt Murray",
     "catches": "L",
     "teams": [
-      "DET"
+      "NSH"
     ],
-    "shotsFaced": 14
+    "shotsFaced": 20
   },
   {
     "id": 8483746,
@@ -1069,15 +1134,6 @@
       "CAR"
     ],
     "shotsFaced": 7
-  },
-  {
-    "id": 8480022,
-    "name": "Michael DiPietro",
-    "catches": "L",
-    "teams": [
-      "BOS"
-    ],
-    "shotsFaced": 2
   },
   {
     "id": 8482668,

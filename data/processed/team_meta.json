@@ -9,8 +9,8 @@
   "UTA": {
     "abbrev": "UTA",
     "name": "Mammoth",
-    "logoLight": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20252026",
-    "logoDark": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg?season=20252026",
+    "logoLight": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "logoDark": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
     "arena": "Delta Center"
   },
   "LAK": {
@@ -30,8 +30,8 @@
   "CHI": {
     "abbrev": "CHI",
     "name": "Blackhawks",
-    "logoLight": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg?season=20252026",
-    "logoDark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg?season=20252026",
+    "logoLight": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+    "logoDark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg",
     "arena": "United Center"
   },
   "VAN": {
@@ -65,8 +65,8 @@
   "DET": {
     "abbrev": "DET",
     "name": "Red Wings",
-    "logoLight": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg?season=20252026",
-    "logoDark": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg?season=20252026",
+    "logoLight": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+    "logoDark": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "arena": "Little Caesars Arena"
   },
   "BUF": {
@@ -177,8 +177,8 @@
   "STL": {
     "abbrev": "STL",
     "name": "Blues",
-    "logoLight": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg?season=20252026",
-    "logoDark": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg?season=20252026",
+    "logoLight": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+    "logoDark": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
     "arena": "Enterprise Center"
   },
   "NYI": {
@@ -205,8 +205,8 @@
   "BOS": {
     "abbrev": "BOS",
     "name": "Bruins",
-    "logoLight": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg?season=20252026",
-    "logoDark": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg?season=20252026",
+    "logoLight": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+    "logoDark": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg",
     "arena": "TD Garden"
   },
   "NYR": {
