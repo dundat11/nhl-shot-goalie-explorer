@@ -1,7 +1,28 @@
 """Shared retry/backoff wrapper for calls to the NHL API, used by every fetch script."""
 
 import time
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+
 import requests
+
+
+def _retry_after_seconds(value: str | None, attempt: int) -> float:
+    """Retry-After is valid as either a number of seconds or an HTTP-date (RFC 9110).
+    Fall back to exponential backoff if the header is absent or unparseable as either."""
+    if value is not None:
+        try:
+            return max(float(value), 0)
+        except ValueError:
+            pass
+        try:
+            retry_at = parsedate_to_datetime(value)
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=timezone.utc)
+            return max((retry_at - datetime.now(timezone.utc)).total_seconds(), 0)
+        except (TypeError, ValueError):
+            pass
+    return 2 ** attempt
 
 
 def fetch_with_retry(url: str, timeout: int = 10, max_retries: int = 3) -> requests.Response:
@@ -20,7 +41,7 @@ def fetch_with_retry(url: str, timeout: int = 10, max_retries: int = 3) -> reque
             continue
 
         if response.status_code == 429:
-            wait = float(response.headers.get("Retry-After", 2 ** attempt))
+            wait = _retry_after_seconds(response.headers.get("Retry-After"), attempt)
             last_exc = requests.exceptions.HTTPError(f"429 Too Many Requests for url: {url}")
             time.sleep(wait)
             continue
