@@ -6,7 +6,7 @@
     "teams": [
       "NSH"
     ],
-    "shotsFaced": 3851
+    "shotsFaced": 3881
   },
   {
     "id": 8478009,
@@ -42,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3551
+    "shotsFaced": 3582
   },
   {
     "id": 8481692,
@@ -136,7 +136,7 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3098
+    "shotsFaced": 3114
   },
   {
     "id": 8475683,
@@ -202,7 +202,7 @@
     "teams": [
       "OTT"
     ],
-    "shotsFaced": 2784
+    "shotsFaced": 2812
   },
   {
     "id": 8476412,
@@ -250,7 +250,7 @@
       "CBJ",
       "DET"
     ],
-    "shotsFaced": 2471
+    "shotsFaced": 2496
   },
   {
     "id": 8478435,
@@ -260,7 +260,7 @@
       "CGY",
       "PHI"
     ],
-    "shotsFaced": 2454
+    "shotsFaced": 2485
   },
   {
     "id": 8477968,
@@ -353,7 +353,7 @@
     "teams": [
       "TOR"
     ],
-    "shotsFaced": 2030
+    "shotsFaced": 2051
   },
   {
     "id": 8482821,
@@ -433,6 +433,16 @@
     "shotsFaced": 1742
   },
   {
+    "id": 8476914,
+    "name": "Joonas Korpisalo",
+    "catches": "L",
+    "teams": [
+      "BOS",
+      "NYR"
+    ],
+    "shotsFaced": 1722
+  },
+  {
     "id": 8481020,
     "name": "Justus Annunen",
     "catches": "L",
@@ -459,16 +469,6 @@
       "CAR"
     ],
     "shotsFaced": 1689
-  },
-  {
-    "id": 8476914,
-    "name": "Joonas Korpisalo",
-    "catches": "L",
-    "teams": [
-      "BOS",
-      "NYR"
-    ],
-    "shotsFaced": 1687
   },
   {
     "id": 8479193,
@@ -608,6 +608,15 @@
     "shotsFaced": 1199
   },
   {
+    "id": 8483548,
+    "name": "Brandon Bussi",
+    "catches": "R",
+    "teams": [
+      "CAR"
+    ],
+    "shotsFaced": 1191
+  },
+  {
     "id": 8481033,
     "name": "Akira Schmid",
     "catches": "L",
@@ -616,15 +625,6 @@
       "VGK"
     ],
     "shotsFaced": 1181
-  },
-  {
-    "id": 8483548,
-    "name": "Brandon Bussi",
-    "catches": "R",
-    "teams": [
-      "CAR"
-    ],
-    "shotsFaced": 1161
   },
   {
     "id": 8477967,
@@ -664,7 +664,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 911
+    "shotsFaced": 932
   },
   {
     "id": 8483710,
@@ -778,6 +778,15 @@
     "shotsFaced": 446
   },
   {
+    "id": 8483703,
+    "name": "Sergei Murashov",
+    "catches": "R",
+    "teams": [
+      "PIT"
+    ],
+    "shotsFaced": 442
+  },
+  {
     "id": 8482446,
     "name": "Joel Blomqvist",
     "catches": "L",
@@ -785,15 +794,6 @@
       "PIT"
     ],
     "shotsFaced": 425
-  },
-  {
-    "id": 8483703,
-    "name": "Sergei Murashov",
-    "catches": "R",
-    "teams": [
-      "PIT"
-    ],
-    "shotsFaced": 413
   },
   {
     "id": 8477405,
@@ -882,6 +882,15 @@
     "shotsFaced": 189
   },
   {
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "catches": "L",
+    "teams": [
+      "CHI"
+    ],
+    "shotsFaced": 162
+  },
+  {
     "id": 8476899,
     "name": "Matt Murray",
     "catches": "L",
@@ -908,15 +917,6 @@
       "COL"
     ],
     "shotsFaced": 138
-  },
-  {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "catches": "L",
-    "teams": [
-      "CHI"
-    ],
-    "shotsFaced": 136
   },
   {
     "id": 8474682,
