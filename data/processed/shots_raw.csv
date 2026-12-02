@@ -360043,3 +360043,1010 @@ gameId,date,season,homeTeam,awayTeam,period,periodType,timeInPeriod,eventType,sh
 2026020434,2026-11-30,20262027,WPG,CHI,3,REG,19:40,shot-on-goal,WPG,True,CHI,-84,-2,snap,False,True,8482123.0,Drew Commesso
 2026020434,2026-11-30,20262027,WPG,CHI,3,REG,19:41,blocked-shot,WPG,True,CHI,-84,4,,False,False,,
 2026020434,2026-11-30,20262027,WPG,CHI,3,REG,19:44,missed-shot,WPG,True,CHI,-82,25,wrist,False,False,8482123.0,Drew Commesso
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,00:42,shot-on-goal,MIN,False,ANA,-66,21,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,00:47,blocked-shot,MIN,False,ANA,-72,7,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,00:50,shot-on-goal,MIN,False,ANA,-71,-30,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,00:51,blocked-shot,MIN,False,ANA,-79,10,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,01:01,blocked-shot,ANA,True,MIN,59,19,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,01:21,missed-shot,ANA,True,MIN,73,-10,snap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,02:00,shot-on-goal,ANA,True,MIN,61,24,wrist,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,02:52,blocked-shot,ANA,True,MIN,71,23,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,02:54,shot-on-goal,ANA,True,MIN,85,4,tip-in,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,03:27,missed-shot,ANA,True,MIN,71,-26,snap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,03:46,missed-shot,ANA,True,MIN,57,16,wrist,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,06:11,blocked-shot,ANA,True,MIN,74,8,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,08:01,goal,ANA,True,MIN,77,-2,wrist,True,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,08:23,missed-shot,MIN,False,ANA,-54,-36,snap,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,11:55,missed-shot,ANA,True,MIN,86,27,slap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,13:06,missed-shot,MIN,False,ANA,-30,-29,snap,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,13:16,missed-shot,ANA,True,MIN,40,16,snap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,14:46,shot-on-goal,MIN,False,ANA,-16,10,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,15:04,blocked-shot,MIN,False,ANA,-70,-1,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,15:37,missed-shot,MIN,False,ANA,-68,-7,tip-in,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,16:22,missed-shot,MIN,False,ANA,-69,-5,tip-in,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,16:57,blocked-shot,MIN,False,ANA,-76,-6,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,17:04,blocked-shot,ANA,True,MIN,72,-1,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,17:11,blocked-shot,MIN,False,ANA,-30,28,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,18:40,shot-on-goal,MIN,False,ANA,-67,6,tip-in,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,18:41,shot-on-goal,MIN,False,ANA,-83,5,tip-in,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,18:42,shot-on-goal,MIN,False,ANA,-83,5,tip-in,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,18:57,shot-on-goal,ANA,True,MIN,87,-6,tip-in,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,19:01,shot-on-goal,ANA,True,MIN,31,-4,snap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,19:02,shot-on-goal,ANA,True,MIN,79,-6,backhand,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,19:06,shot-on-goal,ANA,True,MIN,35,-10,slap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,19:51,shot-on-goal,MIN,False,ANA,-83,0,tip-in,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,19:52,shot-on-goal,MIN,False,ANA,-81,4,tip-in,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,1,REG,19:53,shot-on-goal,MIN,False,ANA,-84,1,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,00:16,blocked-shot,MIN,False,ANA,76,6,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,00:22,blocked-shot,MIN,False,ANA,70,-3,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,00:25,missed-shot,MIN,False,ANA,52,-35,wrist,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,00:40,shot-on-goal,ANA,True,MIN,-52,32,snap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,01:16,goal,MIN,False,ANA,87,-4,tip-in,True,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,02:03,goal,ANA,True,MIN,-85,-14,wrist,True,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,03:35,shot-on-goal,MIN,False,ANA,53,-25,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,04:02,missed-shot,MIN,False,ANA,60,0,snap,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,04:24,goal,MIN,False,ANA,64,-15,wrist,True,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,04:38,shot-on-goal,MIN,False,ANA,44,-23,wrist,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,04:55,shot-on-goal,MIN,False,ANA,88,-4,wrap-around,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,05:14,shot-on-goal,ANA,True,MIN,-59,-19,snap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,05:30,goal,MIN,False,ANA,52,-16,slap,True,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,06:24,goal,ANA,True,MIN,-80,-1,tip-in,True,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,06:42,shot-on-goal,ANA,True,MIN,-49,-3,wrist,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,06:45,blocked-shot,ANA,True,MIN,-75,-1,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,06:58,shot-on-goal,MIN,False,ANA,48,29,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,07:24,blocked-shot,ANA,True,MIN,-74,13,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,08:11,missed-shot,ANA,True,MIN,-88,16,backhand,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,09:24,missed-shot,ANA,True,MIN,-63,19,wrist,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,10:17,shot-on-goal,ANA,True,MIN,-45,-32,slap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,10:36,blocked-shot,ANA,True,MIN,-60,23,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,10:44,missed-shot,ANA,True,MIN,-85,-10,wrist,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,10:55,blocked-shot,ANA,True,MIN,-69,-6,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,11:44,missed-shot,ANA,True,MIN,-56,-24,snap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,12:23,shot-on-goal,ANA,True,MIN,-28,37,wrist,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,14:03,blocked-shot,ANA,True,MIN,-76,-17,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,14:07,missed-shot,ANA,True,MIN,-76,-20,snap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,14:16,blocked-shot,ANA,True,MIN,-84,-6,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,15:13,missed-shot,MIN,False,ANA,85,8,backhand,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,15:16,missed-shot,MIN,False,ANA,83,-7,tip-in,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,15:36,shot-on-goal,MIN,False,ANA,58,37,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,15:49,blocked-shot,ANA,True,MIN,-61,-28,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,17:20,missed-shot,ANA,True,MIN,-84,-10,tip-in,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,2,REG,17:38,blocked-shot,ANA,True,MIN,-53,-6,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,00:27,missed-shot,MIN,False,ANA,-50,-31,slap,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,01:13,missed-shot,ANA,True,MIN,37,-3,snap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,01:39,missed-shot,ANA,True,MIN,89,-6,wrap-around,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,02:47,shot-on-goal,MIN,False,ANA,-78,-28,wrist,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,03:39,shot-on-goal,MIN,False,ANA,-77,-13,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,03:58,shot-on-goal,MIN,False,ANA,-50,-5,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,04:12,shot-on-goal,ANA,True,MIN,76,-4,backhand,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,04:13,missed-shot,ANA,True,MIN,78,12,backhand,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,04:30,shot-on-goal,MIN,False,ANA,-33,39,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,04:32,shot-on-goal,MIN,False,ANA,-77,-10,wrist,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,05:01,shot-on-goal,MIN,False,ANA,-77,-5,deflected,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,07:13,shot-on-goal,ANA,True,MIN,67,-29,snap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,07:18,blocked-shot,ANA,True,MIN,78,-8,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,08:34,shot-on-goal,MIN,False,ANA,-62,-19,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,08:47,blocked-shot,MIN,False,ANA,-83,-23,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,08:51,blocked-shot,MIN,False,ANA,-51,-3,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,08:57,missed-shot,MIN,False,ANA,-33,31,snap,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,09:02,missed-shot,MIN,False,ANA,-47,36,snap,False,False,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,09:10,blocked-shot,MIN,False,ANA,-38,-17,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,09:45,blocked-shot,ANA,True,MIN,65,13,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,09:59,shot-on-goal,ANA,True,MIN,85,-1,tip-in,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,10:14,missed-shot,ANA,True,MIN,82,20,snap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,10:37,shot-on-goal,MIN,False,ANA,77,-8,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,12:01,goal,MIN,False,ANA,-88,-1,backhand,True,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,12:38,shot-on-goal,ANA,True,MIN,44,-39,snap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,12:51,shot-on-goal,ANA,True,MIN,84,-6,wrist,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,13:36,shot-on-goal,ANA,True,MIN,81,12,wrist,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,14:21,missed-shot,ANA,True,MIN,45,5,wrist,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,14:22,blocked-shot,ANA,True,MIN,85,-22,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,14:51,missed-shot,ANA,True,MIN,29,-7,wrist,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,15:17,shot-on-goal,ANA,True,MIN,76,17,wrist,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,15:57,shot-on-goal,MIN,False,ANA,-70,-9,tip-in,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,17:00,shot-on-goal,ANA,True,MIN,57,-30,snap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,17:13,shot-on-goal,MIN,False,ANA,-79,-6,snap,False,True,8476316.0,Laurent Brossoit
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,18:24,blocked-shot,MIN,False,ANA,-43,-17,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,18:58,shot-on-goal,ANA,True,MIN,84,3,tip-in,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,19:06,blocked-shot,ANA,True,MIN,59,4,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,19:12,shot-on-goal,ANA,True,MIN,83,3,tip-in,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,19:24,missed-shot,ANA,True,MIN,69,-29,slap,False,False,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,19:52,blocked-shot,ANA,True,MIN,69,14,,False,False,,
+2026020443,2026-12-01,20262027,ANA,MIN,3,REG,19:56,goal,ANA,True,MIN,86,-16,snap,True,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,4,OT,00:25,shot-on-goal,ANA,True,MIN,-58,-4,snap,False,True,8482661.0,Jesper Wallstedt
+2026020443,2026-12-01,20262027,ANA,MIN,4,OT,00:47,goal,MIN,False,ANA,69,13,snap,True,True,8476316.0,Laurent Brossoit
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,00:19,shot-on-goal,COL,False,BOS,-28,35,slap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,01:14,goal,COL,False,BOS,-58,3,tip-in,True,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,01:32,shot-on-goal,COL,False,BOS,-80,1,backhand,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,01:46,shot-on-goal,COL,False,BOS,-14,7,deflected,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,02:25,blocked-shot,COL,False,BOS,-67,19,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,03:08,blocked-shot,BOS,True,COL,33,-13,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,03:15,shot-on-goal,COL,False,BOS,-74,6,backhand,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,04:04,blocked-shot,COL,False,BOS,-40,-20,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,04:29,shot-on-goal,COL,False,BOS,-27,36,snap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,04:40,shot-on-goal,COL,False,BOS,-72,-20,snap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,06:19,shot-on-goal,COL,False,BOS,-44,-11,snap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,06:25,shot-on-goal,BOS,True,COL,37,8,backhand,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,07:03,shot-on-goal,BOS,True,COL,30,-23,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,07:23,missed-shot,BOS,True,COL,86,-6,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,07:48,missed-shot,BOS,True,COL,59,-19,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,08:33,shot-on-goal,BOS,True,COL,83,-21,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,08:38,shot-on-goal,BOS,True,COL,64,26,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,09:15,shot-on-goal,BOS,True,COL,32,-25,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,09:23,goal,BOS,True,COL,70,9,tip-in,True,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,09:26,missed-shot,COL,False,BOS,-37,-30,wrist,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,09:55,blocked-shot,COL,False,BOS,-65,-15,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,09:58,missed-shot,COL,False,BOS,-63,15,tip-in,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,10:20,missed-shot,COL,False,BOS,-67,16,wrist,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,10:38,shot-on-goal,BOS,True,COL,80,-5,backhand,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,11:15,missed-shot,BOS,True,COL,72,-5,tip-in,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,11:45,missed-shot,BOS,True,COL,53,-13,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,12:53,shot-on-goal,BOS,True,COL,37,-19,snap,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,13:00,blocked-shot,BOS,True,COL,70,3,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,13:42,blocked-shot,BOS,True,COL,76,-5,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,13:55,shot-on-goal,BOS,True,COL,32,-17,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,14:29,missed-shot,BOS,True,COL,33,-1,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,15:58,blocked-shot,COL,False,BOS,-62,-6,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,16:06,shot-on-goal,COL,False,BOS,-63,-16,backhand,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,16:10,shot-on-goal,COL,False,BOS,-33,-39,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,16:23,missed-shot,COL,False,BOS,-63,-10,tip-in,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,16:56,blocked-shot,BOS,True,COL,68,-6,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,17:38,shot-on-goal,BOS,True,COL,72,32,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,18:25,shot-on-goal,BOS,True,COL,33,-37,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,1,REG,18:26,shot-on-goal,BOS,True,COL,82,0,backhand,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,00:09,blocked-shot,BOS,True,COL,-68,-37,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,00:53,shot-on-goal,COL,False,BOS,51,9,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,01:12,missed-shot,COL,False,BOS,61,22,tip-in,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,02:00,missed-shot,COL,False,BOS,53,-16,wrist,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,02:31,shot-on-goal,COL,False,BOS,40,-34,snap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,02:33,shot-on-goal,COL,False,BOS,76,0,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,03:01,blocked-shot,BOS,True,COL,-69,-4,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,03:10,missed-shot,BOS,True,COL,-29,35,tip-in,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,03:51,blocked-shot,BOS,True,COL,-65,8,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,03:55,blocked-shot,BOS,True,COL,-82,6,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,03:59,blocked-shot,BOS,True,COL,-71,33,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,04:02,shot-on-goal,BOS,True,COL,-62,32,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,04:53,blocked-shot,COL,False,BOS,41,28,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,05:08,missed-shot,COL,False,BOS,63,-11,tip-in,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,05:48,blocked-shot,COL,False,BOS,72,-8,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,05:56,blocked-shot,BOS,True,COL,-63,19,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,06:06,shot-on-goal,BOS,True,COL,-86,-11,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,07:35,shot-on-goal,COL,False,BOS,77,-1,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,07:51,blocked-shot,COL,False,BOS,65,-19,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,07:55,shot-on-goal,COL,False,BOS,68,-31,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,09:04,goal,COL,False,BOS,52,-14,wrist,True,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,09:42,missed-shot,BOS,True,COL,-84,-32,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,09:54,shot-on-goal,COL,False,BOS,69,1,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,10:01,shot-on-goal,COL,False,BOS,78,-7,backhand,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,10:02,shot-on-goal,COL,False,BOS,76,-2,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,10:05,blocked-shot,COL,False,BOS,60,-2,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,10:06,shot-on-goal,COL,False,BOS,73,-1,between-legs,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,10:14,blocked-shot,COL,False,BOS,71,16,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,10:31,blocked-shot,BOS,True,COL,-77,-6,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,11:07,blocked-shot,COL,False,BOS,71,6,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,11:13,blocked-shot,COL,False,BOS,57,18,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,11:26,shot-on-goal,BOS,True,COL,-43,-18,snap,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,12:17,blocked-shot,COL,False,BOS,76,5,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,12:19,shot-on-goal,COL,False,BOS,78,-4,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,12:23,goal,COL,False,BOS,77,3,snap,True,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,12:31,blocked-shot,BOS,True,COL,-48,-32,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,13:12,shot-on-goal,BOS,True,COL,-49,38,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,13:34,shot-on-goal,BOS,True,COL,-38,-31,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,13:50,missed-shot,BOS,True,COL,-59,22,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,13:52,shot-on-goal,BOS,True,COL,-85,3,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,14:01,blocked-shot,BOS,True,COL,-81,2,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,14:04,goal,BOS,True,COL,-83,4,snap,True,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,14:11,blocked-shot,BOS,True,COL,-80,-26,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,15:03,blocked-shot,COL,False,BOS,81,3,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,15:11,shot-on-goal,COL,False,BOS,80,-4,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,15:20,blocked-shot,COL,False,BOS,69,12,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,15:40,missed-shot,COL,False,BOS,80,1,tip-in,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,16:06,shot-on-goal,COL,False,BOS,30,22,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,16:30,blocked-shot,COL,False,BOS,47,31,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,16:33,shot-on-goal,COL,False,BOS,43,11,slap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,17:26,blocked-shot,COL,False,BOS,73,4,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,17:34,shot-on-goal,COL,False,BOS,50,-14,snap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,17:36,missed-shot,COL,False,BOS,72,-7,wrist,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,18:15,shot-on-goal,COL,False,BOS,80,-5,tip-in,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,18:31,shot-on-goal,COL,False,BOS,71,-18,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,19:25,missed-shot,BOS,True,COL,-33,-19,snap,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,19:28,blocked-shot,BOS,True,COL,-65,22,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,19:34,blocked-shot,BOS,True,COL,-76,31,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,19:36,missed-shot,BOS,True,COL,-38,-26,snap,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,2,REG,19:41,missed-shot,BOS,True,COL,-58,-26,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,00:14,shot-on-goal,COL,False,BOS,-79,-9,tip-in,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,03:15,missed-shot,COL,False,BOS,-49,-3,wrist,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,03:38,missed-shot,COL,False,BOS,-60,2,slap,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,03:44,shot-on-goal,COL,False,BOS,-41,0,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,03:53,blocked-shot,BOS,True,COL,58,-6,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,04:44,missed-shot,COL,False,BOS,-43,-7,slap,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,04:46,blocked-shot,COL,False,BOS,-88,5,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,04:47,shot-on-goal,COL,False,BOS,-88,6,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,04:48,blocked-shot,COL,False,BOS,-82,1,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,04:58,missed-shot,COL,False,BOS,-60,22,slap,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,05:27,shot-on-goal,COL,False,BOS,-41,3,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,05:36,missed-shot,COL,False,BOS,-61,-26,slap,False,False,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,06:58,shot-on-goal,COL,False,BOS,-79,-34,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,07:02,shot-on-goal,COL,False,BOS,-50,-35,snap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,07:04,goal,COL,False,BOS,-88,1,snap,True,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,08:30,shot-on-goal,BOS,True,COL,77,9,tip-in,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,08:53,shot-on-goal,BOS,True,COL,91,-23,backhand,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,09:00,missed-shot,BOS,True,COL,52,5,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,09:44,blocked-shot,BOS,True,COL,42,23,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,09:51,goal,BOS,True,COL,89,-6,wrap-around,True,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,10:03,missed-shot,BOS,True,COL,57,20,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,10:12,blocked-shot,BOS,True,COL,77,-13,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,10:37,shot-on-goal,COL,False,BOS,-69,8,snap,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,11:01,blocked-shot,BOS,True,COL,57,-31,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,13:14,missed-shot,BOS,True,COL,52,-25,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,14:26,blocked-shot,COL,False,BOS,-54,-27,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,14:31,shot-on-goal,COL,False,BOS,-79,-3,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,17:14,blocked-shot,BOS,True,COL,74,-2,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,17:30,shot-on-goal,COL,False,BOS,-68,1,wrist,False,True,8480280.0,Jeremy Swayman
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,18:04,missed-shot,COL,False,BOS,89,23,wrist,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,18:23,goal,COL,False,BOS,96,23,wrist,True,True,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,18:37,missed-shot,BOS,True,COL,34,-37,wrist,False,False,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,18:45,blocked-shot,COL,False,BOS,-44,-22,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,19:03,shot-on-goal,BOS,True,COL,49,27,wrist,False,True,8478406.0,Mackenzie Blackwood
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,19:23,blocked-shot,COL,False,BOS,2,30,,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,19:35,missed-shot,COL,False,BOS,-54,34,snap,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,19:38,missed-shot,COL,False,BOS,-83,-38,wrist,False,False,,
+2026020440,2026-12-01,20262027,BOS,COL,3,REG,19:51,goal,COL,False,BOS,-44,20,wrist,True,True,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,00:36,goal,CGY,False,DET,55,-9,slap,True,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,00:49,blocked-shot,DET,True,CGY,-54,-17,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,01:03,missed-shot,DET,True,CGY,-56,13,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,01:11,missed-shot,CGY,False,DET,82,-1,wrist,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,02:35,shot-on-goal,CGY,False,DET,57,-18,wrist,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,03:32,shot-on-goal,DET,True,CGY,-31,-41,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,03:59,missed-shot,CGY,False,DET,53,-35,wrist,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,04:15,shot-on-goal,CGY,False,DET,59,-2,slap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,04:58,shot-on-goal,DET,True,CGY,52,22,wrist,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,05:17,shot-on-goal,CGY,False,DET,85,-3,tip-in,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,05:42,shot-on-goal,CGY,False,DET,85,9,backhand,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,06:27,shot-on-goal,CGY,False,DET,62,-17,snap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,07:15,shot-on-goal,DET,True,CGY,-36,14,slap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,08:40,missed-shot,DET,True,CGY,-77,4,tip-in,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,10:23,missed-shot,CGY,False,DET,74,-16,tip-in,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,11:04,missed-shot,DET,True,CGY,-27,24,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,12:15,missed-shot,DET,True,CGY,-67,-12,tip-in,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,13:04,missed-shot,CGY,False,DET,57,16,snap,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,13:10,shot-on-goal,CGY,False,DET,71,-20,snap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,13:49,shot-on-goal,CGY,False,DET,50,12,snap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,14:10,blocked-shot,CGY,False,DET,47,30,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,14:14,shot-on-goal,CGY,False,DET,35,40,wrist,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,15:14,shot-on-goal,DET,True,CGY,-68,-16,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,15:24,blocked-shot,DET,True,CGY,-80,0,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,15:27,blocked-shot,DET,True,CGY,-46,-33,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,16:02,blocked-shot,CGY,False,DET,68,2,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,16:21,goal,CGY,False,DET,54,12,slap,True,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,16:31,shot-on-goal,DET,True,CGY,-57,11,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,16:44,blocked-shot,DET,True,CGY,-83,-5,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,16:50,shot-on-goal,DET,True,CGY,-80,-1,tip-in,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,17:00,shot-on-goal,DET,True,CGY,-77,14,slap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,17:12,blocked-shot,DET,True,CGY,-64,-12,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,17:48,missed-shot,DET,True,CGY,-64,12,tip-in,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,18:38,shot-on-goal,DET,True,CGY,-68,-6,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,18:41,goal,DET,True,CGY,-79,-2,poke,True,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,1,REG,19:15,blocked-shot,CGY,False,DET,66,19,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,00:21,blocked-shot,CGY,False,DET,-47,33,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,01:09,shot-on-goal,DET,True,CGY,55,15,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,01:20,shot-on-goal,DET,True,CGY,81,-8,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,01:41,shot-on-goal,DET,True,CGY,35,40,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,02:33,blocked-shot,DET,True,CGY,67,-8,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,04:23,blocked-shot,CGY,False,DET,-88,7,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,04:39,missed-shot,DET,True,CGY,51,25,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,05:09,missed-shot,DET,True,CGY,37,13,slap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,05:45,shot-on-goal,DET,True,CGY,29,39,wrist,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,06:15,missed-shot,CGY,False,DET,-80,-30,wrist,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,07:05,shot-on-goal,CGY,False,DET,-43,16,slap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,07:06,shot-on-goal,CGY,False,DET,-67,1,slap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,08:10,missed-shot,CGY,False,DET,-35,-34,slap,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,08:32,missed-shot,CGY,False,DET,-48,20,wrist,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,09:16,missed-shot,DET,True,CGY,50,-11,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,09:17,missed-shot,DET,True,CGY,71,-18,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,10:19,blocked-shot,DET,True,CGY,82,-10,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,10:23,shot-on-goal,DET,True,CGY,43,40,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,11:28,blocked-shot,DET,True,CGY,80,-2,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,11:29,blocked-shot,DET,True,CGY,78,-6,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,11:30,blocked-shot,DET,True,CGY,86,-10,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,13:03,blocked-shot,DET,True,CGY,67,11,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,13:05,shot-on-goal,DET,True,CGY,75,7,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,13:08,missed-shot,DET,True,CGY,87,8,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,13:20,shot-on-goal,DET,True,CGY,64,-21,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,16:21,shot-on-goal,DET,True,CGY,79,-12,wrist,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,16:39,shot-on-goal,DET,True,CGY,50,-10,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,18:16,shot-on-goal,DET,True,CGY,71,4,tip-in,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,18:23,blocked-shot,DET,True,CGY,68,5,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,18:25,missed-shot,DET,True,CGY,70,-21,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,2,REG,19:18,shot-on-goal,DET,True,CGY,43,-17,slap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,00:52,missed-shot,DET,True,CGY,-61,23,wrist,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,00:53,shot-on-goal,DET,True,CGY,-73,24,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,02:38,shot-on-goal,DET,True,CGY,-57,-4,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,05:06,shot-on-goal,DET,True,CGY,-51,-26,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,06:03,shot-on-goal,DET,True,CGY,-53,24,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,06:07,blocked-shot,DET,True,CGY,-67,7,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,07:15,shot-on-goal,DET,True,CGY,-65,25,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,07:24,shot-on-goal,DET,True,CGY,-80,7,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,08:11,shot-on-goal,DET,True,CGY,-87,-12,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,09:03,blocked-shot,DET,True,CGY,-71,23,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,09:40,shot-on-goal,CGY,False,DET,28,29,wrist,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,13:04,blocked-shot,CGY,False,DET,68,-6,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,13:22,blocked-shot,DET,True,CGY,-63,-18,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,13:46,shot-on-goal,DET,True,CGY,-29,18,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,15:00,shot-on-goal,CGY,False,DET,40,-33,snap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,15:11,shot-on-goal,CGY,False,DET,33,-26,snap,False,True,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,15:33,shot-on-goal,DET,True,CGY,-71,16,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,15:42,shot-on-goal,DET,True,CGY,-52,31,snap,False,True,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,16:56,blocked-shot,DET,True,CGY,-72,-18,,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,17:06,missed-shot,CGY,False,DET,35,-35,snap,False,False,8480193.0,Daniil Tarasov
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,18:26,missed-shot,DET,True,CGY,-77,-22,snap,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,18:49,missed-shot,DET,True,CGY,-79,-4,tip-in,False,False,8482445.0,Devin Cooley
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,19:07,missed-shot,CGY,False,DET,-44,-17,wrist,False,False,,
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,19:19,goal,CGY,False,DET,87,-3,tip-in,True,True,,
+2026020436,2026-12-01,20262027,DET,CGY,3,REG,19:28,shot-on-goal,CGY,False,DET,56,38,wrist,False,True,8480193.0,Daniil Tarasov
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,04:18,shot-on-goal,BUF,False,EDM,-67,-11,tip-in,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,04:53,shot-on-goal,EDM,True,BUF,49,-37,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,05:00,blocked-shot,EDM,True,BUF,70,-5,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,05:56,shot-on-goal,EDM,True,BUF,41,-22,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,05:59,blocked-shot,EDM,True,BUF,42,29,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,06:12,missed-shot,EDM,True,BUF,29,-28,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,06:38,shot-on-goal,BUF,False,EDM,-22,0,tip-in,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,07:25,missed-shot,EDM,True,BUF,30,7,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,07:47,shot-on-goal,BUF,False,EDM,-60,-5,backhand,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,07:59,shot-on-goal,BUF,False,EDM,-27,-14,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,08:28,shot-on-goal,EDM,True,BUF,81,-18,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,09:57,blocked-shot,EDM,True,BUF,54,-18,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,10:01,shot-on-goal,EDM,True,BUF,51,-9,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,10:22,blocked-shot,EDM,True,BUF,78,6,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,10:50,blocked-shot,EDM,True,BUF,39,-3,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,10:59,shot-on-goal,BUF,False,EDM,-61,-5,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,12:03,blocked-shot,EDM,True,BUF,48,-18,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,12:29,missed-shot,BUF,False,EDM,-83,5,tip-in,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,12:55,shot-on-goal,BUF,False,EDM,-55,35,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,13:27,shot-on-goal,EDM,True,BUF,58,20,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,14:11,shot-on-goal,BUF,False,EDM,-78,16,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,15:30,shot-on-goal,BUF,False,EDM,-83,0,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,15:31,goal,BUF,False,EDM,-81,2,snap,True,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,16:15,shot-on-goal,EDM,True,BUF,85,-15,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,16:35,blocked-shot,BUF,False,EDM,-50,-23,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,16:37,shot-on-goal,BUF,False,EDM,-75,-18,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,18:14,shot-on-goal,BUF,False,EDM,-63,-28,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,18:31,blocked-shot,BUF,False,EDM,-48,-10,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,18:46,blocked-shot,EDM,True,BUF,77,9,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,18:59,blocked-shot,EDM,True,BUF,59,-8,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,1,REG,19:45,blocked-shot,EDM,True,BUF,35,32,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,00:16,blocked-shot,EDM,True,BUF,-46,-10,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,01:01,blocked-shot,EDM,True,BUF,-73,13,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,01:41,blocked-shot,EDM,True,BUF,-53,27,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,02:07,missed-shot,EDM,True,BUF,-77,22,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,02:53,missed-shot,EDM,True,BUF,-38,20,slap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,03:16,blocked-shot,EDM,True,BUF,-80,5,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,03:33,shot-on-goal,BUF,False,EDM,55,12,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,03:59,goal,BUF,False,EDM,66,26,snap,True,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,04:37,shot-on-goal,EDM,True,BUF,-41,27,slap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,05:13,shot-on-goal,BUF,False,EDM,56,-27,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,07:05,shot-on-goal,EDM,True,BUF,-45,-8,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,07:13,shot-on-goal,EDM,True,BUF,-46,17,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,07:57,blocked-shot,EDM,True,BUF,-41,24,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,08:13,missed-shot,EDM,True,BUF,-63,-33,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,08:40,blocked-shot,EDM,True,BUF,-56,-24,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,09:35,missed-shot,EDM,True,BUF,-75,-7,tip-in,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,09:38,missed-shot,EDM,True,BUF,-87,-8,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,10:47,shot-on-goal,EDM,True,BUF,-42,-13,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,10:48,shot-on-goal,EDM,True,BUF,-59,10,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,11:33,missed-shot,EDM,True,BUF,-44,-35,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,12:42,blocked-shot,BUF,False,EDM,61,-5,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,12:44,shot-on-goal,BUF,False,EDM,80,9,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,13:45,shot-on-goal,BUF,False,EDM,43,35,slap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,13:47,shot-on-goal,BUF,False,EDM,66,-16,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,13:48,missed-shot,BUF,False,EDM,80,-7,snap,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,13:50,shot-on-goal,BUF,False,EDM,93,-6,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,14:31,blocked-shot,EDM,True,BUF,-49,24,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,14:35,missed-shot,EDM,True,BUF,-43,-18,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,14:57,missed-shot,EDM,True,BUF,-34,-4,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,15:08,blocked-shot,EDM,True,BUF,-71,-11,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,15:49,missed-shot,EDM,True,BUF,-35,29,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,15:59,shot-on-goal,BUF,False,EDM,66,-19,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,17:14,missed-shot,EDM,True,BUF,-74,31,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,17:35,blocked-shot,EDM,True,BUF,-66,6,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,18:17,missed-shot,EDM,True,BUF,-68,11,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,18:19,shot-on-goal,EDM,True,BUF,-88,-2,backhand,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,18:28,blocked-shot,BUF,False,EDM,65,5,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,18:29,shot-on-goal,BUF,False,EDM,66,0,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,18:39,shot-on-goal,EDM,True,BUF,-79,21,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,18:55,goal,EDM,True,BUF,-79,5,snap,True,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,2,REG,19:23,missed-shot,BUF,False,EDM,72,-3,tip-in,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,00:13,missed-shot,EDM,True,BUF,61,-4,tip-in,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,00:16,missed-shot,EDM,True,BUF,80,6,deflected,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,00:20,shot-on-goal,EDM,True,BUF,46,29,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,00:35,shot-on-goal,EDM,True,BUF,70,1,tip-in,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,00:37,goal,EDM,True,BUF,82,-1,snap,True,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,02:47,blocked-shot,BUF,False,EDM,-80,0,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,03:42,missed-shot,EDM,True,BUF,84,-1,backhand,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,05:29,blocked-shot,BUF,False,EDM,-59,-14,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,06:31,shot-on-goal,BUF,False,EDM,-83,0,tip-in,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,06:33,blocked-shot,BUF,False,EDM,-75,-6,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,07:59,blocked-shot,BUF,False,EDM,-79,4,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,08:43,blocked-shot,BUF,False,EDM,-78,5,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,09:17,blocked-shot,BUF,False,EDM,-78,1,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,09:37,shot-on-goal,EDM,True,BUF,69,-32,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,09:41,shot-on-goal,EDM,True,BUF,34,32,slap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,10:11,blocked-shot,BUF,False,EDM,-72,7,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,10:28,shot-on-goal,BUF,False,EDM,-88,-5,wrap-around,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,10:32,shot-on-goal,BUF,False,EDM,-66,-24,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,12:43,shot-on-goal,BUF,False,EDM,-67,27,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,13:37,shot-on-goal,EDM,True,BUF,52,6,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,14:24,blocked-shot,EDM,True,BUF,82,0,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,14:44,missed-shot,EDM,True,BUF,76,-20,snap,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,15:09,shot-on-goal,EDM,True,BUF,31,41,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,15:59,missed-shot,BUF,False,EDM,-30,6,snap,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,17:07,blocked-shot,EDM,True,BUF,77,8,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,17:52,blocked-shot,EDM,True,BUF,45,-12,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,17:53,blocked-shot,EDM,True,BUF,87,-9,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,17:55,shot-on-goal,EDM,True,BUF,81,0,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,18:06,missed-shot,EDM,True,BUF,76,-18,backhand,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,18:56,missed-shot,BUF,False,EDM,-3,-36,snap,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,19:01,missed-shot,BUF,False,EDM,-48,-13,slap,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,3,REG,19:47,blocked-shot,EDM,True,BUF,78,3,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,00:41,shot-on-goal,BUF,False,EDM,79,2,tip-in,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,01:08,shot-on-goal,BUF,False,EDM,52,18,slap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,01:24,shot-on-goal,BUF,False,EDM,60,19,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,01:50,shot-on-goal,BUF,False,EDM,82,2,deflected,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,02:17,blocked-shot,BUF,False,EDM,73,12,,False,False,,
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,02:26,shot-on-goal,BUF,False,EDM,63,24,slap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,02:32,shot-on-goal,BUF,False,EDM,62,19,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,03:07,missed-shot,BUF,False,EDM,79,-1,tip-in,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,04:03,missed-shot,EDM,True,BUF,-77,14,bat,False,False,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,4,OT,04:48,shot-on-goal,BUF,False,EDM,-95,-11,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,5,SO,00:00,goal,EDM,True,BUF,79,0,snap,True,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,5,SO,00:00,missed-shot,BUF,False,EDM,-81,2,backhand,False,False,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,5,SO,00:00,shot-on-goal,EDM,True,BUF,81,5,snap,False,True,8481551.0,Colten Ellis
+2026020441,2026-12-01,20262027,EDM,BUF,5,SO,00:00,shot-on-goal,BUF,False,EDM,-75,3,snap,False,True,8482221.0,Devon Levi
+2026020441,2026-12-01,20262027,EDM,BUF,5,SO,00:00,goal,EDM,True,BUF,70,0,snap,True,True,8481551.0,Colten Ellis
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,01:56,blocked-shot,VGK,False,LAK,75,2,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,04:44,blocked-shot,VGK,False,LAK,71,26,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,05:40,shot-on-goal,VGK,False,LAK,39,10,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,06:28,shot-on-goal,VGK,False,LAK,48,-17,snap,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,08:18,blocked-shot,LAK,True,VGK,-65,12,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,09:12,missed-shot,VGK,False,LAK,74,8,tip-in,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,10:11,missed-shot,VGK,False,LAK,27,6,slap,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,10:18,shot-on-goal,VGK,False,LAK,0,4,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,10:50,blocked-shot,VGK,False,LAK,74,-18,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,11:57,shot-on-goal,LAK,True,VGK,-77,-10,tip-in,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,12:06,shot-on-goal,LAK,True,VGK,-34,9,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,12:42,blocked-shot,VGK,False,LAK,82,-13,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,13:26,missed-shot,LAK,True,VGK,-72,12,snap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,13:49,shot-on-goal,LAK,True,VGK,-38,-29,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,14:28,missed-shot,VGK,False,LAK,86,21,backhand,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,15:15,missed-shot,LAK,True,VGK,-35,-17,slap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,16:05,goal,VGK,False,LAK,73,-9,wrist,True,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,16:40,shot-on-goal,LAK,True,VGK,-77,1,tip-in,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,16:47,missed-shot,LAK,True,VGK,-38,13,slap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,17:04,shot-on-goal,LAK,True,VGK,-70,20,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,17:11,shot-on-goal,LAK,True,VGK,-29,-6,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,17:12,missed-shot,LAK,True,VGK,-78,4,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,17:56,missed-shot,LAK,True,VGK,-73,-3,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,18:05,blocked-shot,LAK,True,VGK,-82,-2,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,18:09,shot-on-goal,LAK,True,VGK,-69,-36,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,1,REG,18:23,missed-shot,LAK,True,VGK,-33,-38,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,01:19,blocked-shot,VGK,False,LAK,-35,-35,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,01:41,shot-on-goal,VGK,False,LAK,-45,-20,slap,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,01:46,missed-shot,VGK,False,LAK,-31,18,slap,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,01:57,blocked-shot,VGK,False,LAK,-80,2,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,03:00,missed-shot,VGK,False,LAK,-44,27,wrist,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,03:34,blocked-shot,LAK,True,VGK,77,22,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,03:45,missed-shot,LAK,True,VGK,75,-30,slap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,04:13,goal,LAK,True,VGK,83,-1,tip-in,True,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,05:49,blocked-shot,VGK,False,LAK,-78,3,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,05:54,shot-on-goal,VGK,False,LAK,-61,-13,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,06:19,shot-on-goal,LAK,True,VGK,47,-1,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,06:43,shot-on-goal,LAK,True,VGK,57,-10,snap,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,07:11,missed-shot,LAK,True,VGK,83,-12,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,07:41,missed-shot,LAK,True,VGK,57,-2,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,07:46,shot-on-goal,LAK,True,VGK,42,-38,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,08:53,shot-on-goal,LAK,True,VGK,52,-30,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,08:56,blocked-shot,LAK,True,VGK,47,31,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,10:22,goal,LAK,True,VGK,79,-3,backhand,True,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,10:27,shot-on-goal,LAK,True,VGK,-46,33,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,12:00,shot-on-goal,LAK,True,VGK,57,-18,slap,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,12:54,shot-on-goal,VGK,False,LAK,-50,31,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,12:56,shot-on-goal,VGK,False,LAK,-83,7,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,13:00,missed-shot,VGK,False,LAK,-31,-32,wrist,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,13:10,blocked-shot,VGK,False,LAK,-74,1,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,13:31,blocked-shot,VGK,False,LAK,-80,16,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,13:41,blocked-shot,VGK,False,LAK,-79,5,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,13:43,shot-on-goal,VGK,False,LAK,-82,7,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,14:44,shot-on-goal,LAK,True,VGK,81,2,tip-in,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,14:46,shot-on-goal,LAK,True,VGK,82,-4,tip-in,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,15:11,missed-shot,LAK,True,VGK,65,-22,slap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,15:29,blocked-shot,LAK,True,VGK,75,0,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,16:07,blocked-shot,VGK,False,LAK,-63,-13,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,16:18,shot-on-goal,VGK,False,LAK,-58,36,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,16:49,shot-on-goal,VGK,False,LAK,-15,25,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,17:12,blocked-shot,VGK,False,LAK,-61,13,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,18:30,blocked-shot,VGK,False,LAK,-65,-16,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,18:42,blocked-shot,VGK,False,LAK,-62,8,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,18:43,missed-shot,VGK,False,LAK,-62,8,wrist,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,18:54,blocked-shot,VGK,False,LAK,-82,-25,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,19:15,shot-on-goal,VGK,False,LAK,-73,22,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,2,REG,19:20,blocked-shot,VGK,False,LAK,-55,21,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,00:12,missed-shot,LAK,True,VGK,-47,-12,snap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,00:20,missed-shot,LAK,True,VGK,-64,-13,tip-in,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,01:12,blocked-shot,LAK,True,VGK,-79,-14,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,01:27,shot-on-goal,LAK,True,VGK,-42,2,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,01:30,goal,LAK,True,VGK,-80,0,bat,True,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,04:11,missed-shot,LAK,True,VGK,-60,11,snap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,04:21,missed-shot,LAK,True,VGK,-75,21,snap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,05:13,blocked-shot,VGK,False,LAK,75,1,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,05:23,shot-on-goal,VGK,False,LAK,80,-16,snap,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,05:25,missed-shot,VGK,False,LAK,90,12,wrist,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,05:29,missed-shot,VGK,False,LAK,80,-3,deflected,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,06:37,missed-shot,VGK,False,LAK,75,0,tip-in,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,06:56,missed-shot,VGK,False,LAK,80,3,tip-in,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,06:57,missed-shot,VGK,False,LAK,90,8,wrist,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,07:09,goal,VGK,False,LAK,83,-10,wrist,True,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,07:20,shot-on-goal,VGK,False,LAK,87,5,wrap-around,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,07:21,shot-on-goal,VGK,False,LAK,73,0,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,07:47,missed-shot,LAK,True,VGK,-76,10,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,08:01,shot-on-goal,VGK,False,LAK,67,27,snap,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,08:15,shot-on-goal,VGK,False,LAK,85,14,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,08:28,missed-shot,VGK,False,LAK,63,-11,wrist,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,10:00,goal,VGK,False,LAK,70,29,wrist,True,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,10:19,blocked-shot,LAK,True,VGK,-67,6,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,10:21,blocked-shot,LAK,True,VGK,-55,-32,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,10:56,blocked-shot,VGK,False,LAK,56,-35,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,11:02,blocked-shot,VGK,False,LAK,40,-1,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,11:14,shot-on-goal,VGK,False,LAK,84,9,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,11:15,shot-on-goal,VGK,False,LAK,82,3,backhand,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,11:16,missed-shot,VGK,False,LAK,76,1,backhand,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,11:27,blocked-shot,LAK,True,VGK,-70,-1,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,11:59,blocked-shot,LAK,True,VGK,-77,7,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,12:02,shot-on-goal,LAK,True,VGK,-84,15,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,13:14,shot-on-goal,VGK,False,LAK,30,-17,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,14:58,shot-on-goal,LAK,True,VGK,-75,-26,slap,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,14:59,shot-on-goal,LAK,True,VGK,-84,-4,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,15:00,shot-on-goal,LAK,True,VGK,-78,-4,snap,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,15:29,shot-on-goal,LAK,True,VGK,-75,23,slap,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,16:06,missed-shot,LAK,True,VGK,-71,-27,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,16:53,shot-on-goal,VGK,False,LAK,6,-25,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,17:39,shot-on-goal,VGK,False,LAK,42,-17,slap,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,19:03,missed-shot,VGK,False,LAK,78,4,tip-in,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,3,REG,19:04,shot-on-goal,VGK,False,LAK,73,37,wrist,False,True,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,00:37,missed-shot,LAK,True,VGK,54,6,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,00:59,missed-shot,LAK,True,VGK,58,-10,slap,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,02:12,shot-on-goal,LAK,True,VGK,58,-18,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,02:17,shot-on-goal,LAK,True,VGK,74,-20,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,03:19,missed-shot,LAK,True,VGK,73,10,backhand,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,03:52,blocked-shot,LAK,True,VGK,77,0,,False,False,,
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,03:58,missed-shot,LAK,True,VGK,81,6,wrist,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,04:51,shot-on-goal,LAK,True,VGK,55,16,slap,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,4,OT,04:57,shot-on-goal,LAK,True,VGK,79,4,tip-in,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,5,SO,00:00,goal,LAK,True,VGK,-73,1,snap,True,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,5,SO,00:00,missed-shot,VGK,False,LAK,82,5,wrist,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,5,SO,00:00,missed-shot,LAK,True,VGK,-79,-1,backhand,False,False,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,5,SO,00:00,missed-shot,VGK,False,LAK,79,-1,backhand,False,False,8475311.0,Darcy Kuemper
+2026020444,2026-12-01,20262027,LAK,VGK,5,SO,00:00,shot-on-goal,LAK,True,VGK,-78,-2,wrist,False,True,8479394.0,Carter Hart
+2026020444,2026-12-01,20262027,LAK,VGK,5,SO,00:00,shot-on-goal,VGK,False,LAK,78,-1,wrist,False,True,8475311.0,Darcy Kuemper
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,00:23,blocked-shot,SJS,False,NJD,-62,12,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,01:24,blocked-shot,SJS,False,NJD,-60,-19,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,01:37,shot-on-goal,SJS,False,NJD,-74,12,snap,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,01:45,shot-on-goal,NJD,True,SJS,55,37,backhand,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,02:03,blocked-shot,NJD,True,SJS,71,10,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,02:24,goal,NJD,True,SJS,82,10,wrist,True,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,03:46,shot-on-goal,SJS,False,NJD,-69,15,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,04:03,missed-shot,SJS,False,NJD,-43,-22,slap,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,04:33,missed-shot,NJD,True,SJS,67,0,tip-in,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,05:37,goal,NJD,True,SJS,63,-7,snap,True,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,05:53,shot-on-goal,SJS,False,NJD,-65,-10,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,05:54,shot-on-goal,SJS,False,NJD,-83,-10,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,06:03,shot-on-goal,SJS,False,NJD,-66,23,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,06:19,blocked-shot,SJS,False,NJD,-83,-11,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,06:32,goal,SJS,False,NJD,-61,1,wrist,True,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,06:45,shot-on-goal,SJS,False,NJD,17,-25,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,07:49,shot-on-goal,NJD,True,SJS,77,-15,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,08:26,blocked-shot,NJD,True,SJS,69,11,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,08:59,shot-on-goal,NJD,True,SJS,66,7,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,09:17,goal,NJD,True,SJS,69,-1,wrist,True,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,09:35,blocked-shot,SJS,False,NJD,-65,-19,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,11:06,blocked-shot,SJS,False,NJD,-46,-9,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,11:34,blocked-shot,NJD,True,SJS,81,-2,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,11:52,missed-shot,NJD,True,SJS,50,24,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,12:13,missed-shot,NJD,True,SJS,53,-15,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,12:59,blocked-shot,NJD,True,SJS,44,0,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,13:31,shot-on-goal,SJS,False,NJD,-86,22,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,13:56,shot-on-goal,NJD,True,SJS,72,-20,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,14:45,shot-on-goal,NJD,True,SJS,72,12,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,15:12,missed-shot,NJD,True,SJS,25,-39,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,15:30,missed-shot,SJS,False,NJD,-59,-3,slap,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,15:39,shot-on-goal,NJD,True,SJS,73,-18,backhand,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,15:43,shot-on-goal,NJD,True,SJS,71,-1,tip-in,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,15:48,blocked-shot,NJD,True,SJS,67,-5,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,15:55,shot-on-goal,NJD,True,SJS,81,0,tip-in,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,15:58,missed-shot,NJD,True,SJS,72,7,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,16:13,shot-on-goal,NJD,True,SJS,82,-4,tip-in,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,16:26,shot-on-goal,NJD,True,SJS,14,-13,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,18:15,shot-on-goal,NJD,True,SJS,32,-21,slap,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,18:17,blocked-shot,NJD,True,SJS,79,14,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,18:36,shot-on-goal,NJD,True,SJS,83,-4,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,18:42,missed-shot,NJD,True,SJS,63,15,tip-in,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,19:16,missed-shot,SJS,False,NJD,-30,-30,slap,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,19:53,shot-on-goal,NJD,True,SJS,26,-35,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,19:55,shot-on-goal,NJD,True,SJS,94,-26,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,1,REG,19:56,missed-shot,NJD,True,SJS,76,-3,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,00:19,blocked-shot,NJD,True,SJS,-58,15,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,00:22,blocked-shot,NJD,True,SJS,-41,-7,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,01:18,shot-on-goal,NJD,True,SJS,-65,14,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,02:40,shot-on-goal,NJD,True,SJS,-68,-11,snap,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,03:08,missed-shot,SJS,False,NJD,53,-27,wrist,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,03:18,shot-on-goal,SJS,False,NJD,69,-3,deflected,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,03:24,missed-shot,SJS,False,NJD,44,-2,slap,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,04:03,missed-shot,NJD,True,SJS,-61,-13,snap,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,05:22,blocked-shot,SJS,False,NJD,81,0,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,06:06,missed-shot,NJD,True,SJS,-51,35,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,06:14,missed-shot,NJD,True,SJS,-42,26,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,07:48,shot-on-goal,NJD,True,SJS,-56,5,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,08:08,blocked-shot,SJS,False,NJD,55,-3,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,08:49,blocked-shot,SJS,False,NJD,51,26,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,08:52,missed-shot,SJS,False,NJD,59,-33,slap,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,09:10,missed-shot,SJS,False,NJD,82,-3,tip-in,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,10:23,shot-on-goal,SJS,False,NJD,83,4,deflected,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,11:18,missed-shot,NJD,True,SJS,-71,-18,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,12:11,shot-on-goal,NJD,True,SJS,-62,23,slap,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,12:42,blocked-shot,NJD,True,SJS,-75,9,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,13:54,shot-on-goal,NJD,True,SJS,-51,15,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,14:33,shot-on-goal,NJD,True,SJS,-29,-14,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,14:43,goal,NJD,True,SJS,-77,-2,snap,True,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,14:59,blocked-shot,SJS,False,NJD,82,5,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,15:27,shot-on-goal,SJS,False,NJD,28,-22,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,16:08,shot-on-goal,SJS,False,NJD,69,-21,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,16:52,shot-on-goal,SJS,False,NJD,56,-7,snap,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,18:04,shot-on-goal,SJS,False,NJD,61,-10,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,2,REG,18:31,missed-shot,SJS,False,NJD,39,27,wrist,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,00:23,shot-on-goal,NJD,True,SJS,76,-9,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,00:48,shot-on-goal,NJD,True,SJS,73,16,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,01:00,blocked-shot,NJD,True,SJS,80,-7,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,01:02,shot-on-goal,NJD,True,SJS,69,-6,deflected,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,01:53,missed-shot,SJS,False,NJD,-40,-36,wrist,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,02:58,missed-shot,SJS,False,NJD,-83,-5,deflected,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,04:12,blocked-shot,SJS,False,NJD,-52,15,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,04:16,shot-on-goal,SJS,False,NJD,-34,-11,slap,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,04:55,blocked-shot,SJS,False,NJD,-73,-11,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,05:24,shot-on-goal,NJD,True,SJS,43,-32,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,05:51,shot-on-goal,NJD,True,SJS,30,41,snap,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,06:28,shot-on-goal,NJD,True,SJS,72,14,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,06:51,missed-shot,SJS,False,NJD,-72,10,wrist,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,06:52,missed-shot,SJS,False,NJD,-71,-17,wrist,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,09:27,blocked-shot,SJS,False,NJD,-65,6,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,09:47,missed-shot,SJS,False,NJD,-79,-5,tip-in,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,10:46,shot-on-goal,NJD,True,SJS,59,20,slap,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,11:39,shot-on-goal,SJS,False,NJD,-72,11,snap,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,11:58,shot-on-goal,SJS,False,NJD,-29,12,slap,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,13:32,shot-on-goal,SJS,False,NJD,-81,-2,backhand,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,13:35,goal,SJS,False,NJD,-87,-2,wrist,True,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,13:56,shot-on-goal,SJS,False,NJD,-61,42,wrist,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,16:23,shot-on-goal,NJD,True,SJS,47,25,slap,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,16:32,missed-shot,NJD,True,SJS,30,22,wrist,False,False,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,16:39,shot-on-goal,NJD,True,SJS,57,10,wrist,False,True,8482137.0,Yaroslav Askarov
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,17:30,shot-on-goal,SJS,False,NJD,-49,-23,snap,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,17:43,missed-shot,SJS,False,NJD,-83,4,tip-in,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,17:49,blocked-shot,SJS,False,NJD,-75,6,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,18:02,shot-on-goal,SJS,False,NJD,-64,22,snap,False,True,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,18:38,blocked-shot,SJS,False,NJD,-63,10,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,18:39,missed-shot,SJS,False,NJD,-82,5,deflected,False,False,8476945.0,Connor Hellebuyck
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,18:48,blocked-shot,SJS,False,NJD,-37,35,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,18:50,blocked-shot,SJS,False,NJD,-70,17,,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,18:55,missed-shot,NJD,True,SJS,7,-39,wrist,False,False,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,19:00,goal,NJD,True,SJS,78,21,wrist,True,True,,
+2026020437,2026-12-01,20262027,NJD,SJS,3,REG,19:07,blocked-shot,SJS,False,NJD,-62,-11,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,01:34,shot-on-goal,NYI,True,FLA,72,-13,wrist,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,02:11,blocked-shot,FLA,False,NYI,-56,-21,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,02:59,missed-shot,FLA,False,NYI,-81,0,wrist,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,03:25,shot-on-goal,NYI,True,FLA,82,0,tip-in,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,03:52,shot-on-goal,FLA,False,NYI,-69,-21,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,04:02,missed-shot,NYI,True,FLA,69,-40,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,04:17,shot-on-goal,FLA,False,NYI,-52,-39,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,04:18,shot-on-goal,FLA,False,NYI,-82,8,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,05:38,shot-on-goal,NYI,True,FLA,65,-35,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,05:42,missed-shot,NYI,True,FLA,38,-24,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,06:41,missed-shot,NYI,True,FLA,62,23,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,06:44,missed-shot,NYI,True,FLA,53,-37,slap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,06:47,shot-on-goal,NYI,True,FLA,73,9,tip-in,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,07:52,shot-on-goal,NYI,True,FLA,79,2,backhand,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,07:58,blocked-shot,NYI,True,FLA,79,-1,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,08:36,missed-shot,FLA,False,NYI,-76,-9,wrist,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,08:39,blocked-shot,FLA,False,NYI,-50,-18,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,08:50,shot-on-goal,FLA,False,NYI,-35,19,slap,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,09:07,blocked-shot,FLA,False,NYI,-71,-8,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,09:38,blocked-shot,NYI,True,FLA,57,12,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,09:51,goal,FLA,False,NYI,-82,9,tip-in,True,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,10:22,goal,FLA,False,NYI,-74,0,wrist,True,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,11:30,shot-on-goal,FLA,False,NYI,-88,-6,backhand,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,11:45,shot-on-goal,FLA,False,NYI,-30,13,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,11:51,shot-on-goal,FLA,False,NYI,-81,2,tip-in,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,12:37,goal,FLA,False,NYI,-83,4,tip-in,True,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,13:07,shot-on-goal,NYI,True,FLA,47,-38,wrist,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,13:14,missed-shot,NYI,True,FLA,39,30,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,13:39,blocked-shot,NYI,True,FLA,76,-4,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,13:42,shot-on-goal,NYI,True,FLA,79,13,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,14:14,blocked-shot,NYI,True,FLA,81,8,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,14:16,shot-on-goal,NYI,True,FLA,82,4,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,14:44,missed-shot,NYI,True,FLA,88,-20,wrist,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,14:56,blocked-shot,NYI,True,FLA,40,-23,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,15:13,blocked-shot,FLA,False,NYI,-60,0,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,15:48,missed-shot,NYI,True,FLA,70,29,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,16:28,blocked-shot,FLA,False,NYI,-75,0,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,16:37,missed-shot,FLA,False,NYI,-79,1,tip-in,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,17:02,missed-shot,NYI,True,FLA,62,21,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,17:29,goal,NYI,True,FLA,75,9,backhand,True,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,17:53,blocked-shot,FLA,False,NYI,-63,-8,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,17:55,blocked-shot,FLA,False,NYI,-65,10,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,18:17,shot-on-goal,FLA,False,NYI,-33,16,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,19:00,missed-shot,FLA,False,NYI,-54,-7,slap,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,1,REG,19:23,shot-on-goal,NYI,True,FLA,62,-22,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,00:09,missed-shot,FLA,False,NYI,66,39,snap,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,01:06,shot-on-goal,FLA,False,NYI,82,0,tip-in,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,03:09,goal,NYI,True,FLA,-75,-16,wrist,True,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,03:46,blocked-shot,NYI,True,FLA,-62,14,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,05:25,missed-shot,NYI,True,FLA,-59,-20,wrist,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,05:48,shot-on-goal,NYI,True,FLA,-44,22,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,05:59,shot-on-goal,NYI,True,FLA,-71,-8,wrist,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,07:01,shot-on-goal,FLA,False,NYI,59,16,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,07:13,shot-on-goal,NYI,True,FLA,-30,-32,wrist,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,07:18,shot-on-goal,NYI,True,FLA,-81,0,deflected,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,08:44,blocked-shot,FLA,False,NYI,57,-31,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,09:28,blocked-shot,NYI,True,FLA,-66,31,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,09:41,blocked-shot,NYI,True,FLA,-81,5,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,09:55,shot-on-goal,NYI,True,FLA,-34,0,wrist,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,10:16,shot-on-goal,FLA,False,NYI,80,-1,tip-in,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,10:22,missed-shot,FLA,False,NYI,66,0,tip-in,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,10:35,goal,FLA,False,NYI,64,17,snap,True,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,11:13,goal,FLA,False,NYI,84,-5,backhand,True,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,11:17,shot-on-goal,FLA,False,NYI,-2,-30,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,11:41,shot-on-goal,FLA,False,NYI,37,-17,slap,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,13:48,shot-on-goal,NYI,True,FLA,-56,5,slap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,14:08,missed-shot,NYI,True,FLA,-76,-16,backhand,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,14:22,shot-on-goal,FLA,False,NYI,36,-41,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,15:59,blocked-shot,FLA,False,NYI,53,7,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,16:28,missed-shot,FLA,False,NYI,90,5,backhand,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,16:29,missed-shot,FLA,False,NYI,87,4,wrist,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,16:43,missed-shot,NYI,True,FLA,-83,-38,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,16:51,shot-on-goal,NYI,True,FLA,-33,7,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,17:13,shot-on-goal,FLA,False,NYI,55,22,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,17:16,missed-shot,FLA,False,NYI,86,-9,wrist,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,17:35,missed-shot,FLA,False,NYI,35,8,wrist,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,17:39,missed-shot,FLA,False,NYI,32,10,wrist,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,17:46,missed-shot,FLA,False,NYI,29,3,wrist,False,False,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,18:09,missed-shot,NYI,True,FLA,-87,-25,wrist,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,18:19,blocked-shot,NYI,True,FLA,-68,-31,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,19:19,shot-on-goal,FLA,False,NYI,-79,-37,wrist,False,True,8478009.0,Ilya Sorokin
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,19:39,missed-shot,NYI,True,FLA,-59,-19,wrist,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,2,REG,19:42,shot-on-goal,NYI,True,FLA,-78,37,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,00:21,missed-shot,FLA,False,NYI,-74,22,wrist,False,False,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,00:38,shot-on-goal,FLA,False,NYI,-63,-11,wrist,False,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,01:20,shot-on-goal,FLA,False,NYI,12,-5,wrist,False,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,01:30,goal,FLA,False,NYI,-87,-6,wrist,True,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,01:54,shot-on-goal,NYI,True,FLA,84,1,tip-in,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,02:15,shot-on-goal,NYI,True,FLA,79,0,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,02:40,missed-shot,NYI,True,FLA,49,17,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,02:57,missed-shot,NYI,True,FLA,87,-13,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,03:05,missed-shot,NYI,True,FLA,83,-9,tip-in,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,03:44,missed-shot,NYI,True,FLA,40,20,slap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,04:20,shot-on-goal,FLA,False,NYI,-41,-32,wrist,False,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,04:22,shot-on-goal,FLA,False,NYI,-82,15,snap,False,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,05:10,goal,NYI,True,FLA,63,-2,wrist,True,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,06:03,shot-on-goal,FLA,False,NYI,-69,1,snap,False,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,06:19,missed-shot,FLA,False,NYI,-58,-19,slap,False,False,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,06:22,missed-shot,FLA,False,NYI,-60,13,wrist,False,False,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,07:07,missed-shot,NYI,True,FLA,52,-4,slap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,07:18,blocked-shot,NYI,True,FLA,67,21,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,09:00,blocked-shot,NYI,True,FLA,82,4,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,09:07,blocked-shot,NYI,True,FLA,65,-9,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,09:25,missed-shot,FLA,False,NYI,-39,-26,slap,False,False,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,09:34,blocked-shot,NYI,True,FLA,66,-25,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,09:38,shot-on-goal,FLA,False,NYI,52,35,wrist,False,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,12:04,shot-on-goal,NYI,True,FLA,74,27,snap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,12:17,blocked-shot,NYI,True,FLA,73,17,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,14:15,blocked-shot,NYI,True,FLA,56,-5,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,14:22,missed-shot,NYI,True,FLA,40,-18,wrist,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,14:35,missed-shot,NYI,True,FLA,80,-10,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,15:05,blocked-shot,NYI,True,FLA,60,23,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,15:59,shot-on-goal,FLA,False,NYI,-59,-17,wrist,False,True,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,16:30,blocked-shot,FLA,False,NYI,-86,5,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,16:43,missed-shot,NYI,True,FLA,81,-32,wrist,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,17:01,blocked-shot,NYI,True,FLA,37,4,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,18:31,shot-on-goal,NYI,True,FLA,5,-37,slap,False,True,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,19:12,missed-shot,NYI,True,FLA,30,40,snap,False,False,8474593.0,Jacob Markstrom
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,19:46,missed-shot,FLA,False,NYI,-92,15,wrist,False,False,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,19:48,missed-shot,FLA,False,NYI,-41,-19,slap,False,False,8473575.0,Semyon Varlamov
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,19:51,blocked-shot,FLA,False,NYI,-74,7,,False,False,,
+2026020438,2026-12-01,20262027,NYI,FLA,3,REG,19:59,blocked-shot,NYI,True,FLA,44,29,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,01:39,missed-shot,DAL,False,SEA,-79,17,wrist,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,02:04,missed-shot,DAL,False,SEA,-67,-13,tip-in,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,02:44,blocked-shot,SEA,True,DAL,71,-13,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,02:57,shot-on-goal,DAL,False,SEA,-64,-10,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,03:04,shot-on-goal,DAL,False,SEA,-77,-26,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,03:36,blocked-shot,SEA,True,DAL,80,11,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,04:56,blocked-shot,SEA,True,DAL,73,7,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,05:13,shot-on-goal,DAL,False,SEA,-49,34,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,06:25,shot-on-goal,SEA,True,DAL,51,-24,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,08:28,shot-on-goal,DAL,False,SEA,-64,-12,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,08:40,blocked-shot,SEA,True,DAL,60,25,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,09:03,missed-shot,DAL,False,SEA,-87,8,backhand,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,09:05,goal,DAL,False,SEA,-87,-13,wrist,True,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,09:15,shot-on-goal,DAL,False,SEA,-72,-3,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,09:17,shot-on-goal,DAL,False,SEA,-82,-3,bat,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,09:20,blocked-shot,DAL,False,SEA,-45,-17,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,09:35,blocked-shot,SEA,True,DAL,55,-21,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,10:11,missed-shot,DAL,False,SEA,-82,30,wrist,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,10:14,blocked-shot,DAL,False,SEA,-80,-1,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,10:49,blocked-shot,DAL,False,SEA,-80,-11,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,10:52,shot-on-goal,DAL,False,SEA,-78,-4,tip-in,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,11:29,missed-shot,SEA,True,DAL,81,-11,tip-in,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,11:45,blocked-shot,DAL,False,SEA,-65,-20,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,13:05,blocked-shot,DAL,False,SEA,-78,3,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,13:44,shot-on-goal,SEA,True,DAL,32,22,slap,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,13:54,missed-shot,SEA,True,DAL,87,-7,wrist,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,14:45,shot-on-goal,DAL,False,SEA,-44,-19,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,15:08,shot-on-goal,DAL,False,SEA,-69,17,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,15:30,missed-shot,SEA,True,DAL,87,4,wrap-around,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,16:02,shot-on-goal,DAL,False,SEA,-68,-13,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,16:39,goal,DAL,False,SEA,-80,-1,tip-in,True,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,17:51,blocked-shot,DAL,False,SEA,-71,9,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,17:52,shot-on-goal,DAL,False,SEA,-75,30,snap,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,18:35,shot-on-goal,DAL,False,SEA,-62,-31,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,18:55,shot-on-goal,DAL,False,SEA,-83,-10,snap,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,1,REG,19:26,missed-shot,DAL,False,SEA,-76,-27,wrist,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,00:19,shot-on-goal,DAL,False,SEA,73,16,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,01:16,missed-shot,SEA,True,DAL,-68,7,tip-in,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,01:30,shot-on-goal,SEA,True,DAL,-49,1,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,02:25,shot-on-goal,SEA,True,DAL,52,33,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,03:06,blocked-shot,DAL,False,SEA,65,-9,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,03:34,missed-shot,DAL,False,SEA,34,9,snap,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,03:43,shot-on-goal,DAL,False,SEA,71,6,snap,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,04:05,blocked-shot,DAL,False,SEA,76,-1,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,04:06,missed-shot,DAL,False,SEA,74,-27,snap,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,04:28,goal,DAL,False,SEA,76,12,wrist,True,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,05:09,blocked-shot,SEA,True,DAL,-54,-28,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,05:39,missed-shot,SEA,True,DAL,-75,-28,wrist,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,06:19,shot-on-goal,DAL,False,SEA,51,26,backhand,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,06:54,shot-on-goal,DAL,False,SEA,82,6,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,07:01,shot-on-goal,DAL,False,SEA,73,9,snap,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,07:28,shot-on-goal,SEA,True,DAL,-82,23,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,07:52,shot-on-goal,DAL,False,SEA,80,6,backhand,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,08:02,missed-shot,DAL,False,SEA,56,-11,wrist,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,08:22,blocked-shot,DAL,False,SEA,78,-1,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,11:24,shot-on-goal,SEA,True,DAL,-46,40,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,11:38,missed-shot,DAL,False,SEA,87,-5,wrap-around,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,11:39,shot-on-goal,DAL,False,SEA,81,16,backhand,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,12:07,shot-on-goal,SEA,True,DAL,-48,37,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,12:20,missed-shot,SEA,True,DAL,-55,-21,wrist,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,13:14,blocked-shot,SEA,True,DAL,-52,21,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,14:27,missed-shot,DAL,False,SEA,59,22,wrist,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,15:21,goal,SEA,True,DAL,-81,18,snap,True,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,16:48,shot-on-goal,DAL,False,SEA,77,1,backhand,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,16:50,shot-on-goal,DAL,False,SEA,80,-8,bat,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,17:53,missed-shot,DAL,False,SEA,83,14,wrist,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,18:34,blocked-shot,DAL,False,SEA,62,14,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,19:14,missed-shot,DAL,False,SEA,83,-18,snap,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,19:44,shot-on-goal,DAL,False,SEA,75,4,tip-in,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,19:53,blocked-shot,DAL,False,SEA,66,0,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,2,REG,19:57,shot-on-goal,DAL,False,SEA,60,11,tip-in,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,00:34,shot-on-goal,DAL,False,SEA,-21,-42,tip-in,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,01:06,missed-shot,DAL,False,SEA,-84,8,deflected,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,01:35,shot-on-goal,DAL,False,SEA,-34,9,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,02:15,missed-shot,SEA,True,DAL,49,2,wrist,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,05:00,shot-on-goal,SEA,True,DAL,75,6,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,05:04,shot-on-goal,SEA,True,DAL,67,-17,slap,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,05:26,shot-on-goal,SEA,True,DAL,53,23,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,07:30,blocked-shot,SEA,True,DAL,76,6,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,08:22,missed-shot,SEA,True,DAL,50,-10,wrist,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,08:38,shot-on-goal,SEA,True,DAL,59,-29,slap,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,09:09,shot-on-goal,DAL,False,SEA,-77,0,backhand,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,09:37,shot-on-goal,DAL,False,SEA,-51,-22,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,09:46,missed-shot,SEA,True,DAL,79,9,backhand,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,10:28,shot-on-goal,SEA,True,DAL,56,9,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,10:37,shot-on-goal,SEA,True,DAL,50,-1,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,10:57,blocked-shot,SEA,True,DAL,78,-3,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,11:19,missed-shot,SEA,True,DAL,39,2,wrist,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,12:46,missed-shot,DAL,False,SEA,-72,-10,deflected,False,False,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,13:21,blocked-shot,SEA,True,DAL,66,-20,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,13:46,missed-shot,SEA,True,DAL,43,-27,slap,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,14:46,shot-on-goal,DAL,False,SEA,-86,-8,backhand,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,14:53,shot-on-goal,DAL,False,SEA,-62,5,wrist,False,True,8478916.0,Joey Daccord
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,17:20,blocked-shot,SEA,True,DAL,82,8,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,17:21,missed-shot,SEA,True,DAL,87,11,backhand,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,17:32,blocked-shot,DAL,False,SEA,-61,3,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,17:48,blocked-shot,DAL,False,SEA,-58,-23,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,17:49,missed-shot,DAL,False,SEA,-69,-26,wrist,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,18:26,shot-on-goal,SEA,True,DAL,41,13,wrist,False,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,18:28,missed-shot,DAL,False,SEA,76,2,wrist,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,18:42,missed-shot,SEA,True,DAL,71,26,snap,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,19:21,blocked-shot,SEA,True,DAL,53,15,,False,False,,
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,19:30,missed-shot,SEA,True,DAL,38,0,slap,False,False,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,19:44,goal,SEA,True,DAL,88,3,deflected,True,True,8479979.0,Jake Oettinger
+2026020442,2026-12-01,20262027,SEA,DAL,3,REG,19:49,goal,DAL,False,SEA,-1,0,wrist,True,True,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,00:06,missed-shot,WSH,True,VAN,-40,-3,slap,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,00:32,shot-on-goal,WSH,True,VAN,-83,-13,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,00:36,shot-on-goal,WSH,True,VAN,-61,-12,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,01:53,blocked-shot,VAN,False,WSH,49,10,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,02:03,blocked-shot,VAN,False,WSH,80,-15,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,02:43,shot-on-goal,VAN,False,WSH,30,-28,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,02:51,shot-on-goal,VAN,False,WSH,53,35,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,04:12,shot-on-goal,VAN,False,WSH,33,-37,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,05:42,shot-on-goal,WSH,True,VAN,-89,-8,backhand,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,06:47,blocked-shot,WSH,True,VAN,-57,28,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,07:25,shot-on-goal,VAN,False,WSH,83,5,deflected,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,07:37,shot-on-goal,WSH,True,VAN,-62,34,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,08:10,missed-shot,WSH,True,VAN,-15,-38,slap,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,08:25,shot-on-goal,WSH,True,VAN,-62,-11,backhand,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,09:29,blocked-shot,VAN,False,WSH,44,-19,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,09:38,missed-shot,WSH,True,VAN,-79,0,wrist,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,11:11,blocked-shot,VAN,False,WSH,38,-21,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,11:19,blocked-shot,VAN,False,WSH,62,-14,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,11:35,shot-on-goal,WSH,True,VAN,-73,-4,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,12:19,missed-shot,WSH,True,VAN,-84,18,snap,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,14:09,blocked-shot,WSH,True,VAN,-68,22,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,14:43,blocked-shot,VAN,False,WSH,43,-26,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,14:50,shot-on-goal,VAN,False,WSH,66,38,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,15:25,blocked-shot,VAN,False,WSH,77,-3,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,15:52,blocked-shot,WSH,True,VAN,-52,3,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,17:36,missed-shot,VAN,False,WSH,77,-14,snap,False,False,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,18:39,shot-on-goal,WSH,True,VAN,-45,5,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,18:43,shot-on-goal,WSH,True,VAN,-60,-8,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,1,REG,18:53,shot-on-goal,VAN,False,WSH,-82,-37,backhand,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,00:32,shot-on-goal,WSH,True,VAN,27,-23,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,00:44,shot-on-goal,VAN,False,WSH,-36,-35,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,01:24,shot-on-goal,VAN,False,WSH,-42,-10,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,02:30,missed-shot,WSH,True,VAN,72,26,wrist,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,04:15,shot-on-goal,VAN,False,WSH,-50,-20,slap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,05:46,shot-on-goal,WSH,True,VAN,-65,14,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,06:08,blocked-shot,VAN,False,WSH,-82,6,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,06:43,missed-shot,VAN,False,WSH,-60,11,snap,False,False,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,06:49,missed-shot,VAN,False,WSH,-30,-27,slap,False,False,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,07:14,blocked-shot,VAN,False,WSH,-86,-6,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,08:15,blocked-shot,VAN,False,WSH,-71,15,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,09:05,blocked-shot,VAN,False,WSH,-49,-35,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,11:21,shot-on-goal,WSH,True,VAN,45,26,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,12:47,shot-on-goal,WSH,True,VAN,72,22,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,13:25,blocked-shot,WSH,True,VAN,84,-4,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,14:06,blocked-shot,WSH,True,VAN,57,13,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,14:17,shot-on-goal,VAN,False,WSH,-79,-28,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,14:38,shot-on-goal,WSH,True,VAN,61,-2,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,14:54,missed-shot,WSH,True,VAN,57,-11,snap,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,15:16,shot-on-goal,WSH,True,VAN,65,-10,tip-in,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,15:36,blocked-shot,VAN,False,WSH,-43,26,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,15:41,blocked-shot,VAN,False,WSH,-45,-17,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,2,REG,16:40,goal,WSH,True,VAN,68,-14,wrist,True,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,00:42,shot-on-goal,WSH,True,VAN,43,-42,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,02:04,shot-on-goal,VAN,False,WSH,36,14,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,03:00,blocked-shot,WSH,True,VAN,-68,-16,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,06:06,missed-shot,WSH,True,VAN,-77,12,snap,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,06:32,blocked-shot,WSH,True,VAN,-68,-22,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,06:45,blocked-shot,WSH,True,VAN,-85,2,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,06:53,shot-on-goal,VAN,False,WSH,-1,-41,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,07:03,shot-on-goal,VAN,False,WSH,99,3,backhand,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,07:13,shot-on-goal,WSH,True,VAN,-70,6,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,07:15,missed-shot,WSH,True,VAN,-78,-34,wrist,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,07:52,blocked-shot,VAN,False,WSH,62,-3,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,08:05,shot-on-goal,WSH,True,VAN,-84,-11,backhand,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,09:24,missed-shot,VAN,False,WSH,60,-28,snap,False,False,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,10:30,shot-on-goal,VAN,False,WSH,56,28,slap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,11:06,shot-on-goal,VAN,False,WSH,37,-37,slap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,11:29,missed-shot,WSH,True,VAN,-57,8,snap,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,11:35,shot-on-goal,VAN,False,WSH,-3,20,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,12:51,blocked-shot,VAN,False,WSH,39,20,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,12:59,missed-shot,VAN,False,WSH,84,-5,backhand,False,False,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,13:08,blocked-shot,VAN,False,WSH,76,1,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,13:46,shot-on-goal,WSH,True,VAN,-39,-15,snap,False,True,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,14:29,missed-shot,WSH,True,VAN,-59,22,snap,False,False,8480947.0,Kevin Lankinen
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,14:55,blocked-shot,WSH,True,VAN,-77,17,,False,False,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,16:14,shot-on-goal,VAN,False,WSH,70,-1,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,16:27,shot-on-goal,VAN,False,WSH,71,14,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,16:41,shot-on-goal,VAN,False,WSH,65,19,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,17:44,missed-shot,VAN,False,WSH,77,13,snap,False,False,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,18:00,shot-on-goal,VAN,False,WSH,46,22,slap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,18:02,shot-on-goal,VAN,False,WSH,85,6,snap,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,18:14,shot-on-goal,VAN,False,WSH,82,-1,deflected,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,18:15,shot-on-goal,VAN,False,WSH,83,-4,backhand,False,True,8480313.0,Logan Thompson
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,18:32,goal,WSH,True,VAN,-4,36,backhand,True,True,,
+2026020439,2026-12-01,20262027,WSH,VAN,3,REG,19:21,goal,WSH,True,VAN,-44,-36,snap,True,True,,
