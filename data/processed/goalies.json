@@ -33,7 +33,7 @@
     "teams": [
       "TBL"
     ],
-    "shotsFaced": 3666
+    "shotsFaced": 3689
   },
   {
     "id": 8478872,
@@ -42,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3582
+    "shotsFaced": 3612
   },
   {
     "id": 8481692,
@@ -119,15 +119,6 @@
     "shotsFaced": 3212
   },
   {
-    "id": 8479406,
-    "name": "Filip Gustavsson",
-    "catches": "L",
-    "teams": [
-      "MIN"
-    ],
-    "shotsFaced": 3117
-  },
-  {
     "id": 8479973,
     "name": "Stuart Skinner",
     "catches": "L",
@@ -136,7 +127,16 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3114
+    "shotsFaced": 3152
+  },
+  {
+    "id": 8479406,
+    "name": "Filip Gustavsson",
+    "catches": "L",
+    "teams": [
+      "MIN"
+    ],
+    "shotsFaced": 3117
   },
   {
     "id": 8475683,
@@ -240,7 +240,7 @@
     "teams": [
       "STL"
     ],
-    "shotsFaced": 2571
+    "shotsFaced": 2599
   },
   {
     "id": 8475660,
@@ -462,6 +462,16 @@
     "shotsFaced": 1722
   },
   {
+    "id": 8481668,
+    "name": "Arturs Silovs",
+    "catches": "L",
+    "teams": [
+      "PIT",
+      "VAN"
+    ],
+    "shotsFaced": 1694
+  },
+  {
     "id": 8481611,
     "name": "Pyotr Kochetkov",
     "catches": "L",
@@ -478,16 +488,6 @@
       "DAL"
     ],
     "shotsFaced": 1679
-  },
-  {
-    "id": 8481668,
-    "name": "Arturs Silovs",
-    "catches": "L",
-    "teams": [
-      "PIT",
-      "VAN"
-    ],
-    "shotsFaced": 1672
   },
   {
     "id": 8479496,
@@ -664,7 +664,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 932
+    "shotsFaced": 951
   },
   {
     "id": 8483710,
