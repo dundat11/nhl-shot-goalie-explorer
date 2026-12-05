@@ -70,7 +70,7 @@
     "teams": [
       "ANA"
     ],
-    "shotsFaced": 3499
+    "shotsFaced": 3515
   },
   {
     "id": 8479979,
@@ -82,6 +82,15 @@
     "shotsFaced": 3484
   },
   {
+    "id": 8478916,
+    "name": "Joey Daccord",
+    "catches": "L",
+    "teams": [
+      "SEA"
+    ],
+    "shotsFaced": 3305
+  },
+  {
     "id": 8478048,
     "name": "Igor Shesterkin",
     "catches": "L",
@@ -89,15 +98,6 @@
       "NYR"
     ],
     "shotsFaced": 3285
-  },
-  {
-    "id": 8478916,
-    "name": "Joey Daccord",
-    "catches": "L",
-    "teams": [
-      "SEA"
-    ],
-    "shotsFaced": 3278
   },
   {
     "id": 8481519,
@@ -240,7 +240,7 @@
     "teams": [
       "STL"
     ],
-    "shotsFaced": 2599
+    "shotsFaced": 2618
   },
   {
     "id": 8475660,
@@ -297,7 +297,7 @@
     "teams": [
       "SJS"
     ],
-    "shotsFaced": 2272
+    "shotsFaced": 2301
   },
   {
     "id": 8478499,
@@ -516,7 +516,7 @@
       "OTT",
       "VAN"
     ],
-    "shotsFaced": 1365
+    "shotsFaced": 1383
   },
   {
     "id": 8475717,
@@ -705,6 +705,15 @@
     "shotsFaced": 716
   },
   {
+    "id": 8481551,
+    "name": "Colten Ellis",
+    "catches": "L",
+    "teams": [
+      "BUF"
+    ],
+    "shotsFaced": 683
+  },
+  {
     "id": 8470594,
     "name": "Marc-Andre Fleury",
     "catches": "L",
@@ -712,15 +721,6 @@
       "MIN"
     ],
     "shotsFaced": 670
-  },
-  {
-    "id": 8481551,
-    "name": "Colten Ellis",
-    "catches": "L",
-    "teams": [
-      "BUF"
-    ],
-    "shotsFaced": 658
   },
   {
     "id": 8484268,
@@ -756,7 +756,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 487
+    "shotsFaced": 518
   },
   {
     "id": 8482783,
@@ -864,6 +864,15 @@
     "shotsFaced": 219
   },
   {
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "catches": "L",
+    "teams": [
+      "CHI"
+    ],
+    "shotsFaced": 212
+  },
+  {
     "id": 8480022,
     "name": "Michael DiPietro",
     "catches": "L",
@@ -880,15 +889,6 @@
       "VGK"
     ],
     "shotsFaced": 189
-  },
-  {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "catches": "L",
-    "teams": [
-      "CHI"
-    ],
-    "shotsFaced": 179
   },
   {
     "id": 8476899,
