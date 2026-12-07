@@ -70,7 +70,7 @@
     "teams": [
       "ANA"
     ],
-    "shotsFaced": 3515
+    "shotsFaced": 3539
   },
   {
     "id": 8479979,
@@ -91,6 +91,16 @@
     "shotsFaced": 3305
   },
   {
+    "id": 8481519,
+    "name": "Spencer Knight",
+    "catches": "L",
+    "teams": [
+      "CHI",
+      "FLA"
+    ],
+    "shotsFaced": 3298
+  },
+  {
     "id": 8478048,
     "name": "Igor Shesterkin",
     "catches": "L",
@@ -109,16 +119,6 @@
     "shotsFaced": 3267
   },
   {
-    "id": 8481519,
-    "name": "Spencer Knight",
-    "catches": "L",
-    "teams": [
-      "CHI",
-      "FLA"
-    ],
-    "shotsFaced": 3265
-  },
-  {
     "id": 8479973,
     "name": "Stuart Skinner",
     "catches": "L",
@@ -127,7 +127,7 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3152
+    "shotsFaced": 3179
   },
   {
     "id": 8479406,
@@ -193,7 +193,7 @@
     "teams": [
       "BUF"
     ],
-    "shotsFaced": 2865
+    "shotsFaced": 2886
   },
   {
     "id": 8476999,
@@ -205,6 +205,15 @@
     "shotsFaced": 2859
   },
   {
+    "id": 8476412,
+    "name": "Jordan Binnington",
+    "catches": "L",
+    "teams": [
+      "STL"
+    ],
+    "shotsFaced": 2750
+  },
+  {
     "id": 8474593,
     "name": "Jacob Markstrom",
     "catches": "L",
@@ -213,15 +222,6 @@
       "NJD"
     ],
     "shotsFaced": 2736
-  },
-  {
-    "id": 8476412,
-    "name": "Jordan Binnington",
-    "catches": "L",
-    "teams": [
-      "STL"
-    ],
-    "shotsFaced": 2715
   },
   {
     "id": 8476434,
@@ -282,6 +282,15 @@
     "shotsFaced": 2369
   },
   {
+    "id": 8482137,
+    "name": "Yaroslav Askarov",
+    "catches": "R",
+    "teams": [
+      "SJS"
+    ],
+    "shotsFaced": 2334
+  },
+  {
     "id": 8478470,
     "name": "Samuel Montembeault",
     "catches": "L",
@@ -291,15 +300,6 @@
     "shotsFaced": 2314
   },
   {
-    "id": 8482137,
-    "name": "Yaroslav Askarov",
-    "catches": "R",
-    "teams": [
-      "SJS"
-    ],
-    "shotsFaced": 2301
-  },
-  {
     "id": 8478499,
     "name": "Adin Hill",
     "catches": "L",
@@ -307,6 +307,16 @@
       "VGK"
     ],
     "shotsFaced": 2242
+  },
+  {
+    "id": 8481035,
+    "name": "Samuel Ersson",
+    "catches": "L",
+    "teams": [
+      "OTT",
+      "PHI"
+    ],
+    "shotsFaced": 2212
   },
   {
     "id": 8482982,
@@ -325,16 +335,6 @@
       "NJD"
     ],
     "shotsFaced": 2198
-  },
-  {
-    "id": 8481035,
-    "name": "Samuel Ersson",
-    "catches": "L",
-    "teams": [
-      "OTT",
-      "PHI"
-    ],
-    "shotsFaced": 2179
   },
   {
     "id": 8477465,
@@ -385,6 +385,15 @@
     "shotsFaced": 1938
   },
   {
+    "id": 8482487,
+    "name": "Jakub Dobes",
+    "catches": "L",
+    "teams": [
+      "MTL"
+    ],
+    "shotsFaced": 1923
+  },
+  {
     "id": 8475831,
     "name": "Philipp Grubauer",
     "catches": "L",
@@ -392,15 +401,6 @@
       "SEA"
     ],
     "shotsFaced": 1914
-  },
-  {
-    "id": 8482487,
-    "name": "Jakub Dobes",
-    "catches": "L",
-    "teams": [
-      "MTL"
-    ],
-    "shotsFaced": 1904
   },
   {
     "id": 8479312,
@@ -452,6 +452,16 @@
     "shotsFaced": 1751
   },
   {
+    "id": 8481020,
+    "name": "Justus Annunen",
+    "catches": "L",
+    "teams": [
+      "COL",
+      "NSH"
+    ],
+    "shotsFaced": 1750
+  },
+  {
     "id": 8481668,
     "name": "Arturs Silovs",
     "catches": "L",
@@ -460,16 +470,6 @@
       "VAN"
     ],
     "shotsFaced": 1727
-  },
-  {
-    "id": 8481020,
-    "name": "Justus Annunen",
-    "catches": "L",
-    "teams": [
-      "COL",
-      "NSH"
-    ],
-    "shotsFaced": 1722
   },
   {
     "id": 8481611,
@@ -702,7 +702,7 @@
       "BUF",
       "EDM"
     ],
-    "shotsFaced": 716
+    "shotsFaced": 744
   },
   {
     "id": 8481551,
@@ -769,6 +769,15 @@
     "shotsFaced": 479
   },
   {
+    "id": 8483703,
+    "name": "Sergei Murashov",
+    "catches": "R",
+    "teams": [
+      "PIT"
+    ],
+    "shotsFaced": 473
+  },
+  {
     "id": 8482783,
     "name": "Aleksei Kolosov",
     "catches": "L",
@@ -776,15 +785,6 @@
       "PHI"
     ],
     "shotsFaced": 453
-  },
-  {
-    "id": 8483703,
-    "name": "Sergei Murashov",
-    "catches": "R",
-    "teams": [
-      "PIT"
-    ],
-    "shotsFaced": 442
   },
   {
     "id": 8482446,
@@ -910,6 +910,15 @@
     "shotsFaced": 158
   },
   {
+    "id": 8483668,
+    "name": "Nikke Kokko",
+    "catches": "L",
+    "teams": [
+      "SEA"
+    ],
+    "shotsFaced": 149
+  },
+  {
     "id": 8481529,
     "name": "Trent Miner",
     "catches": "L",
@@ -926,15 +935,6 @@
       "CAR"
     ],
     "shotsFaced": 132
-  },
-  {
-    "id": 8483668,
-    "name": "Nikke Kokko",
-    "catches": "L",
-    "teams": [
-      "SEA"
-    ],
-    "shotsFaced": 111
   },
   {
     "id": 8482515,
