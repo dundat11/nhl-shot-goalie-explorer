@@ -15,7 +15,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 3799
+    "shotsFaced": 3835
   },
   {
     "id": 8480280,
@@ -33,7 +33,7 @@
     "teams": [
       "TBL"
     ],
-    "shotsFaced": 3705
+    "shotsFaced": 3726
   },
   {
     "id": 8478872,
@@ -61,7 +61,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 3558
+    "shotsFaced": 3581
   },
   {
     "id": 8480843,
@@ -101,6 +101,15 @@
     "shotsFaced": 3298
   },
   {
+    "id": 8480313,
+    "name": "Logan Thompson",
+    "catches": "R",
+    "teams": [
+      "WSH"
+    ],
+    "shotsFaced": 3286
+  },
+  {
     "id": 8478048,
     "name": "Igor Shesterkin",
     "catches": "L",
@@ -108,15 +117,6 @@
       "NYR"
     ],
     "shotsFaced": 3285
-  },
-  {
-    "id": 8480313,
-    "name": "Logan Thompson",
-    "catches": "R",
-    "teams": [
-      "WSH"
-    ],
-    "shotsFaced": 3267
   },
   {
     "id": 8479973,
@@ -300,6 +300,15 @@
     "shotsFaced": 2314
   },
   {
+    "id": 8482982,
+    "name": "Jet Greaves",
+    "catches": "L",
+    "teams": [
+      "CBJ"
+    ],
+    "shotsFaced": 2243
+  },
+  {
     "id": 8478499,
     "name": "Adin Hill",
     "catches": "L",
@@ -317,15 +326,6 @@
       "PHI"
     ],
     "shotsFaced": 2212
-  },
-  {
-    "id": 8482982,
-    "name": "Jet Greaves",
-    "catches": "L",
-    "teams": [
-      "CBJ"
-    ],
-    "shotsFaced": 2206
   },
   {
     "id": 8474596,
@@ -413,6 +413,16 @@
     "shotsFaced": 1821
   },
   {
+    "id": 8476914,
+    "name": "Joonas Korpisalo",
+    "catches": "L",
+    "teams": [
+      "BOS",
+      "NYR"
+    ],
+    "shotsFaced": 1791
+  },
+  {
     "id": 8480193,
     "name": "Daniil Tarasov",
     "catches": "L",
@@ -431,16 +441,6 @@
       "WSH"
     ],
     "shotsFaced": 1774
-  },
-  {
-    "id": 8476914,
-    "name": "Joonas Korpisalo",
-    "catches": "L",
-    "teams": [
-      "BOS",
-      "NYR"
-    ],
-    "shotsFaced": 1761
   },
   {
     "id": 8482661,
@@ -500,15 +500,6 @@
     "shotsFaced": 1492
   },
   {
-    "id": 8475883,
-    "name": "Frederik Andersen",
-    "catches": "L",
-    "teams": [
-      "CAR"
-    ],
-    "shotsFaced": 1395
-  },
-  {
     "id": 8482447,
     "name": "Leevi Meril\u00e4inen",
     "catches": "L",
@@ -516,7 +507,16 @@
       "OTT",
       "VAN"
     ],
-    "shotsFaced": 1383
+    "shotsFaced": 1404
+  },
+  {
+    "id": 8475883,
+    "name": "Frederik Andersen",
+    "catches": "L",
+    "teams": [
+      "CAR"
+    ],
+    "shotsFaced": 1395
   },
   {
     "id": 8475717,
@@ -747,7 +747,7 @@
     "teams": [
       "NYR"
     ],
-    "shotsFaced": 526
+    "shotsFaced": 536
   },
   {
     "id": 8473575,
@@ -1071,6 +1071,15 @@
       "LAK"
     ],
     "shotsFaced": 29
+  },
+  {
+    "id": 8484996,
+    "name": "Ilya Nabokov",
+    "catches": "L",
+    "teams": [
+      "COL"
+    ],
+    "shotsFaced": 28
   },
   {
     "id": 8475839,
