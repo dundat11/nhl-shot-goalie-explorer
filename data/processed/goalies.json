@@ -6,7 +6,7 @@
     "teams": [
       "NSH"
     ],
-    "shotsFaced": 3917
+    "shotsFaced": 3950
   },
   {
     "id": 8478009,
@@ -24,7 +24,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 3769
+    "shotsFaced": 3807
   },
   {
     "id": 8476883,
@@ -70,7 +70,7 @@
     "teams": [
       "ANA"
     ],
-    "shotsFaced": 3539
+    "shotsFaced": 3556
   },
   {
     "id": 8479979,
@@ -98,7 +98,7 @@
       "CHI",
       "FLA"
     ],
-    "shotsFaced": 3298
+    "shotsFaced": 3304
   },
   {
     "id": 8480313,
@@ -168,15 +168,6 @@
     "shotsFaced": 2961
   },
   {
-    "id": 8480947,
-    "name": "Kevin Lankinen",
-    "catches": "L",
-    "teams": [
-      "VAN"
-    ],
-    "shotsFaced": 2919
-  },
-  {
     "id": 8479361,
     "name": "Joseph Woll",
     "catches": "L",
@@ -184,7 +175,16 @@
       "PHI",
       "TOR"
     ],
-    "shotsFaced": 2912
+    "shotsFaced": 2931
+  },
+  {
+    "id": 8480947,
+    "name": "Kevin Lankinen",
+    "catches": "L",
+    "teams": [
+      "VAN"
+    ],
+    "shotsFaced": 2919
   },
   {
     "id": 8480045,
@@ -202,7 +202,17 @@
     "teams": [
       "OTT"
     ],
-    "shotsFaced": 2859
+    "shotsFaced": 2883
+  },
+  {
+    "id": 8474593,
+    "name": "Jacob Markstrom",
+    "catches": "L",
+    "teams": [
+      "FLA",
+      "NJD"
+    ],
+    "shotsFaced": 2761
   },
   {
     "id": 8476412,
@@ -214,14 +224,13 @@
     "shotsFaced": 2750
   },
   {
-    "id": 8474593,
-    "name": "Jacob Markstrom",
+    "id": 8480981,
+    "name": "Joel Hofer",
     "catches": "L",
     "teams": [
-      "FLA",
-      "NJD"
+      "STL"
     ],
-    "shotsFaced": 2736
+    "shotsFaced": 2663
   },
   {
     "id": 8476434,
@@ -232,15 +241,6 @@
       "DET"
     ],
     "shotsFaced": 2651
-  },
-  {
-    "id": 8480981,
-    "name": "Joel Hofer",
-    "catches": "L",
-    "teams": [
-      "STL"
-    ],
-    "shotsFaced": 2618
   },
   {
     "id": 8475660,
@@ -270,7 +270,7 @@
       "PIT",
       "SJS"
     ],
-    "shotsFaced": 2465
+    "shotsFaced": 2480
   },
   {
     "id": 8478007,
@@ -288,7 +288,7 @@
     "teams": [
       "SJS"
     ],
-    "shotsFaced": 2334
+    "shotsFaced": 2339
   },
   {
     "id": 8478470,
@@ -300,6 +300,15 @@
     "shotsFaced": 2314
   },
   {
+    "id": 8478499,
+    "name": "Adin Hill",
+    "catches": "L",
+    "teams": [
+      "VGK"
+    ],
+    "shotsFaced": 2282
+  },
+  {
     "id": 8482982,
     "name": "Jet Greaves",
     "catches": "L",
@@ -307,15 +316,6 @@
       "CBJ"
     ],
     "shotsFaced": 2243
-  },
-  {
-    "id": 8478499,
-    "name": "Adin Hill",
-    "catches": "L",
-    "teams": [
-      "VGK"
-    ],
-    "shotsFaced": 2242
   },
   {
     "id": 8481035,
@@ -434,6 +434,15 @@
     "shotsFaced": 1783
   },
   {
+    "id": 8482661,
+    "name": "Jesper Wallstedt",
+    "catches": "L",
+    "teams": [
+      "MIN"
+    ],
+    "shotsFaced": 1783
+  },
+  {
     "id": 8479292,
     "name": "Charlie Lindgren",
     "catches": "R",
@@ -441,15 +450,6 @@
       "WSH"
     ],
     "shotsFaced": 1774
-  },
-  {
-    "id": 8482661,
-    "name": "Jesper Wallstedt",
-    "catches": "L",
-    "teams": [
-      "MIN"
-    ],
-    "shotsFaced": 1751
   },
   {
     "id": 8481020,
@@ -462,6 +462,15 @@
     "shotsFaced": 1750
   },
   {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov",
+    "catches": "L",
+    "teams": [
+      "CAR"
+    ],
+    "shotsFaced": 1731
+  },
+  {
     "id": 8481668,
     "name": "Arturs Silovs",
     "catches": "L",
@@ -470,15 +479,6 @@
       "VAN"
     ],
     "shotsFaced": 1727
-  },
-  {
-    "id": 8481611,
-    "name": "Pyotr Kochetkov",
-    "catches": "L",
-    "teams": [
-      "CAR"
-    ],
-    "shotsFaced": 1717
   },
   {
     "id": 8479193,
@@ -585,7 +585,7 @@
     "teams": [
       "CGY"
     ],
-    "shotsFaced": 1239
+    "shotsFaced": 1273
   },
   {
     "id": 8477970,
@@ -643,7 +643,7 @@
       "ANA",
       "DET"
     ],
-    "shotsFaced": 1055
+    "shotsFaced": 1066
   },
   {
     "id": 8484170,
@@ -652,7 +652,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 976
+    "shotsFaced": 1003
   },
   {
     "id": 8473503,
@@ -686,15 +686,6 @@
     "shotsFaced": 851
   },
   {
-    "id": 8478492,
-    "name": "Ilya Samsonov",
-    "catches": "L",
-    "teams": [
-      "VGK"
-    ],
-    "shotsFaced": 752
-  },
-  {
     "id": 8482221,
     "name": "Devon Levi",
     "catches": "L",
@@ -702,7 +693,16 @@
       "BUF",
       "EDM"
     ],
-    "shotsFaced": 744
+    "shotsFaced": 762
+  },
+  {
+    "id": 8478492,
+    "name": "Ilya Samsonov",
+    "catches": "L",
+    "teams": [
+      "VGK"
+    ],
+    "shotsFaced": 752
   },
   {
     "id": 8481551,
@@ -747,7 +747,17 @@
     "teams": [
       "NYR"
     ],
-    "shotsFaced": 536
+    "shotsFaced": 579
+  },
+  {
+    "id": 8482076,
+    "name": "Nico Daws",
+    "catches": "L",
+    "teams": [
+      "NJD",
+      "WPG"
+    ],
+    "shotsFaced": 519
   },
   {
     "id": 8473575,
@@ -759,23 +769,13 @@
     "shotsFaced": 518
   },
   {
-    "id": 8482076,
-    "name": "Nico Daws",
-    "catches": "L",
-    "teams": [
-      "NJD",
-      "WPG"
-    ],
-    "shotsFaced": 479
-  },
-  {
     "id": 8483703,
     "name": "Sergei Murashov",
     "catches": "R",
     "teams": [
       "PIT"
     ],
-    "shotsFaced": 473
+    "shotsFaced": 494
   },
   {
     "id": 8482783,
@@ -855,6 +855,15 @@
     "shotsFaced": 224
   },
   {
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "catches": "L",
+    "teams": [
+      "CHI"
+    ],
+    "shotsFaced": 224
+  },
+  {
     "id": 8484312,
     "name": "Georgi Romanov",
     "catches": "L",
@@ -862,15 +871,6 @@
       "SJS"
     ],
     "shotsFaced": 219
-  },
-  {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "catches": "L",
-    "teams": [
-      "CHI"
-    ],
-    "shotsFaced": 212
   },
   {
     "id": 8480022,
@@ -891,6 +891,15 @@
     "shotsFaced": 189
   },
   {
+    "id": 8483668,
+    "name": "Nikke Kokko",
+    "catches": "L",
+    "teams": [
+      "SEA"
+    ],
+    "shotsFaced": 188
+  },
+  {
     "id": 8476899,
     "name": "Matt Murray",
     "catches": "L",
@@ -908,15 +917,6 @@
       "UTA"
     ],
     "shotsFaced": 158
-  },
-  {
-    "id": 8483668,
-    "name": "Nikke Kokko",
-    "catches": "L",
-    "teams": [
-      "SEA"
-    ],
-    "shotsFaced": 149
   },
   {
     "id": 8481529,
@@ -1000,6 +1000,15 @@
     "shotsFaced": 45
   },
   {
+    "id": 8484996,
+    "name": "Ilya Nabokov",
+    "catches": "L",
+    "teams": [
+      "COL"
+    ],
+    "shotsFaced": 44
+  },
+  {
     "id": 8477831,
     "name": "Pheonix Copley",
     "catches": "L",
@@ -1071,15 +1080,6 @@
       "LAK"
     ],
     "shotsFaced": 29
-  },
-  {
-    "id": 8484996,
-    "name": "Ilya Nabokov",
-    "catches": "L",
-    "teams": [
-      "COL"
-    ],
-    "shotsFaced": 28
   },
   {
     "id": 8475839,
