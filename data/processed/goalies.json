@@ -45,15 +45,6 @@
     "shotsFaced": 3647
   },
   {
-    "id": 8481692,
-    "name": "Dustin Wolf",
-    "catches": "L",
-    "teams": [
-      "CGY"
-    ],
-    "shotsFaced": 3587
-  },
-  {
     "id": 8476945,
     "name": "Connor Hellebuyck",
     "catches": "L",
@@ -61,7 +52,16 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 3581
+    "shotsFaced": 3607
+  },
+  {
+    "id": 8481692,
+    "name": "Dustin Wolf",
+    "catches": "L",
+    "teams": [
+      "CGY"
+    ],
+    "shotsFaced": 3587
   },
   {
     "id": 8480843,
@@ -79,7 +79,7 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 3496
+    "shotsFaced": 3526
   },
   {
     "id": 8478916,
@@ -146,7 +146,7 @@
       "FLA",
       "TOR"
     ],
-    "shotsFaced": 3096
+    "shotsFaced": 3117
   },
   {
     "id": 8478406,
@@ -165,7 +165,7 @@
     "teams": [
       "LAK"
     ],
-    "shotsFaced": 2961
+    "shotsFaced": 2991
   },
   {
     "id": 8479361,
@@ -240,7 +240,7 @@
       "ANA",
       "DET"
     ],
-    "shotsFaced": 2651
+    "shotsFaced": 2662
   },
   {
     "id": 8475660,
@@ -288,7 +288,7 @@
     "teams": [
       "SJS"
     ],
-    "shotsFaced": 2339
+    "shotsFaced": 2368
   },
   {
     "id": 8478470,
@@ -413,16 +413,6 @@
     "shotsFaced": 1821
   },
   {
-    "id": 8476914,
-    "name": "Joonas Korpisalo",
-    "catches": "L",
-    "teams": [
-      "BOS",
-      "NYR"
-    ],
-    "shotsFaced": 1791
-  },
-  {
     "id": 8480193,
     "name": "Daniil Tarasov",
     "catches": "L",
@@ -431,7 +421,17 @@
       "DET",
       "FLA"
     ],
-    "shotsFaced": 1783
+    "shotsFaced": 1799
+  },
+  {
+    "id": 8476914,
+    "name": "Joonas Korpisalo",
+    "catches": "L",
+    "teams": [
+      "BOS",
+      "NYR"
+    ],
+    "shotsFaced": 1791
   },
   {
     "id": 8482661,
