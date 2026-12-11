@@ -6,7 +6,7 @@
     "teams": [
       "NSH"
     ],
-    "shotsFaced": 3950
+    "shotsFaced": 3978
   },
   {
     "id": 8478009,
@@ -15,7 +15,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 3835
+    "shotsFaced": 3859
   },
   {
     "id": 8480280,
@@ -33,7 +33,7 @@
     "teams": [
       "TBL"
     ],
-    "shotsFaced": 3726
+    "shotsFaced": 3756
   },
   {
     "id": 8478872,
@@ -42,7 +42,16 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3647
+    "shotsFaced": 3673
+  },
+  {
+    "id": 8481692,
+    "name": "Dustin Wolf",
+    "catches": "L",
+    "teams": [
+      "CGY"
+    ],
+    "shotsFaced": 3628
   },
   {
     "id": 8476945,
@@ -53,15 +62,6 @@
       "WPG"
     ],
     "shotsFaced": 3607
-  },
-  {
-    "id": 8481692,
-    "name": "Dustin Wolf",
-    "catches": "L",
-    "teams": [
-      "CGY"
-    ],
-    "shotsFaced": 3587
   },
   {
     "id": 8480843,
@@ -88,7 +88,7 @@
     "teams": [
       "SEA"
     ],
-    "shotsFaced": 3305
+    "shotsFaced": 3336
   },
   {
     "id": 8481519,
@@ -107,7 +107,7 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 3286
+    "shotsFaced": 3298
   },
   {
     "id": 8478048,
@@ -136,7 +136,7 @@
     "teams": [
       "MIN"
     ],
-    "shotsFaced": 3134
+    "shotsFaced": 3144
   },
   {
     "id": 8475683,
@@ -168,6 +168,15 @@
     "shotsFaced": 2991
   },
   {
+    "id": 8480947,
+    "name": "Kevin Lankinen",
+    "catches": "L",
+    "teams": [
+      "VAN"
+    ],
+    "shotsFaced": 2932
+  },
+  {
     "id": 8479361,
     "name": "Joseph Woll",
     "catches": "L",
@@ -178,13 +187,13 @@
     "shotsFaced": 2931
   },
   {
-    "id": 8480947,
-    "name": "Kevin Lankinen",
+    "id": 8476999,
+    "name": "Linus Ullmark",
     "catches": "L",
     "teams": [
-      "VAN"
+      "OTT"
     ],
-    "shotsFaced": 2919
+    "shotsFaced": 2900
   },
   {
     "id": 8480045,
@@ -196,15 +205,6 @@
     "shotsFaced": 2886
   },
   {
-    "id": 8476999,
-    "name": "Linus Ullmark",
-    "catches": "L",
-    "teams": [
-      "OTT"
-    ],
-    "shotsFaced": 2883
-  },
-  {
     "id": 8474593,
     "name": "Jacob Markstrom",
     "catches": "L",
@@ -212,7 +212,7 @@
       "FLA",
       "NJD"
     ],
-    "shotsFaced": 2761
+    "shotsFaced": 2786
   },
   {
     "id": 8476412,
@@ -230,7 +230,7 @@
     "teams": [
       "STL"
     ],
-    "shotsFaced": 2663
+    "shotsFaced": 2686
   },
   {
     "id": 8476434,
@@ -315,7 +315,7 @@
     "teams": [
       "CBJ"
     ],
-    "shotsFaced": 2243
+    "shotsFaced": 2279
   },
   {
     "id": 8481035,
@@ -344,7 +344,7 @@
       "EDM",
       "PIT"
     ],
-    "shotsFaced": 2137
+    "shotsFaced": 2163
   },
   {
     "id": 8476932,
@@ -424,6 +424,15 @@
     "shotsFaced": 1799
   },
   {
+    "id": 8482661,
+    "name": "Jesper Wallstedt",
+    "catches": "L",
+    "teams": [
+      "MIN"
+    ],
+    "shotsFaced": 1794
+  },
+  {
     "id": 8476914,
     "name": "Joonas Korpisalo",
     "catches": "L",
@@ -434,15 +443,6 @@
     "shotsFaced": 1791
   },
   {
-    "id": 8482661,
-    "name": "Jesper Wallstedt",
-    "catches": "L",
-    "teams": [
-      "MIN"
-    ],
-    "shotsFaced": 1783
-  },
-  {
     "id": 8479292,
     "name": "Charlie Lindgren",
     "catches": "R",
@@ -450,6 +450,16 @@
       "WSH"
     ],
     "shotsFaced": 1774
+  },
+  {
+    "id": 8481668,
+    "name": "Arturs Silovs",
+    "catches": "L",
+    "teams": [
+      "PIT",
+      "VAN"
+    ],
+    "shotsFaced": 1754
   },
   {
     "id": 8481020,
@@ -469,16 +479,6 @@
       "CAR"
     ],
     "shotsFaced": 1731
-  },
-  {
-    "id": 8481668,
-    "name": "Arturs Silovs",
-    "catches": "L",
-    "teams": [
-      "PIT",
-      "VAN"
-    ],
-    "shotsFaced": 1727
   },
   {
     "id": 8479193,
@@ -507,7 +507,7 @@
       "OTT",
       "VAN"
     ],
-    "shotsFaced": 1404
+    "shotsFaced": 1417
   },
   {
     "id": 8475883,
@@ -627,6 +627,16 @@
     "shotsFaced": 1201
   },
   {
+    "id": 8478024,
+    "name": "Ville Husso",
+    "catches": "L",
+    "teams": [
+      "ANA",
+      "DET"
+    ],
+    "shotsFaced": 1089
+  },
+  {
     "id": 8477967,
     "name": "Thatcher Demko",
     "catches": "L",
@@ -636,23 +646,13 @@
     "shotsFaced": 1084
   },
   {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "catches": "L",
-    "teams": [
-      "ANA",
-      "DET"
-    ],
-    "shotsFaced": 1066
-  },
-  {
     "id": 8484170,
     "name": "Jacob Fowler",
     "catches": "L",
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 1003
+    "shotsFaced": 1027
   },
   {
     "id": 8473503,
@@ -683,7 +683,7 @@
     "teams": [
       "VGK"
     ],
-    "shotsFaced": 851
+    "shotsFaced": 867
   },
   {
     "id": 8482221,
@@ -711,7 +711,7 @@
     "teams": [
       "BUF"
     ],
-    "shotsFaced": 683
+    "shotsFaced": 712
   },
   {
     "id": 8470594,
@@ -757,7 +757,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 519
+    "shotsFaced": 547
   },
   {
     "id": 8473575,
@@ -845,21 +845,30 @@
     "shotsFaced": 277
   },
   {
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "catches": "L",
+    "teams": [
+      "CHI"
+    ],
+    "shotsFaced": 256
+  },
+  {
+    "id": 8480022,
+    "name": "Michael DiPietro",
+    "catches": "L",
+    "teams": [
+      "BOS"
+    ],
+    "shotsFaced": 241
+  },
+  {
     "id": 8476316,
     "name": "Laurent Brossoit",
     "catches": "L",
     "teams": [
       "ANA",
       "SJS"
-    ],
-    "shotsFaced": 224
-  },
-  {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "catches": "L",
-    "teams": [
-      "CHI"
     ],
     "shotsFaced": 224
   },
@@ -873,13 +882,13 @@
     "shotsFaced": 219
   },
   {
-    "id": 8480022,
-    "name": "Michael DiPietro",
+    "id": 8483668,
+    "name": "Nikke Kokko",
     "catches": "L",
     "teams": [
-      "BOS"
+      "SEA"
     ],
-    "shotsFaced": 206
+    "shotsFaced": 194
   },
   {
     "id": 8482761,
@@ -889,15 +898,6 @@
       "VGK"
     ],
     "shotsFaced": 189
-  },
-  {
-    "id": 8483668,
-    "name": "Nikke Kokko",
-    "catches": "L",
-    "teams": [
-      "SEA"
-    ],
-    "shotsFaced": 188
   },
   {
     "id": 8476899,
