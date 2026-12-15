@@ -42,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3692
+    "shotsFaced": 3714
   },
   {
     "id": 8481692,
@@ -158,6 +158,16 @@
     "shotsFaced": 3028
   },
   {
+    "id": 8479361,
+    "name": "Joseph Woll",
+    "catches": "L",
+    "teams": [
+      "PHI",
+      "TOR"
+    ],
+    "shotsFaced": 2996
+  },
+  {
     "id": 8478406,
     "name": "Mackenzie Blackwood",
     "catches": "L",
@@ -168,23 +178,13 @@
     "shotsFaced": 2994
   },
   {
-    "id": 8479361,
-    "name": "Joseph Woll",
-    "catches": "L",
-    "teams": [
-      "PHI",
-      "TOR"
-    ],
-    "shotsFaced": 2964
-  },
-  {
     "id": 8480947,
     "name": "Kevin Lankinen",
     "catches": "L",
     "teams": [
       "VAN"
     ],
-    "shotsFaced": 2957
+    "shotsFaced": 2980
   },
   {
     "id": 8476999,
@@ -273,6 +273,15 @@
     "shotsFaced": 2485
   },
   {
+    "id": 8482137,
+    "name": "Yaroslav Askarov",
+    "catches": "R",
+    "teams": [
+      "SJS"
+    ],
+    "shotsFaced": 2399
+  },
+  {
     "id": 8478007,
     "name": "Elvis Merzlikins",
     "catches": "L",
@@ -280,15 +289,6 @@
       "CBJ"
     ],
     "shotsFaced": 2369
-  },
-  {
-    "id": 8482137,
-    "name": "Yaroslav Askarov",
-    "catches": "R",
-    "teams": [
-      "SJS"
-    ],
-    "shotsFaced": 2368
   },
   {
     "id": 8478470,
@@ -325,7 +325,7 @@
       "OTT",
       "PHI"
     ],
-    "shotsFaced": 2212
+    "shotsFaced": 2231
   },
   {
     "id": 8474596,
@@ -381,16 +381,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 1950
-  },
-  {
-    "id": 8475831,
-    "name": "Philipp Grubauer",
-    "catches": "L",
-    "teams": [
-      "SEA"
-    ],
-    "shotsFaced": 1946
+    "shotsFaced": 1970
   },
   {
     "id": 8475809,
@@ -400,7 +391,16 @@
       "COL",
       "NSH"
     ],
-    "shotsFaced": 1938
+    "shotsFaced": 1956
+  },
+  {
+    "id": 8475831,
+    "name": "Philipp Grubauer",
+    "catches": "L",
+    "teams": [
+      "SEA"
+    ],
+    "shotsFaced": 1946
   },
   {
     "id": 8480193,
@@ -615,7 +615,7 @@
       "FLA",
       "VGK"
     ],
-    "shotsFaced": 1210
+    "shotsFaced": 1229
   },
   {
     "id": 8477480,
@@ -693,7 +693,7 @@
       "BUF",
       "EDM"
     ],
-    "shotsFaced": 786
+    "shotsFaced": 806
   },
   {
     "id": 8478492,
@@ -711,7 +711,7 @@
     "teams": [
       "BUF"
     ],
-    "shotsFaced": 712
+    "shotsFaced": 733
   },
   {
     "id": 8470594,
