@@ -15,7 +15,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 3888
+    "shotsFaced": 3898
   },
   {
     "id": 8480280,
@@ -165,7 +165,7 @@
       "PHI",
       "TOR"
     ],
-    "shotsFaced": 2996
+    "shotsFaced": 3023
   },
   {
     "id": 8478406,
@@ -279,7 +279,7 @@
     "teams": [
       "SJS"
     ],
-    "shotsFaced": 2399
+    "shotsFaced": 2432
   },
   {
     "id": 8478007,
@@ -300,6 +300,15 @@
     "shotsFaced": 2324
   },
   {
+    "id": 8478499,
+    "name": "Adin Hill",
+    "catches": "L",
+    "teams": [
+      "VGK"
+    ],
+    "shotsFaced": 2323
+  },
+  {
     "id": 8478470,
     "name": "Samuel Montembeault",
     "catches": "L",
@@ -307,15 +316,6 @@
       "MTL"
     ],
     "shotsFaced": 2314
-  },
-  {
-    "id": 8478499,
-    "name": "Adin Hill",
-    "catches": "L",
-    "teams": [
-      "VGK"
-    ],
-    "shotsFaced": 2305
   },
   {
     "id": 8481035,
@@ -507,7 +507,7 @@
       "OTT",
       "VAN"
     ],
-    "shotsFaced": 1417
+    "shotsFaced": 1446
   },
   {
     "id": 8475883,
@@ -634,7 +634,7 @@
       "ANA",
       "DET"
     ],
-    "shotsFaced": 1143
+    "shotsFaced": 1162
   },
   {
     "id": 8477967,
@@ -732,6 +732,15 @@
     "shotsFaced": 656
   },
   {
+    "id": 8482193,
+    "name": "Dylan Garand",
+    "catches": "L",
+    "teams": [
+      "NYR"
+    ],
+    "shotsFaced": 630
+  },
+  {
     "id": 8478905,
     "name": "Ivan Fedotov",
     "catches": "L",
@@ -739,15 +748,6 @@
       "PHI"
     ],
     "shotsFaced": 624
-  },
-  {
-    "id": 8482193,
-    "name": "Dylan Garand",
-    "catches": "L",
-    "teams": [
-      "NYR"
-    ],
-    "shotsFaced": 601
   },
   {
     "id": 8482076,
@@ -766,7 +766,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 549
+    "shotsFaced": 580
   },
   {
     "id": 8483703,
@@ -937,6 +937,15 @@
     "shotsFaced": 132
   },
   {
+    "id": 8484996,
+    "name": "Ilya Nabokov",
+    "catches": "L",
+    "teams": [
+      "COL"
+    ],
+    "shotsFaced": 106
+  },
+  {
     "id": 8482515,
     "name": "Artur Akhtyamov",
     "catches": "L",
@@ -953,15 +962,6 @@
       "OTT"
     ],
     "shotsFaced": 76
-  },
-  {
-    "id": 8484996,
-    "name": "Ilya Nabokov",
-    "catches": "L",
-    "teams": [
-      "COL"
-    ],
-    "shotsFaced": 74
   },
   {
     "id": 8485545,
