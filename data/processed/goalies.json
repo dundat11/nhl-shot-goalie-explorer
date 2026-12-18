@@ -24,7 +24,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 3862
+    "shotsFaced": 3876
   },
   {
     "id": 8476883,
@@ -42,7 +42,16 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3714
+    "shotsFaced": 3743
+  },
+  {
+    "id": 8481692,
+    "name": "Dustin Wolf",
+    "catches": "L",
+    "teams": [
+      "CGY"
+    ],
+    "shotsFaced": 3700
   },
   {
     "id": 8476945,
@@ -52,16 +61,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 3658
-  },
-  {
-    "id": 8481692,
-    "name": "Dustin Wolf",
-    "catches": "L",
-    "teams": [
-      "CGY"
-    ],
-    "shotsFaced": 3658
+    "shotsFaced": 3679
   },
   {
     "id": 8479979,
@@ -88,7 +88,7 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 3346
+    "shotsFaced": 3368
   },
   {
     "id": 8478916,
@@ -155,7 +155,7 @@
     "teams": [
       "LAK"
     ],
-    "shotsFaced": 3057
+    "shotsFaced": 3065
   },
   {
     "id": 8479361,
@@ -230,7 +230,7 @@
     "teams": [
       "STL"
     ],
-    "shotsFaced": 2751
+    "shotsFaced": 2782
   },
   {
     "id": 8476434,
@@ -250,7 +250,7 @@
       "CBJ",
       "DET"
     ],
-    "shotsFaced": 2553
+    "shotsFaced": 2579
   },
   {
     "id": 8477968,
@@ -343,7 +343,7 @@
     "teams": [
       "TOR"
     ],
-    "shotsFaced": 2169
+    "shotsFaced": 2190
   },
   {
     "id": 8477465,
@@ -363,7 +363,16 @@
       "LAK",
       "OTT"
     ],
-    "shotsFaced": 2034
+    "shotsFaced": 2040
+  },
+  {
+    "id": 8475831,
+    "name": "Philipp Grubauer",
+    "catches": "L",
+    "teams": [
+      "SEA"
+    ],
+    "shotsFaced": 2015
   },
   {
     "id": 8482821,
@@ -373,15 +382,6 @@
       "CHI"
     ],
     "shotsFaced": 1994
-  },
-  {
-    "id": 8475831,
-    "name": "Philipp Grubauer",
-    "catches": "L",
-    "teams": [
-      "SEA"
-    ],
-    "shotsFaced": 1978
   },
   {
     "id": 8482487,
@@ -487,7 +487,7 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 1689
+    "shotsFaced": 1715
   },
   {
     "id": 8479496,
@@ -594,7 +594,7 @@
     "teams": [
       "CAR"
     ],
-    "shotsFaced": 1250
+    "shotsFaced": 1278
   },
   {
     "id": 8477970,
@@ -674,7 +674,7 @@
       "TBL",
       "TOR"
     ],
-    "shotsFaced": 916
+    "shotsFaced": 944
   },
   {
     "id": 8479394,
@@ -693,7 +693,7 @@
       "BUF",
       "EDM"
     ],
-    "shotsFaced": 806
+    "shotsFaced": 828
   },
   {
     "id": 8478492,
@@ -775,7 +775,7 @@
     "teams": [
       "PIT"
     ],
-    "shotsFaced": 517
+    "shotsFaced": 563
   },
   {
     "id": 8482783,
@@ -841,7 +841,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 277
+    "shotsFaced": 288
   },
   {
     "id": 8483532,
@@ -946,6 +946,15 @@
     "shotsFaced": 106
   },
   {
+    "id": 8485545,
+    "name": "Michal Postava",
+    "catches": "L",
+    "teams": [
+      "DET"
+    ],
+    "shotsFaced": 93
+  },
+  {
     "id": 8482515,
     "name": "Artur Akhtyamov",
     "catches": "L",
@@ -962,15 +971,6 @@
       "OTT"
     ],
     "shotsFaced": 76
-  },
-  {
-    "id": 8485545,
-    "name": "Michal Postava",
-    "catches": "L",
-    "teams": [
-      "DET"
-    ],
-    "shotsFaced": 69
   },
   {
     "id": 8482949,
