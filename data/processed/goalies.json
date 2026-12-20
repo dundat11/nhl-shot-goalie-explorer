@@ -42,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3743
+    "shotsFaced": 3770
   },
   {
     "id": 8481692,
@@ -51,7 +51,7 @@
     "teams": [
       "CGY"
     ],
-    "shotsFaced": 3700
+    "shotsFaced": 3717
   },
   {
     "id": 8476945,
@@ -70,7 +70,7 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 3571
+    "shotsFaced": 3598
   },
   {
     "id": 8480843,
@@ -82,6 +82,15 @@
     "shotsFaced": 3556
   },
   {
+    "id": 8480313,
+    "name": "Logan Thompson",
+    "catches": "R",
+    "teams": [
+      "WSH"
+    ],
+    "shotsFaced": 3391
+  },
+  {
     "id": 8478916,
     "name": "Joey Daccord",
     "catches": "L",
@@ -89,15 +98,6 @@
       "SEA"
     ],
     "shotsFaced": 3376
-  },
-  {
-    "id": 8480313,
-    "name": "Logan Thompson",
-    "catches": "R",
-    "teams": [
-      "WSH"
-    ],
-    "shotsFaced": 3368
   },
   {
     "id": 8481519,
@@ -127,7 +127,7 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3214
+    "shotsFaced": 3234
   },
   {
     "id": 8479406,
@@ -212,7 +212,16 @@
       "FLA",
       "NJD"
     ],
-    "shotsFaced": 2861
+    "shotsFaced": 2892
+  },
+  {
+    "id": 8480981,
+    "name": "Joel Hofer",
+    "catches": "L",
+    "teams": [
+      "STL"
+    ],
+    "shotsFaced": 2812
   },
   {
     "id": 8476412,
@@ -222,15 +231,6 @@
       "STL"
     ],
     "shotsFaced": 2783
-  },
-  {
-    "id": 8480981,
-    "name": "Joel Hofer",
-    "catches": "L",
-    "teams": [
-      "STL"
-    ],
-    "shotsFaced": 2782
   },
   {
     "id": 8476434,
@@ -260,7 +260,7 @@
       "PIT",
       "SJS"
     ],
-    "shotsFaced": 2510
+    "shotsFaced": 2537
   },
   {
     "id": 8478435,
@@ -279,7 +279,7 @@
     "teams": [
       "SJS"
     ],
-    "shotsFaced": 2432
+    "shotsFaced": 2433
   },
   {
     "id": 8478007,
@@ -297,7 +297,7 @@
     "teams": [
       "CBJ"
     ],
-    "shotsFaced": 2324
+    "shotsFaced": 2361
   },
   {
     "id": 8478499,
@@ -334,7 +334,7 @@
     "teams": [
       "NJD"
     ],
-    "shotsFaced": 2198
+    "shotsFaced": 2227
   },
   {
     "id": 8476932,
@@ -343,7 +343,7 @@
     "teams": [
       "TOR"
     ],
-    "shotsFaced": 2190
+    "shotsFaced": 2221
   },
   {
     "id": 8477465,
@@ -353,7 +353,7 @@
       "EDM",
       "PIT"
     ],
-    "shotsFaced": 2163
+    "shotsFaced": 2183
   },
   {
     "id": 8476341,
@@ -363,7 +363,7 @@
       "LAK",
       "OTT"
     ],
-    "shotsFaced": 2040
+    "shotsFaced": 2072
   },
   {
     "id": 8475831,
@@ -413,6 +413,15 @@
     "shotsFaced": 1865
   },
   {
+    "id": 8482661,
+    "name": "Jesper Wallstedt",
+    "catches": "L",
+    "teams": [
+      "MIN"
+    ],
+    "shotsFaced": 1849
+  },
+  {
     "id": 8480193,
     "name": "Daniil Tarasov",
     "catches": "L",
@@ -422,15 +431,6 @@
       "FLA"
     ],
     "shotsFaced": 1836
-  },
-  {
-    "id": 8482661,
-    "name": "Jesper Wallstedt",
-    "catches": "L",
-    "teams": [
-      "MIN"
-    ],
-    "shotsFaced": 1829
   },
   {
     "id": 8479312,
@@ -507,7 +507,7 @@
       "OTT",
       "VAN"
     ],
-    "shotsFaced": 1446
+    "shotsFaced": 1467
   },
   {
     "id": 8475883,
@@ -558,6 +558,15 @@
     "shotsFaced": 1321
   },
   {
+    "id": 8482445,
+    "name": "Devin Cooley",
+    "catches": "L",
+    "teams": [
+      "CGY"
+    ],
+    "shotsFaced": 1318
+  },
+  {
     "id": 8480382,
     "name": "Alexandar Georgiev",
     "catches": "L",
@@ -577,15 +586,6 @@
       "DET"
     ],
     "shotsFaced": 1313
-  },
-  {
-    "id": 8482445,
-    "name": "Devin Cooley",
-    "catches": "L",
-    "teams": [
-      "CGY"
-    ],
-    "shotsFaced": 1306
   },
   {
     "id": 8483548,
@@ -652,7 +652,17 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 1027
+    "shotsFaced": 1072
+  },
+  {
+    "id": 8483710,
+    "name": "Dennis Hildeby",
+    "catches": "L",
+    "teams": [
+      "TBL",
+      "TOR"
+    ],
+    "shotsFaced": 978
   },
   {
     "id": 8473503,
@@ -665,16 +675,6 @@
       "OTT"
     ],
     "shotsFaced": 960
-  },
-  {
-    "id": 8483710,
-    "name": "Dennis Hildeby",
-    "catches": "L",
-    "teams": [
-      "TBL",
-      "TOR"
-    ],
-    "shotsFaced": 944
   },
   {
     "id": 8479394,
@@ -757,7 +757,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 583
+    "shotsFaced": 595
   },
   {
     "id": 8473575,
@@ -841,7 +841,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 288
+    "shotsFaced": 326
   },
   {
     "id": 8482123,
