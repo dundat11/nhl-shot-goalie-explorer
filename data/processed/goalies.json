@@ -15,7 +15,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 3936
+    "shotsFaced": 3958
   },
   {
     "id": 8480280,
@@ -24,7 +24,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 3876
+    "shotsFaced": 3905
   },
   {
     "id": 8476883,
@@ -61,7 +61,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 3679
+    "shotsFaced": 3708
   },
   {
     "id": 8479979,
@@ -79,7 +79,7 @@
     "teams": [
       "ANA"
     ],
-    "shotsFaced": 3556
+    "shotsFaced": 3579
   },
   {
     "id": 8480313,
@@ -127,7 +127,7 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3234
+    "shotsFaced": 3271
   },
   {
     "id": 8479406,
@@ -178,6 +178,15 @@
     "shotsFaced": 2994
   },
   {
+    "id": 8476999,
+    "name": "Linus Ullmark",
+    "catches": "L",
+    "teams": [
+      "OTT"
+    ],
+    "shotsFaced": 2981
+  },
+  {
     "id": 8480947,
     "name": "Kevin Lankinen",
     "catches": "L",
@@ -187,22 +196,13 @@
     "shotsFaced": 2980
   },
   {
-    "id": 8476999,
-    "name": "Linus Ullmark",
-    "catches": "L",
-    "teams": [
-      "OTT"
-    ],
-    "shotsFaced": 2952
-  },
-  {
     "id": 8480045,
     "name": "Ukko-Pekka Luukkonen",
     "catches": "L",
     "teams": [
       "BUF"
     ],
-    "shotsFaced": 2939
+    "shotsFaced": 2967
   },
   {
     "id": 8474593,
@@ -372,7 +372,7 @@
     "teams": [
       "SEA"
     ],
-    "shotsFaced": 2015
+    "shotsFaced": 2048
   },
   {
     "id": 8482487,
@@ -462,6 +462,16 @@
     "shotsFaced": 1799
   },
   {
+    "id": 8481020,
+    "name": "Justus Annunen",
+    "catches": "L",
+    "teams": [
+      "COL",
+      "NSH"
+    ],
+    "shotsFaced": 1775
+  },
+  {
     "id": 8479292,
     "name": "Charlie Lindgren",
     "catches": "R",
@@ -471,23 +481,13 @@
     "shotsFaced": 1774
   },
   {
-    "id": 8481020,
-    "name": "Justus Annunen",
-    "catches": "L",
-    "teams": [
-      "COL",
-      "NSH"
-    ],
-    "shotsFaced": 1754
-  },
-  {
     "id": 8479193,
     "name": "Casey DeSmith",
     "catches": "L",
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 1715
+    "shotsFaced": 1741
   },
   {
     "id": 8479496,
@@ -693,7 +693,7 @@
       "BUF",
       "EDM"
     ],
-    "shotsFaced": 828
+    "shotsFaced": 864
   },
   {
     "id": 8481551,
@@ -723,6 +723,15 @@
     "shotsFaced": 670
   },
   {
+    "id": 8482193,
+    "name": "Dylan Garand",
+    "catches": "L",
+    "teams": [
+      "NYR"
+    ],
+    "shotsFaced": 660
+  },
+  {
     "id": 8484268,
     "name": "Nikita Tolopilo",
     "catches": "L",
@@ -730,15 +739,6 @@
       "VAN"
     ],
     "shotsFaced": 656
-  },
-  {
-    "id": 8482193,
-    "name": "Dylan Garand",
-    "catches": "L",
-    "teams": [
-      "NYR"
-    ],
-    "shotsFaced": 630
   },
   {
     "id": 8478905,
@@ -766,7 +766,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 580
+    "shotsFaced": 585
   },
   {
     "id": 8483703,
@@ -784,7 +784,7 @@
     "teams": [
       "PHI"
     ],
-    "shotsFaced": 453
+    "shotsFaced": 477
   },
   {
     "id": 8482446,
@@ -850,7 +850,7 @@
     "teams": [
       "CHI"
     ],
-    "shotsFaced": 279
+    "shotsFaced": 306
   },
   {
     "id": 8483532,
@@ -928,6 +928,15 @@
     "shotsFaced": 138
   },
   {
+    "id": 8484996,
+    "name": "Ilya Nabokov",
+    "catches": "L",
+    "teams": [
+      "COL"
+    ],
+    "shotsFaced": 137
+  },
+  {
     "id": 8474682,
     "name": "Dustin Tokarski",
     "catches": "L",
@@ -937,22 +946,23 @@
     "shotsFaced": 132
   },
   {
-    "id": 8484996,
-    "name": "Ilya Nabokov",
-    "catches": "L",
-    "teams": [
-      "COL"
-    ],
-    "shotsFaced": 106
-  },
-  {
     "id": 8485545,
     "name": "Michal Postava",
     "catches": "L",
     "teams": [
       "DET"
     ],
-    "shotsFaced": 93
+    "shotsFaced": 116
+  },
+  {
+    "id": 8481544,
+    "name": "Mads Sogaard",
+    "catches": "L",
+    "teams": [
+      "OTT",
+      "TBL"
+    ],
+    "shotsFaced": 103
   },
   {
     "id": 8482515,
@@ -962,15 +972,6 @@
       "TOR"
     ],
     "shotsFaced": 82
-  },
-  {
-    "id": 8481544,
-    "name": "Mads Sogaard",
-    "catches": "L",
-    "teams": [
-      "OTT"
-    ],
-    "shotsFaced": 76
   },
   {
     "id": 8482949,
@@ -1075,6 +1076,15 @@
   {
     "id": 8481707,
     "name": "Erik Portillo",
+    "catches": "L",
+    "teams": [
+      "LAK"
+    ],
+    "shotsFaced": 29
+  },
+  {
+    "id": 8484857,
+    "name": "Carter George",
     "catches": "L",
     "teams": [
       "LAK"
