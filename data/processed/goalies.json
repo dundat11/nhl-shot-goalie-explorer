@@ -27,6 +27,15 @@
     "shotsFaced": 3905
   },
   {
+    "id": 8478872,
+    "name": "Karel Vejmelka",
+    "catches": "R",
+    "teams": [
+      "UTA"
+    ],
+    "shotsFaced": 3786
+  },
+  {
     "id": 8476883,
     "name": "Andrei Vasilevskiy",
     "catches": "L",
@@ -34,15 +43,6 @@
       "TBL"
     ],
     "shotsFaced": 3784
-  },
-  {
-    "id": 8478872,
-    "name": "Karel Vejmelka",
-    "catches": "R",
-    "teams": [
-      "UTA"
-    ],
-    "shotsFaced": 3770
   },
   {
     "id": 8481692,
@@ -88,7 +88,7 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 3391
+    "shotsFaced": 3415
   },
   {
     "id": 8478916,
@@ -130,6 +130,16 @@
     "shotsFaced": 3271
   },
   {
+    "id": 8475683,
+    "name": "Sergei Bobrovsky",
+    "catches": "L",
+    "teams": [
+      "FLA",
+      "TOR"
+    ],
+    "shotsFaced": 3185
+  },
+  {
     "id": 8479406,
     "name": "Filip Gustavsson",
     "catches": "L",
@@ -139,14 +149,14 @@
     "shotsFaced": 3166
   },
   {
-    "id": 8475683,
-    "name": "Sergei Bobrovsky",
+    "id": 8479361,
+    "name": "Joseph Woll",
     "catches": "L",
     "teams": [
-      "FLA",
+      "PHI",
       "TOR"
     ],
-    "shotsFaced": 3151
+    "shotsFaced": 3082
   },
   {
     "id": 8475311,
@@ -156,16 +166,6 @@
       "LAK"
     ],
     "shotsFaced": 3065
-  },
-  {
-    "id": 8479361,
-    "name": "Joseph Woll",
-    "catches": "L",
-    "teams": [
-      "PHI",
-      "TOR"
-    ],
-    "shotsFaced": 3053
   },
   {
     "id": 8478406,
@@ -212,7 +212,16 @@
       "FLA",
       "NJD"
     ],
-    "shotsFaced": 2892
+    "shotsFaced": 2919
+  },
+  {
+    "id": 8476412,
+    "name": "Jordan Binnington",
+    "catches": "L",
+    "teams": [
+      "STL"
+    ],
+    "shotsFaced": 2822
   },
   {
     "id": 8480981,
@@ -222,15 +231,6 @@
       "STL"
     ],
     "shotsFaced": 2812
-  },
-  {
-    "id": 8476412,
-    "name": "Jordan Binnington",
-    "catches": "L",
-    "teams": [
-      "STL"
-    ],
-    "shotsFaced": 2783
   },
   {
     "id": 8476434,
@@ -250,7 +250,7 @@
       "CBJ",
       "DET"
     ],
-    "shotsFaced": 2579
+    "shotsFaced": 2599
   },
   {
     "id": 8477968,
@@ -306,7 +306,7 @@
     "teams": [
       "VGK"
     ],
-    "shotsFaced": 2323
+    "shotsFaced": 2358
   },
   {
     "id": 8478470,
@@ -490,6 +490,16 @@
     "shotsFaced": 1741
   },
   {
+    "id": 8482447,
+    "name": "Leevi Meril\u00e4inen",
+    "catches": "L",
+    "teams": [
+      "OTT",
+      "VAN"
+    ],
+    "shotsFaced": 1499
+  },
+  {
     "id": 8479496,
     "name": "David Rittich",
     "catches": "L",
@@ -498,16 +508,6 @@
       "NYI"
     ],
     "shotsFaced": 1492
-  },
-  {
-    "id": 8482447,
-    "name": "Leevi Meril\u00e4inen",
-    "catches": "L",
-    "teams": [
-      "OTT",
-      "VAN"
-    ],
-    "shotsFaced": 1467
   },
   {
     "id": 8475883,
@@ -594,7 +594,7 @@
     "teams": [
       "CAR"
     ],
-    "shotsFaced": 1278
+    "shotsFaced": 1302
   },
   {
     "id": 8477970,
@@ -803,7 +803,7 @@
       "DET",
       "UTA"
     ],
-    "shotsFaced": 352
+    "shotsFaced": 356
   },
   {
     "id": 8477405,
