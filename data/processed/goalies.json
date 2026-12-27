@@ -6,7 +6,7 @@
     "teams": [
       "NSH"
     ],
-    "shotsFaced": 4089
+    "shotsFaced": 4107
   },
   {
     "id": 8478009,
@@ -33,7 +33,7 @@
     "teams": [
       "TBL"
     ],
-    "shotsFaced": 3816
+    "shotsFaced": 3858
   },
   {
     "id": 8478872,
@@ -42,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3786
+    "shotsFaced": 3814
   },
   {
     "id": 8481692,
@@ -51,7 +51,7 @@
     "teams": [
       "CGY"
     ],
-    "shotsFaced": 3753
+    "shotsFaced": 3777
   },
   {
     "id": 8476945,
@@ -61,7 +61,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 3728
+    "shotsFaced": 3755
   },
   {
     "id": 8479979,
@@ -88,7 +88,7 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 3415
+    "shotsFaced": 3443
   },
   {
     "id": 8478916,
@@ -118,7 +118,7 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3302
+    "shotsFaced": 3334
   },
   {
     "id": 8478048,
@@ -212,7 +212,7 @@
       "FLA",
       "NJD"
     ],
-    "shotsFaced": 2919
+    "shotsFaced": 2935
   },
   {
     "id": 8480981,
@@ -260,7 +260,7 @@
       "PIT",
       "SJS"
     ],
-    "shotsFaced": 2564
+    "shotsFaced": 2591
   },
   {
     "id": 8478435,
@@ -288,6 +288,15 @@
     "teams": [
       "CBJ"
     ],
+    "shotsFaced": 2413
+  },
+  {
+    "id": 8478499,
+    "name": "Adin Hill",
+    "catches": "L",
+    "teams": [
+      "VGK"
+    ],
     "shotsFaced": 2381
   },
   {
@@ -300,15 +309,6 @@
     "shotsFaced": 2369
   },
   {
-    "id": 8478499,
-    "name": "Adin Hill",
-    "catches": "L",
-    "teams": [
-      "VGK"
-    ],
-    "shotsFaced": 2358
-  },
-  {
     "id": 8478470,
     "name": "Samuel Montembeault",
     "catches": "L",
@@ -316,6 +316,15 @@
       "MTL"
     ],
     "shotsFaced": 2314
+  },
+  {
+    "id": 8476932,
+    "name": "Anthony Stolarz",
+    "catches": "L",
+    "teams": [
+      "TOR"
+    ],
+    "shotsFaced": 2248
   },
   {
     "id": 8481035,
@@ -337,15 +346,6 @@
     "shotsFaced": 2227
   },
   {
-    "id": 8476932,
-    "name": "Anthony Stolarz",
-    "catches": "L",
-    "teams": [
-      "TOR"
-    ],
-    "shotsFaced": 2221
-  },
-  {
     "id": 8477465,
     "name": "Tristan Jarry",
     "catches": "L",
@@ -363,7 +363,7 @@
       "LAK",
       "OTT"
     ],
-    "shotsFaced": 2103
+    "shotsFaced": 2134
   },
   {
     "id": 8475831,
@@ -381,7 +381,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 2004
+    "shotsFaced": 2036
   },
   {
     "id": 8482821,
@@ -403,6 +403,15 @@
     "shotsFaced": 1990
   },
   {
+    "id": 8482661,
+    "name": "Jesper Wallstedt",
+    "catches": "L",
+    "teams": [
+      "MIN"
+    ],
+    "shotsFaced": 1894
+  },
+  {
     "id": 8476914,
     "name": "Joonas Korpisalo",
     "catches": "L",
@@ -413,13 +422,14 @@
     "shotsFaced": 1891
   },
   {
-    "id": 8482661,
-    "name": "Jesper Wallstedt",
+    "id": 8481668,
+    "name": "Arturs Silovs",
     "catches": "L",
     "teams": [
-      "MIN"
+      "PIT",
+      "VAN"
     ],
-    "shotsFaced": 1865
+    "shotsFaced": 1841
   },
   {
     "id": 8480193,
@@ -443,23 +453,13 @@
     "shotsFaced": 1821
   },
   {
-    "id": 8481668,
-    "name": "Arturs Silovs",
-    "catches": "L",
-    "teams": [
-      "PIT",
-      "VAN"
-    ],
-    "shotsFaced": 1811
-  },
-  {
     "id": 8481611,
     "name": "Pyotr Kochetkov",
     "catches": "L",
     "teams": [
       "CAR"
     ],
-    "shotsFaced": 1799
+    "shotsFaced": 1816
   },
   {
     "id": 8481020,
@@ -497,7 +497,7 @@
       "OTT",
       "VAN"
     ],
-    "shotsFaced": 1499
+    "shotsFaced": 1525
   },
   {
     "id": 8479496,
@@ -702,7 +702,7 @@
     "teams": [
       "BUF"
     ],
-    "shotsFaced": 792
+    "shotsFaced": 818
   },
   {
     "id": 8478492,
@@ -756,7 +756,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 604
+    "shotsFaced": 623
   },
   {
     "id": 8482076,
@@ -806,6 +806,15 @@
     "shotsFaced": 356
   },
   {
+    "id": 8480022,
+    "name": "Michael DiPietro",
+    "catches": "L",
+    "teams": [
+      "BOS"
+    ],
+    "shotsFaced": 352
+  },
+  {
     "id": 8477405,
     "name": "Marcus Hogberg",
     "catches": "L",
@@ -833,15 +842,6 @@
       "TOR"
     ],
     "shotsFaced": 330
-  },
-  {
-    "id": 8480022,
-    "name": "Michael DiPietro",
-    "catches": "L",
-    "teams": [
-      "BOS"
-    ],
-    "shotsFaced": 326
   },
   {
     "id": 8482123,
@@ -900,6 +900,15 @@
     "shotsFaced": 189
   },
   {
+    "id": 8485545,
+    "name": "Michal Postava",
+    "catches": "L",
+    "teams": [
+      "DET"
+    ],
+    "shotsFaced": 178
+  },
+  {
     "id": 8476899,
     "name": "Matt Murray",
     "catches": "L",
@@ -917,15 +926,6 @@
       "UTA"
     ],
     "shotsFaced": 158
-  },
-  {
-    "id": 8485545,
-    "name": "Michal Postava",
-    "catches": "L",
-    "teams": [
-      "DET"
-    ],
-    "shotsFaced": 140
   },
   {
     "id": 8481529,
@@ -1153,6 +1153,15 @@
       "CAR"
     ],
     "shotsFaced": 7
+  },
+  {
+    "id": 8486136,
+    "name": "Joshua Kotai",
+    "catches": "R",
+    "teams": [
+      "NYI"
+    ],
+    "shotsFaced": 6
   },
   {
     "id": 8482668,
