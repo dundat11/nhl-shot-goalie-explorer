@@ -70,7 +70,7 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 3623
+    "shotsFaced": 3654
   },
   {
     "id": 8480843,
@@ -79,7 +79,7 @@
     "teams": [
       "ANA"
     ],
-    "shotsFaced": 3579
+    "shotsFaced": 3590
   },
   {
     "id": 8480313,
@@ -107,7 +107,7 @@
       "CHI",
       "FLA"
     ],
-    "shotsFaced": 3335
+    "shotsFaced": 3356
   },
   {
     "id": 8479973,
@@ -156,7 +156,7 @@
       "PHI",
       "TOR"
     ],
-    "shotsFaced": 3082
+    "shotsFaced": 3109
   },
   {
     "id": 8475311,
@@ -168,6 +168,15 @@
     "shotsFaced": 3065
   },
   {
+    "id": 8476999,
+    "name": "Linus Ullmark",
+    "catches": "L",
+    "teams": [
+      "OTT"
+    ],
+    "shotsFaced": 3009
+  },
+  {
     "id": 8478406,
     "name": "Mackenzie Blackwood",
     "catches": "L",
@@ -176,15 +185,6 @@
       "SJS"
     ],
     "shotsFaced": 2994
-  },
-  {
-    "id": 8476999,
-    "name": "Linus Ullmark",
-    "catches": "L",
-    "teams": [
-      "OTT"
-    ],
-    "shotsFaced": 2981
   },
   {
     "id": 8480947,
@@ -221,7 +221,7 @@
     "teams": [
       "STL"
     ],
-    "shotsFaced": 2842
+    "shotsFaced": 2860
   },
   {
     "id": 8476412,
@@ -250,7 +250,7 @@
       "CBJ",
       "DET"
     ],
-    "shotsFaced": 2599
+    "shotsFaced": 2628
   },
   {
     "id": 8477968,
@@ -327,6 +327,15 @@
     "shotsFaced": 2248
   },
   {
+    "id": 8474596,
+    "name": "Jake Allen",
+    "catches": "L",
+    "teams": [
+      "NJD"
+    ],
+    "shotsFaced": 2243
+  },
+  {
     "id": 8481035,
     "name": "Samuel Ersson",
     "catches": "L",
@@ -335,15 +344,6 @@
       "PHI"
     ],
     "shotsFaced": 2231
-  },
-  {
-    "id": 8474596,
-    "name": "Jake Allen",
-    "catches": "L",
-    "teams": [
-      "NJD"
-    ],
-    "shotsFaced": 2227
   },
   {
     "id": 8477465,
@@ -384,6 +384,16 @@
     "shotsFaced": 2036
   },
   {
+    "id": 8475809,
+    "name": "Scott Wedgewood",
+    "catches": "L",
+    "teams": [
+      "COL",
+      "NSH"
+    ],
+    "shotsFaced": 2015
+  },
+  {
     "id": 8482821,
     "name": "Arvid Soderblom",
     "catches": "L",
@@ -393,14 +403,14 @@
     "shotsFaced": 1994
   },
   {
-    "id": 8475809,
-    "name": "Scott Wedgewood",
+    "id": 8476914,
+    "name": "Joonas Korpisalo",
     "catches": "L",
     "teams": [
-      "COL",
-      "NSH"
+      "BOS",
+      "NYR"
     ],
-    "shotsFaced": 1990
+    "shotsFaced": 1920
   },
   {
     "id": 8482661,
@@ -410,16 +420,6 @@
       "MIN"
     ],
     "shotsFaced": 1894
-  },
-  {
-    "id": 8476914,
-    "name": "Joonas Korpisalo",
-    "catches": "L",
-    "teams": [
-      "BOS",
-      "NYR"
-    ],
-    "shotsFaced": 1891
   },
   {
     "id": 8481668,
@@ -597,6 +597,16 @@
     "shotsFaced": 1302
   },
   {
+    "id": 8478024,
+    "name": "Ville Husso",
+    "catches": "L",
+    "teams": [
+      "ANA",
+      "DET"
+    ],
+    "shotsFaced": 1238
+  },
+  {
     "id": 8477970,
     "name": "Vitek Vanecek",
     "catches": "L",
@@ -618,16 +628,6 @@
     "shotsFaced": 1229
   },
   {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "catches": "L",
-    "teams": [
-      "ANA",
-      "DET"
-    ],
-    "shotsFaced": 1211
-  },
-  {
     "id": 8477480,
     "name": "Eric Comrie",
     "catches": "L",
@@ -643,7 +643,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 1100
+    "shotsFaced": 1118
   },
   {
     "id": 8477967,
@@ -693,7 +693,7 @@
       "BUF",
       "EDM"
     ],
-    "shotsFaced": 864
+    "shotsFaced": 892
   },
   {
     "id": 8481551,
@@ -741,6 +741,15 @@
     "shotsFaced": 656
   },
   {
+    "id": 8473575,
+    "name": "Semyon Varlamov",
+    "catches": "L",
+    "teams": [
+      "NYI"
+    ],
+    "shotsFaced": 654
+  },
+  {
     "id": 8478905,
     "name": "Ivan Fedotov",
     "catches": "L",
@@ -748,15 +757,6 @@
       "PHI"
     ],
     "shotsFaced": 624
-  },
-  {
-    "id": 8473575,
-    "name": "Semyon Varlamov",
-    "catches": "L",
-    "teams": [
-      "NYI"
-    ],
-    "shotsFaced": 623
   },
   {
     "id": 8482076,
@@ -796,6 +796,15 @@
     "shotsFaced": 425
   },
   {
+    "id": 8480022,
+    "name": "Michael DiPietro",
+    "catches": "L",
+    "teams": [
+      "BOS"
+    ],
+    "shotsFaced": 386
+  },
+  {
     "id": 8482657,
     "name": "Sebastian Cossa",
     "catches": "L",
@@ -804,15 +813,6 @@
       "UTA"
     ],
     "shotsFaced": 356
-  },
-  {
-    "id": 8480022,
-    "name": "Michael DiPietro",
-    "catches": "L",
-    "teams": [
-      "BOS"
-    ],
-    "shotsFaced": 352
   },
   {
     "id": 8477405,
