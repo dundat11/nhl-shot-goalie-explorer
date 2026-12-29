@@ -33,7 +33,7 @@
     "teams": [
       "TBL"
     ],
-    "shotsFaced": 3858
+    "shotsFaced": 3869
   },
   {
     "id": 8478872,
@@ -88,7 +88,7 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 3443
+    "shotsFaced": 3467
   },
   {
     "id": 8478916,
@@ -118,7 +118,7 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3334
+    "shotsFaced": 3343
   },
   {
     "id": 8478048,
@@ -146,7 +146,7 @@
     "teams": [
       "MIN"
     ],
-    "shotsFaced": 3175
+    "shotsFaced": 3195
   },
   {
     "id": 8479361,
@@ -177,6 +177,15 @@
     "shotsFaced": 3009
   },
   {
+    "id": 8480947,
+    "name": "Kevin Lankinen",
+    "catches": "L",
+    "teams": [
+      "VAN"
+    ],
+    "shotsFaced": 3007
+  },
+  {
     "id": 8478406,
     "name": "Mackenzie Blackwood",
     "catches": "L",
@@ -185,15 +194,6 @@
       "SJS"
     ],
     "shotsFaced": 2994
-  },
-  {
-    "id": 8480947,
-    "name": "Kevin Lankinen",
-    "catches": "L",
-    "teams": [
-      "VAN"
-    ],
-    "shotsFaced": 2980
   },
   {
     "id": 8480045,
@@ -260,7 +260,7 @@
       "PIT",
       "SJS"
     ],
-    "shotsFaced": 2591
+    "shotsFaced": 2620
   },
   {
     "id": 8478435,
@@ -353,7 +353,7 @@
       "EDM",
       "PIT"
     ],
-    "shotsFaced": 2183
+    "shotsFaced": 2212
   },
   {
     "id": 8476341,
@@ -363,7 +363,7 @@
       "LAK",
       "OTT"
     ],
-    "shotsFaced": 2134
+    "shotsFaced": 2152
   },
   {
     "id": 8475831,
@@ -443,6 +443,15 @@
     "shotsFaced": 1836
   },
   {
+    "id": 8481611,
+    "name": "Pyotr Kochetkov",
+    "catches": "L",
+    "teams": [
+      "CAR"
+    ],
+    "shotsFaced": 1833
+  },
+  {
     "id": 8479312,
     "name": "Alex Lyon",
     "catches": "L",
@@ -453,15 +462,6 @@
     "shotsFaced": 1821
   },
   {
-    "id": 8481611,
-    "name": "Pyotr Kochetkov",
-    "catches": "L",
-    "teams": [
-      "CAR"
-    ],
-    "shotsFaced": 1816
-  },
-  {
     "id": 8481020,
     "name": "Justus Annunen",
     "catches": "L",
@@ -469,7 +469,7 @@
       "COL",
       "NSH"
     ],
-    "shotsFaced": 1775
+    "shotsFaced": 1819
   },
   {
     "id": 8479292,
@@ -597,6 +597,16 @@
     "shotsFaced": 1302
   },
   {
+    "id": 8481033,
+    "name": "Akira Schmid",
+    "catches": "L",
+    "teams": [
+      "FLA",
+      "VGK"
+    ],
+    "shotsFaced": 1261
+  },
+  {
     "id": 8478024,
     "name": "Ville Husso",
     "catches": "L",
@@ -616,16 +626,6 @@
       "UTA"
     ],
     "shotsFaced": 1230
-  },
-  {
-    "id": 8481033,
-    "name": "Akira Schmid",
-    "catches": "L",
-    "teams": [
-      "FLA",
-      "VGK"
-    ],
-    "shotsFaced": 1229
   },
   {
     "id": 8477480,
@@ -662,7 +662,7 @@
       "TBL",
       "TOR"
     ],
-    "shotsFaced": 978
+    "shotsFaced": 997
   },
   {
     "id": 8473503,
@@ -683,7 +683,7 @@
     "teams": [
       "VGK"
     ],
-    "shotsFaced": 926
+    "shotsFaced": 954
   },
   {
     "id": 8482221,
@@ -702,7 +702,7 @@
     "teams": [
       "BUF"
     ],
-    "shotsFaced": 818
+    "shotsFaced": 841
   },
   {
     "id": 8478492,
@@ -882,6 +882,15 @@
     "shotsFaced": 219
   },
   {
+    "id": 8485545,
+    "name": "Michal Postava",
+    "catches": "L",
+    "teams": [
+      "DET"
+    ],
+    "shotsFaced": 207
+  },
+  {
     "id": 8483668,
     "name": "Nikke Kokko",
     "catches": "L",
@@ -898,15 +907,6 @@
       "VGK"
     ],
     "shotsFaced": 189
-  },
-  {
-    "id": 8485545,
-    "name": "Michal Postava",
-    "catches": "L",
-    "teams": [
-      "DET"
-    ],
-    "shotsFaced": 178
   },
   {
     "id": 8476899,
@@ -1144,6 +1144,15 @@
       "ANA"
     ],
     "shotsFaced": 13
+  },
+  {
+    "id": 8483711,
+    "name": "Domenic DiVincentiis",
+    "catches": "L",
+    "teams": [
+      "WPG"
+    ],
+    "shotsFaced": 10
   },
   {
     "id": 8484293,
