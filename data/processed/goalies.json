@@ -6,7 +6,7 @@
     "teams": [
       "NSH"
     ],
-    "shotsFaced": 4107
+    "shotsFaced": 4136
   },
   {
     "id": 8478009,
@@ -42,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3814
+    "shotsFaced": 3831
   },
   {
     "id": 8481692,
@@ -51,7 +51,7 @@
     "teams": [
       "CGY"
     ],
-    "shotsFaced": 3777
+    "shotsFaced": 3798
   },
   {
     "id": 8476945,
@@ -61,7 +61,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 3755
+    "shotsFaced": 3788
   },
   {
     "id": 8479979,
@@ -70,7 +70,7 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 3654
+    "shotsFaced": 3679
   },
   {
     "id": 8480843,
@@ -79,7 +79,7 @@
     "teams": [
       "ANA"
     ],
-    "shotsFaced": 3590
+    "shotsFaced": 3618
   },
   {
     "id": 8480313,
@@ -107,7 +107,7 @@
       "CHI",
       "FLA"
     ],
-    "shotsFaced": 3356
+    "shotsFaced": 3375
   },
   {
     "id": 8479973,
@@ -174,7 +174,7 @@
     "teams": [
       "OTT"
     ],
-    "shotsFaced": 3009
+    "shotsFaced": 3036
   },
   {
     "id": 8480947,
@@ -221,7 +221,7 @@
     "teams": [
       "STL"
     ],
-    "shotsFaced": 2860
+    "shotsFaced": 2890
   },
   {
     "id": 8476412,
@@ -270,7 +270,16 @@
       "CGY",
       "PHI"
     ],
-    "shotsFaced": 2485
+    "shotsFaced": 2519
+  },
+  {
+    "id": 8482982,
+    "name": "Jet Greaves",
+    "catches": "L",
+    "teams": [
+      "CBJ"
+    ],
+    "shotsFaced": 2451
   },
   {
     "id": 8482137,
@@ -282,22 +291,13 @@
     "shotsFaced": 2433
   },
   {
-    "id": 8482982,
-    "name": "Jet Greaves",
-    "catches": "L",
-    "teams": [
-      "CBJ"
-    ],
-    "shotsFaced": 2413
-  },
-  {
     "id": 8478499,
     "name": "Adin Hill",
     "catches": "L",
     "teams": [
       "VGK"
     ],
-    "shotsFaced": 2381
+    "shotsFaced": 2411
   },
   {
     "id": 8478007,
@@ -324,7 +324,7 @@
     "teams": [
       "TOR"
     ],
-    "shotsFaced": 2248
+    "shotsFaced": 2281
   },
   {
     "id": 8474596,
@@ -372,7 +372,7 @@
     "teams": [
       "SEA"
     ],
-    "shotsFaced": 2069
+    "shotsFaced": 2094
   },
   {
     "id": 8482487,
@@ -381,7 +381,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 2036
+    "shotsFaced": 2063
   },
   {
     "id": 8475809,
@@ -391,7 +391,7 @@
       "COL",
       "NSH"
     ],
-    "shotsFaced": 2015
+    "shotsFaced": 2042
   },
   {
     "id": 8482821,
@@ -422,16 +422,6 @@
     "shotsFaced": 1894
   },
   {
-    "id": 8481668,
-    "name": "Arturs Silovs",
-    "catches": "L",
-    "teams": [
-      "PIT",
-      "VAN"
-    ],
-    "shotsFaced": 1841
-  },
-  {
     "id": 8480193,
     "name": "Daniil Tarasov",
     "catches": "L",
@@ -440,7 +430,17 @@
       "DET",
       "FLA"
     ],
-    "shotsFaced": 1836
+    "shotsFaced": 1862
+  },
+  {
+    "id": 8481668,
+    "name": "Arturs Silovs",
+    "catches": "L",
+    "teams": [
+      "PIT",
+      "VAN"
+    ],
+    "shotsFaced": 1841
   },
   {
     "id": 8481611,
@@ -548,6 +548,15 @@
     "shotsFaced": 1328
   },
   {
+    "id": 8483548,
+    "name": "Brandon Bussi",
+    "catches": "R",
+    "teams": [
+      "CAR"
+    ],
+    "shotsFaced": 1323
+  },
+  {
     "id": 8478971,
     "name": "Connor Ingram",
     "catches": "L",
@@ -588,15 +597,6 @@
     "shotsFaced": 1313
   },
   {
-    "id": 8483548,
-    "name": "Brandon Bussi",
-    "catches": "R",
-    "teams": [
-      "CAR"
-    ],
-    "shotsFaced": 1302
-  },
-  {
     "id": 8481033,
     "name": "Akira Schmid",
     "catches": "L",
@@ -632,9 +632,10 @@
     "name": "Eric Comrie",
     "catches": "L",
     "teams": [
+      "SJS",
       "WPG"
     ],
-    "shotsFaced": 1201
+    "shotsFaced": 1226
   },
   {
     "id": 8484170,
@@ -662,7 +663,7 @@
       "TBL",
       "TOR"
     ],
-    "shotsFaced": 997
+    "shotsFaced": 1033
   },
   {
     "id": 8473503,
@@ -714,6 +715,15 @@
     "shotsFaced": 752
   },
   {
+    "id": 8482193,
+    "name": "Dylan Garand",
+    "catches": "L",
+    "teams": [
+      "NYR"
+    ],
+    "shotsFaced": 686
+  },
+  {
     "id": 8470594,
     "name": "Marc-Andre Fleury",
     "catches": "L",
@@ -721,15 +731,6 @@
       "MIN"
     ],
     "shotsFaced": 670
-  },
-  {
-    "id": 8482193,
-    "name": "Dylan Garand",
-    "catches": "L",
-    "teams": [
-      "NYR"
-    ],
-    "shotsFaced": 660
   },
   {
     "id": 8484268,
@@ -759,6 +760,15 @@
     "shotsFaced": 624
   },
   {
+    "id": 8483703,
+    "name": "Sergei Murashov",
+    "catches": "R",
+    "teams": [
+      "PIT"
+    ],
+    "shotsFaced": 614
+  },
+  {
     "id": 8482076,
     "name": "Nico Daws",
     "catches": "L",
@@ -767,15 +777,6 @@
       "WPG"
     ],
     "shotsFaced": 595
-  },
-  {
-    "id": 8483703,
-    "name": "Sergei Murashov",
-    "catches": "R",
-    "teams": [
-      "PIT"
-    ],
-    "shotsFaced": 584
   },
   {
     "id": 8482783,
