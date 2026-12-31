@@ -15,7 +15,7 @@
     "teams": [
       "NYI"
     ],
-    "shotsFaced": 3958
+    "shotsFaced": 3996
   },
   {
     "id": 8480280,
@@ -88,7 +88,7 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 3467
+    "shotsFaced": 3487
   },
   {
     "id": 8478916,
@@ -97,7 +97,7 @@
     "teams": [
       "SEA"
     ],
-    "shotsFaced": 3376
+    "shotsFaced": 3397
   },
   {
     "id": 8481519,
@@ -137,7 +137,7 @@
       "FLA",
       "TOR"
     ],
-    "shotsFaced": 3215
+    "shotsFaced": 3237
   },
   {
     "id": 8479406,
@@ -186,6 +186,15 @@
     "shotsFaced": 3007
   },
   {
+    "id": 8480045,
+    "name": "Ukko-Pekka Luukkonen",
+    "catches": "L",
+    "teams": [
+      "BUF"
+    ],
+    "shotsFaced": 3004
+  },
+  {
     "id": 8478406,
     "name": "Mackenzie Blackwood",
     "catches": "L",
@@ -196,15 +205,6 @@
     "shotsFaced": 2994
   },
   {
-    "id": 8480045,
-    "name": "Ukko-Pekka Luukkonen",
-    "catches": "L",
-    "teams": [
-      "BUF"
-    ],
-    "shotsFaced": 2967
-  },
-  {
     "id": 8474593,
     "name": "Jacob Markstrom",
     "catches": "L",
@@ -212,7 +212,7 @@
       "FLA",
       "NJD"
     ],
-    "shotsFaced": 2935
+    "shotsFaced": 2969
   },
   {
     "id": 8480981,
@@ -363,7 +363,7 @@
       "LAK",
       "OTT"
     ],
-    "shotsFaced": 2152
+    "shotsFaced": 2183
   },
   {
     "id": 8475831,
@@ -497,7 +497,7 @@
       "OTT",
       "VAN"
     ],
-    "shotsFaced": 1525
+    "shotsFaced": 1554
   },
   {
     "id": 8479496,
@@ -694,7 +694,7 @@
       "BUF",
       "EDM"
     ],
-    "shotsFaced": 892
+    "shotsFaced": 920
   },
   {
     "id": 8481551,
@@ -803,7 +803,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 386
+    "shotsFaced": 413
   },
   {
     "id": 8482657,
