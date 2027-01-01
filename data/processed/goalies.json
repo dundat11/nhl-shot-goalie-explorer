@@ -33,7 +33,7 @@
     "teams": [
       "TBL"
     ],
-    "shotsFaced": 3869
+    "shotsFaced": 3884
   },
   {
     "id": 8478872,
@@ -42,7 +42,7 @@
     "teams": [
       "UTA"
     ],
-    "shotsFaced": 3831
+    "shotsFaced": 3861
   },
   {
     "id": 8481692,
@@ -51,7 +51,7 @@
     "teams": [
       "CGY"
     ],
-    "shotsFaced": 3798
+    "shotsFaced": 3825
   },
   {
     "id": 8476945,
@@ -118,7 +118,7 @@
       "PIT",
       "WPG"
     ],
-    "shotsFaced": 3343
+    "shotsFaced": 3370
   },
   {
     "id": 8478048,
@@ -174,7 +174,7 @@
     "teams": [
       "OTT"
     ],
-    "shotsFaced": 3036
+    "shotsFaced": 3061
   },
   {
     "id": 8480947,
@@ -230,7 +230,7 @@
     "teams": [
       "STL"
     ],
-    "shotsFaced": 2822
+    "shotsFaced": 2844
   },
   {
     "id": 8476434,
@@ -250,7 +250,7 @@
       "CBJ",
       "DET"
     ],
-    "shotsFaced": 2628
+    "shotsFaced": 2641
   },
   {
     "id": 8477968,
@@ -279,7 +279,7 @@
     "teams": [
       "CBJ"
     ],
-    "shotsFaced": 2451
+    "shotsFaced": 2472
   },
   {
     "id": 8482137,
@@ -375,15 +375,6 @@
     "shotsFaced": 2094
   },
   {
-    "id": 8482487,
-    "name": "Jakub Dobes",
-    "catches": "L",
-    "teams": [
-      "MTL"
-    ],
-    "shotsFaced": 2063
-  },
-  {
     "id": 8475809,
     "name": "Scott Wedgewood",
     "catches": "L",
@@ -391,7 +382,16 @@
       "COL",
       "NSH"
     ],
-    "shotsFaced": 2042
+    "shotsFaced": 2072
+  },
+  {
+    "id": 8482487,
+    "name": "Jakub Dobes",
+    "catches": "L",
+    "teams": [
+      "MTL"
+    ],
+    "shotsFaced": 2063
   },
   {
     "id": 8482821,
@@ -410,7 +410,7 @@
       "BOS",
       "NYR"
     ],
-    "shotsFaced": 1920
+    "shotsFaced": 1952
   },
   {
     "id": 8482661,
@@ -420,6 +420,16 @@
       "MIN"
     ],
     "shotsFaced": 1894
+  },
+  {
+    "id": 8481668,
+    "name": "Arturs Silovs",
+    "catches": "L",
+    "teams": [
+      "PIT",
+      "VAN"
+    ],
+    "shotsFaced": 1863
   },
   {
     "id": 8480193,
@@ -433,23 +443,13 @@
     "shotsFaced": 1862
   },
   {
-    "id": 8481668,
-    "name": "Arturs Silovs",
-    "catches": "L",
-    "teams": [
-      "PIT",
-      "VAN"
-    ],
-    "shotsFaced": 1841
-  },
-  {
     "id": 8481611,
     "name": "Pyotr Kochetkov",
     "catches": "L",
     "teams": [
       "CAR"
     ],
-    "shotsFaced": 1833
+    "shotsFaced": 1862
   },
   {
     "id": 8479312,
@@ -478,7 +478,7 @@
     "teams": [
       "WSH"
     ],
-    "shotsFaced": 1774
+    "shotsFaced": 1790
   },
   {
     "id": 8479193,
@@ -487,7 +487,7 @@
     "teams": [
       "DAL"
     ],
-    "shotsFaced": 1741
+    "shotsFaced": 1764
   },
   {
     "id": 8482447,
@@ -644,7 +644,7 @@
     "teams": [
       "MTL"
     ],
-    "shotsFaced": 1118
+    "shotsFaced": 1143
   },
   {
     "id": 8477967,
@@ -666,6 +666,15 @@
     "shotsFaced": 1033
   },
   {
+    "id": 8479394,
+    "name": "Carter Hart",
+    "catches": "L",
+    "teams": [
+      "VGK"
+    ],
+    "shotsFaced": 984
+  },
+  {
     "id": 8473503,
     "name": "James Reimer",
     "catches": "L",
@@ -676,15 +685,6 @@
       "OTT"
     ],
     "shotsFaced": 960
-  },
-  {
-    "id": 8479394,
-    "name": "Carter Hart",
-    "catches": "L",
-    "teams": [
-      "VGK"
-    ],
-    "shotsFaced": 954
   },
   {
     "id": 8482221,
@@ -864,6 +864,15 @@
     "shotsFaced": 277
   },
   {
+    "id": 8485545,
+    "name": "Michal Postava",
+    "catches": "L",
+    "teams": [
+      "DET"
+    ],
+    "shotsFaced": 241
+  },
+  {
     "id": 8476316,
     "name": "Laurent Brossoit",
     "catches": "L",
@@ -881,15 +890,6 @@
       "SJS"
     ],
     "shotsFaced": 219
-  },
-  {
-    "id": 8485545,
-    "name": "Michal Postava",
-    "catches": "L",
-    "teams": [
-      "DET"
-    ],
-    "shotsFaced": 207
   },
   {
     "id": 8483668,
