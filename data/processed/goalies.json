@@ -24,7 +24,7 @@
     "teams": [
       "BOS"
     ],
-    "shotsFaced": 3929
+    "shotsFaced": 3957
   },
   {
     "id": 8476883,
@@ -61,7 +61,7 @@
       "NJD",
       "WPG"
     ],
-    "shotsFaced": 3788
+    "shotsFaced": 3808
   },
   {
     "id": 8479979,
@@ -156,7 +156,7 @@
       "PHI",
       "TOR"
     ],
-    "shotsFaced": 3109
+    "shotsFaced": 3132
   },
   {
     "id": 8475311,
@@ -243,6 +243,16 @@
     "shotsFaced": 2683
   },
   {
+    "id": 8477968,
+    "name": "Alex Nedeljkovic",
+    "catches": "L",
+    "teams": [
+      "PIT",
+      "SJS"
+    ],
+    "shotsFaced": 2645
+  },
+  {
     "id": 8475660,
     "name": "Cam Talbot",
     "catches": "L",
@@ -251,16 +261,6 @@
       "DET"
     ],
     "shotsFaced": 2641
-  },
-  {
-    "id": 8477968,
-    "name": "Alex Nedeljkovic",
-    "catches": "L",
-    "teams": [
-      "PIT",
-      "SJS"
-    ],
-    "shotsFaced": 2620
   },
   {
     "id": 8478435,
@@ -419,7 +419,7 @@
     "teams": [
       "MIN"
     ],
-    "shotsFaced": 1894
+    "shotsFaced": 1922
   },
   {
     "id": 8481668,
@@ -452,6 +452,16 @@
     "shotsFaced": 1862
   },
   {
+    "id": 8481020,
+    "name": "Justus Annunen",
+    "catches": "L",
+    "teams": [
+      "COL",
+      "NSH"
+    ],
+    "shotsFaced": 1857
+  },
+  {
     "id": 8479312,
     "name": "Alex Lyon",
     "catches": "L",
@@ -460,16 +470,6 @@
       "DET"
     ],
     "shotsFaced": 1821
-  },
-  {
-    "id": 8481020,
-    "name": "Justus Annunen",
-    "catches": "L",
-    "teams": [
-      "COL",
-      "NSH"
-    ],
-    "shotsFaced": 1819
   },
   {
     "id": 8479292,
@@ -604,7 +604,7 @@
       "FLA",
       "VGK"
     ],
-    "shotsFaced": 1261
+    "shotsFaced": 1287
   },
   {
     "id": 8478024,
@@ -751,6 +751,15 @@
     "shotsFaced": 654
   },
   {
+    "id": 8483703,
+    "name": "Sergei Murashov",
+    "catches": "R",
+    "teams": [
+      "PIT"
+    ],
+    "shotsFaced": 645
+  },
+  {
     "id": 8478905,
     "name": "Ivan Fedotov",
     "catches": "L",
@@ -758,15 +767,6 @@
       "PHI"
     ],
     "shotsFaced": 624
-  },
-  {
-    "id": 8483703,
-    "name": "Sergei Murashov",
-    "catches": "R",
-    "teams": [
-      "PIT"
-    ],
-    "shotsFaced": 614
   },
   {
     "id": 8482076,
@@ -835,6 +835,15 @@
     "shotsFaced": 340
   },
   {
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "catches": "L",
+    "teams": [
+      "CHI"
+    ],
+    "shotsFaced": 336
+  },
+  {
     "id": 8480051,
     "name": "Cayden Primeau",
     "catches": "L",
@@ -843,15 +852,6 @@
       "TOR"
     ],
     "shotsFaced": 330
-  },
-  {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "catches": "L",
-    "teams": [
-      "CHI"
-    ],
-    "shotsFaced": 306
   },
   {
     "id": 8483532,
@@ -864,15 +864,6 @@
     "shotsFaced": 277
   },
   {
-    "id": 8485545,
-    "name": "Michal Postava",
-    "catches": "L",
-    "teams": [
-      "DET"
-    ],
-    "shotsFaced": 241
-  },
-  {
     "id": 8476316,
     "name": "Laurent Brossoit",
     "catches": "L",
@@ -880,7 +871,16 @@
       "ANA",
       "SJS"
     ],
-    "shotsFaced": 224
+    "shotsFaced": 256
+  },
+  {
+    "id": 8485545,
+    "name": "Michal Postava",
+    "catches": "L",
+    "teams": [
+      "DET"
+    ],
+    "shotsFaced": 241
   },
   {
     "id": 8484312,
